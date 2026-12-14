@@ -53,6 +53,57 @@ Therefore:
    `docs/using-in-a-project.md` first, choose a blueprint, and follow its prompt
    template and checklist. Reuse the Docker setup for verification.
 
+## Design Intelligence & Anti-AI-Slop Standards
+
+**Mandatory for every UI/UX task.** Two project-local agent skills govern all
+visual work in this repository, and both must be read and actively used:
+
+- `.agents/skills/anti-ai-slop/SKILL.md` — the permanent, project-owned
+  Anti-AI-Slop standard (human-readable version: `docs/anti-ai-slop.md`).
+- `.agents/skills/ui-ux-pro-max/SKILL.md` — the official UI/UX Pro Max skill
+  (upstream: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill;
+  usage/update procedure: `docs/ui-ux-pro-max.md`; tokens: `docs/design-system.md`).
+
+Rules:
+
+1. **Before any UI work** (new page/component/form/navigation, redesign, visual
+   fix, dashboard, WooCommerce or admin screen, typography, RTL/LTR,
+   responsive or accessibility work): read both skills, inspect the existing
+   design system (`--wb-*` tokens, component library), and search ui-ux-pro-max
+   (`scripts/search.py`, `--stack html-tailwind` for this WordPress/PHP/Tailwind
+   v4/vanilla-JS stack — never React/Next.js patterns). Then establish or reuse
+   design tokens, implement, and review against both skills.
+2. **Generic AI-generated interface patterns are prohibited** (see the skill for
+   the full list: card grids everywhere, glassmorphism, purposeless gradients/
+   glows/blobs, fake metrics/testimonials, decorative interactivity, endless
+   animation). A pattern needs a product-specific justification to be used.
+3. **Respect the existing design system.** Extend `--wb-*` semantic tokens and
+   components; never create a parallel token system; never hardcode brand
+   colors/fonts in templates.
+4. **Persian and RTL quality is mandatory:** logical CSS properties, correct
+   Persian typography/punctuation/digits, `<bdi>` for mixed-direction runs,
+   direction-aware icons and forms. Do not fake RTL with `text-align: right`.
+5. **Responsive and accessibility are part of done:** mobile-first at
+   375px/768px/1024px/1440px+, keyboard navigation, visible focus, ≥4.5:1
+   contrast, labelled forms with specific errors, `prefers-reduced-motion`.
+6. **Content honesty applies to design:** no invented testimonials, stats,
+   logos or claims in any interface; placeholders must be clearly marked sample
+   content in development only.
+7. **Review before finishing:** complete the checklist in
+   `docs/anti-ai-slop.md`. Never claim a visual review passed without actually
+   inspecting the result (Docker/browser, mobile + desktop, LTR + RTL).
+8. **Scope:** these standards cover theme frontend (pages, header/footer,
+   navigation, forms, WooCommerce, search, 404, components), Webiro Core admin
+   UI (dashboard, settings, login, system status), and every client project
+   built on this kit — future project agents inherit them from this file.
+9. **Pure backend work** (PHP logic, security, infrastructure with no UI
+   impact) does not need the design workflow; if a backend change affects the
+   interface, the affected UI must still follow these standards.
+10. **Skill maintenance:** never overwrite the Anti-AI-Slop skill with upstream
+    content; update ui-ux-pro-max only via the procedure in
+    `docs/ui-ux-pro-max.md`. Skills are development-only and must never enter
+    release ZIPs (see Golden rule 1 context and `docs/build-and-release.md`).
+
 ## Golden rules
 
 1. **No runtime build steps.** Production sites run on plain cPanel hosting. All CSS/JS must be precompiled and committed under the package directories. Never add a CDN or external asset URL.
@@ -139,6 +190,7 @@ Therefore:
 - `tooling/docker/init.mjs` — creates a local `.env` with random passwords.
 - `compose.yaml`, `bin/docker-*.sh` — local WordPress/MariaDB test stack.
 - `scaffolds/client-child-theme/` — starting point for every client project.
+- `.agents/skills/` — mandatory design skills (`anti-ai-slop` project standard + official `ui-ux-pro-max`); development-only, never packaged (see Design Intelligence section above).
 - `.github/workflows/release.yml` — builds and publishes both ZIPs on every push to `main`.
 
 ## Common commands

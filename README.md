@@ -43,6 +43,7 @@ Webiro Starter Kit gives agencies and developers a clean, maintainable foundatio
 ├── start.sh                      # One-command local environment (Docker + credentials)
 ├── compose.yaml                  # WordPress + MariaDB + phpMyAdmin test stack
 ├── docs/                         # Detailed developer and operator documentation
+├── .agents/skills/               # Mandatory agent design skills (anti-ai-slop + ui-ux-pro-max; dev-only, never in ZIPs)
 ├── .github/workflows/release.yml # CI release pipeline (both ZIPs)
 ├── AGENTS.md                     # Guidance for coding agents/contributors
 ├── CHANGELOG.md                  # Per-package changelog
@@ -219,6 +220,35 @@ Branding is stored in the single option `webiro_core_settings` when the plugin i
 | Attribution | `Designed & Developed by Webiro — https://webiro.ir` |
 
 Values are emitted as CSS custom properties in `:root` on the frontend and admin, as inline editor variables, and through `window.webiroBranding` in JavaScript. Without the plugin, the theme uses its own defaults and `get_bloginfo( 'name' )`.
+
+## Design Standards & AI Skills
+
+Every interface in this kit — theme frontend, WooCommerce screens, reusable
+components and all Webiro Core admin UI (dashboard, settings, branded login) —
+follows two permanent, mandatory design standards that every AI coding agent
+must read and actively use before UI work:
+
+- **Anti-AI-Slop** (project-owned skill at `.agents/skills/anti-ai-slop/SKILL.md`):
+  prevents generic AI-generated patterns — card-grid-everywhere layouts,
+  glassmorphism, purposeless gradients/glows, fake metrics and testimonials,
+  decorative interactivity — and enforces intentional hierarchy, realistic
+  content, motion discipline, responsive design, accessibility, and rigorous
+  Persian/RTL quality (logical CSS properties, Persian typography, bidi-safe
+  mixed text). Human-readable standard + review checklist:
+  [docs/anti-ai-slop.md](docs/anti-ai-slop.md).
+- **UI/UX Pro Max** (official skill installed locally at
+  `.agents/skills/ui-ux-pro-max/`, upstream:
+  https://github.com/nextlevelbuilder/ui-ux-pro-max-skill): searchable design
+  intelligence — styles, palettes, typography pairings, UX guidelines and
+  stack guidance (`html-tailwind` for this stack) via its bundled
+  `scripts/search.py`. Usage, stack mapping and the update procedure:
+  [docs/ui-ux-pro-max.md](docs/ui-ux-pro-max.md).
+
+Token architecture and conventions all design work must reuse (never fork a
+parallel system): [docs/design-system.md](docs/design-system.md). The root
+`AGENTS.md` contains the mandatory activation rules for agents, including
+client projects built on this kit. Both skills are development-time resources
+and are never included in the release ZIPs.
 
 ## Typography and Local Fonts
 
