@@ -152,86 +152,40 @@ function webiro_seed_menu( $name, $location, $page_ids, $parent = null ) {
 	set_theme_mod( 'nav_menu_locations', $locations );
 }
 
-$home_id = webiro_seed_page(
-	'home',
-	'Home'
-);
-
-$about_id = webiro_seed_page(
-	'about-us',
-	'About Us',
-	'<!-- wp:heading --><h2 class="wp-block-heading">Who we are</h2><!-- /wp:heading --><!-- wp:paragraph --><p>Use this section to introduce the team, the reason the business exists and the experience behind it. Replace this placeholder with verified project content before launch.</p><!-- /wp:paragraph --><!-- wp:heading --><h2 class="wp-block-heading">How we work</h2><!-- /wp:heading --><!-- wp:paragraph --><p>Describe the process in a few short steps. Keep the focus on what the visitor gets, not on internal jargon.</p><!-- /wp:paragraph -->'
-);
-
-$contact_id = webiro_seed_page(
-	'contact-us',
-	'Contact Us',
-	'<!-- wp:paragraph --><p>Use the details below or add your preferred contact form to this page. Replace the placeholder email in Webiro Core or with the contact details filter before launch.</p><!-- /wp:paragraph -->'
-);
-
-$blog_id = webiro_seed_page(
-	'blog',
-	'Blog'
-);
-
-if ( $home_id > 0 && $blog_id > 0 ) {
-	if ( ! get_option( 'page_on_front' ) ) {
-		update_option( 'show_on_front', 'page' );
-		update_option( 'page_on_front', $home_id );
-	}
-	if ( ! get_option( 'page_for_posts' ) ) {
-		update_option( 'page_for_posts', $blog_id );
-	}
+// Page creation itself is owned by the theme (inc/default-pages.php) so a
+// manual theme install and the Docker seeder produce identical content.
+// The seeder only adds the menus here.
+if ( function_exists( 'webiro_theme_seed_default_pages' ) ) {
+	webiro_theme_seed_default_pages();
 }
+
+$seed_fa = function_exists( 'webiro_theme_default_pages_are_persian' )
+	? webiro_theme_default_pages_are_persian()
+	: true; // Theme default is Persian outside WPML/Polylang.
+
+$find_id = static function ( $slug ) {
+	$page = webiro_seed_find_page( $slug );
+	return $page ? (int) $page->ID : 0;
+};
+
+$home_id    = $find_id( 'home' );
+$blog_id    = $find_id( 'blog' );
+$about_id   = $find_id( 'about-us' );
+$contact_id = $find_id( 'contact-us' );
+$footer_id  = $find_id( 'privacy-policy' );
+$shop_id    = $find_id( 'shop' );
 
 $primary_pages = array( $home_id );
-
-if ( class_exists( 'WooCommerce' ) ) {
-	$shop_id = webiro_seed_find_page( 'shop' );
-	$shop_id = $shop_id ? (int) $shop_id->ID : webiro_seed_wc_page( 'shop', 'Shop', '', 'woocommerce_shop_page_id', 'shop' );
-	if ( $shop_id ) {
-		update_option( 'woocommerce_shop_page_id', $shop_id );
-		$primary_pages[] = $shop_id;
-	}
-
-	$cart_id = webiro_seed_find_page( 'cart' );
-	$cart_id = $cart_id ? (int) $cart_id->ID : webiro_seed_wc_page( 'cart', 'Cart', '[woocommerce_cart]', 'woocommerce_cart_page_id', 'cart' );
-	if ( $cart_id ) {
-		update_option( 'woocommerce_cart_page_id', $cart_id );
-	}
-
-	$checkout_id = webiro_seed_find_page( 'checkout' );
-	$checkout_id = $checkout_id ? (int) $checkout_id->ID : webiro_seed_wc_page( 'checkout', 'Checkout', '[woocommerce_checkout]', 'woocommerce_checkout_page_id', 'checkout' );
-	if ( $checkout_id ) {
-		update_option( 'woocommerce_checkout_page_id', $checkout_id );
-	}
-
-	$account_id = webiro_seed_find_page( 'my-account' );
-	$account_id = $account_id ? (int) $account_id->ID : webiro_seed_wc_page( 'my-account', 'My Account', '[woocommerce_my_account]', 'woocommerce_myaccount_page_id', 'myaccount' );
-	if ( $account_id ) {
-		update_option( 'woocommerce_myaccount_page_id', $account_id );
-	}
-
-	$terms_id = webiro_seed_find_page( 'terms-and-conditions' );
-	$terms_id = $terms_id ? (int) $terms_id->ID : webiro_seed_page(
-		'terms-and-conditions',
-		'Terms and conditions',
-		'<!-- wp:paragraph --><p>Add the store terms, returns policy and privacy details here before launch. This placeholder is not legal advice.</p><!-- /wp:paragraph -->'
-	);
-	if ( $terms_id ) {
-		update_option( 'woocommerce_terms_page_id', $terms_id );
-	}
+if ( $shop_id ) {
+	$primary_pages[] = $shop_id;
 }
-
 $primary_pages[] = $blog_id;
 $primary_pages[] = $about_id;
 $primary_pages[] = $contact_id;
 
-webiro_seed_menu( 'Primary Menu', 'primary', $primary_pages );
-
-$footer_id = webiro_seed_page( 'privacy-policy', 'Privacy Policy' );
-webiro_seed_menu( 'Footer Menu', 'footer', array( $about_id, $blog_id, $contact_id ) );
-webiro_seed_menu( 'Legal Menu', 'legal', array( $footer_id ) );
+webiro_seed_menu( $seed_fa ? 'منوی اصلی' : 'Primary Menu', 'primary', $primary_pages );
+webiro_seed_menu( $seed_fa ? 'منوی فوتر' : 'Footer Menu', 'footer', array( $about_id, $blog_id, $contact_id ) );
+webiro_seed_menu( $seed_fa ? 'منوی حقوقی' : 'Legal Menu', 'legal', array( $footer_id ) );
 
 flush_rewrite_rules( false );
 

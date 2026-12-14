@@ -81,15 +81,20 @@ a contact page is missing, contact links are hidden rather than pointing to a
 
 ## Seeding the default pages
 
-The Docker environment can create Home, Blog, About Us, Contact Us, the legal
-page and the primary/footer/legal menus automatically:
+Activating the theme seeds Home, Blog, About Us, Contact Us and the legal
+page (plus the WooCommerce store pages when WooCommerce is active) through
+`inc/default-pages.php`. The seeded language is Persian (`fa_IR`) by default;
+when WPML or Polylang is active the site language is used instead. Existing
+pages are never overwritten, and the front/posts pages are only assigned when
+unset. The Docker seeder additionally builds the navigation menus on top of
+the same page set:
 
 ```bash
 npm run docker:setup   # seeds unless WP_SEED_CONTENT=0
 npm run docker:seed    # run again after installing WooCommerce
 ```
 
-The seeder never overwrites existing content. See [docker.md](docker.md).
+See [docker.md](docker.md).
 
 ## Related documents
 

@@ -93,6 +93,7 @@ change:
 - generated `WP_ADMIN_PASSWORD`, `WP_DB_PASSWORD`, `WP_DB_ROOT_PASSWORD`
 - `WP_TABLE_PREFIX`, `WP_DEBUG`
 - `WP_SEED_CONTENT` (`1` to create the default pages and menus on setup)
+- `WP_LOCALE` (site language for the local install, default `fa_IR`)
 
 `.env` is gitignored. Never commit it or reuse its generated passwords on a
 real site.

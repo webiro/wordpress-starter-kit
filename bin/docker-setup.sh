@@ -26,6 +26,7 @@ set +a
 
 WP_PORT="${WP_PORT:-8080}"
 WP_URL="${WP_URL:-http://localhost:${WP_PORT}}"
+WP_LOCALE="${WP_LOCALE:-fa_IR}"
 WP_TITLE="${WP_TITLE:-Webiro Starter Kit Dev}"
 WP_ADMIN_USER="${WP_ADMIN_USER:-admin}"
 WP_ADMIN_EMAIL="${WP_ADMIN_EMAIL:-admin@example.test}"
@@ -61,6 +62,10 @@ fi
 
 if compose_wp core is-installed --url="$WP_URL" >/dev/null 2>&1; then
   echo "✓ WordPress is already installed."
+  # Existing installs follow WP_LOCALE too (default fa_IR), so the admin,
+  # the branded login and the seeded default pages are Persian out of the box.
+  compose_wp core language install "$WP_LOCALE" >/dev/null 2>&1 || true
+  compose_wp option update WPLANG "$WP_LOCALE" >/dev/null 2>&1 || true
 else
   echo "→ Installing WordPress at ${WP_URL}…"
   compose_wp core install \
@@ -69,6 +74,7 @@ else
     --admin_user="$WP_ADMIN_USER" \
     --admin_password="$WP_ADMIN_PASSWORD" \
     --admin_email="$WP_ADMIN_EMAIL" \
+    --locale="$WP_LOCALE" \
     --skip-email
 fi
 
