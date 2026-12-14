@@ -3,9 +3,10 @@
  * Builds production assets for the Webiro Starter Kit theme.
  *
  * Inputs (source, never shipped in the ZIP):
- *   theme/webiro-starter-kit/assets/src/css/tailwind.css -> assets/css/app.css
- *   theme/webiro-starter-kit/assets/src/css/editor.css   -> assets/css/editor.css
- *   theme/webiro-starter-kit/assets/src/js/app.js        -> assets/js/app.js
+ *   theme/webiro-starter-kit/assets/src/css/tailwind.css   -> assets/css/app.css
+ *   theme/webiro-starter-kit/assets/src/css/editor.css     -> assets/css/editor.css
+ *   theme/webiro-starter-kit/assets/src/css/woocommerce.css -> assets/css/woocommerce.css
+ *   theme/webiro-starter-kit/assets/src/js/app.js          -> assets/js/app.js
  *
  * assets/custom/app.css and assets/custom/app.js are NEVER touched by this script.
  */
@@ -21,6 +22,7 @@ const tailwind = join(ROOT, 'node_modules', '.bin', binary);
 ensureExists([
   'theme/webiro-starter-kit/assets/src/css/tailwind.css',
   'theme/webiro-starter-kit/assets/src/css/editor.css',
+  'theme/webiro-starter-kit/assets/src/css/woocommerce.css',
   'theme/webiro-starter-kit/assets/src/js/app.js',
   'node_modules/.bin/tailwindcss',
 ]);
@@ -46,4 +48,14 @@ await build({
   logLevel: 'info',
 });
 
-console.log('✓ Theme assets built (app.css, editor.css, app.js). Custom assets untouched.');
+await build({
+  entryPoints: [join(THEME_DIR, 'assets/src/css/woocommerce.css')],
+  outfile: join(THEME_DIR, 'assets/css/woocommerce.css'),
+  bundle: true,
+  minify: true,
+  loader: { '.css': 'css' },
+  legalComments: 'none',
+  logLevel: 'info',
+});
+
+console.log('✓ Theme assets built (app.css, editor.css, woocommerce.css, app.js). Custom assets untouched.');

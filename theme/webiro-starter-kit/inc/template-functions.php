@@ -103,3 +103,81 @@ function webiro_theme_card_classes() {
 function webiro_theme_grid_classes() {
 	return 'grid gap-6 sm:grid-cols-2 lg:grid-cols-3';
 }
+
+/**
+ * Find the published page matching the first available slug and return its URL.
+ *
+ * Used by default templates to link to common pages (about, contact, blog)
+ * without hardcoding a project-specific URL. Returns an empty string when no
+ * matching page exists, so callers can hide optional links.
+ *
+ * @param string|string[] $slugs    Candidate page slugs, in priority order.
+ * @param string          $fallback Optional URL returned when no page exists.
+ * @return string
+ */
+function webiro_theme_find_page_url( $slugs, $fallback = '' ) {
+	$candidates = is_array( $slugs ) ? $slugs : array( $slugs );
+
+	foreach ( $candidates as $slug ) {
+		$slug = sanitize_title( $slug );
+		if ( '' === $slug ) {
+			continue;
+		}
+
+		$page = get_page_by_path( $slug );
+		if ( $page instanceof WP_Post && 'publish' === get_post_status( $page ) ) {
+			return (string) get_permalink( $page );
+		}
+	}
+
+	return $fallback;
+}
+
+/**
+ * URL of the posts index (the page assigned as "Posts page", or the home URL).
+ *
+ * @return string
+ */
+function webiro_theme_blog_url() {
+	$page_for_posts = (int) get_option( 'page_for_posts' );
+	if ( $page_for_posts > 0 ) {
+		$url = get_permalink( $page_for_posts );
+		if ( $url ) {
+			return $url;
+		}
+	}
+
+	return home_url( '/' );
+}
+
+/**
+ * URL of the WooCommerce shop archive when the plugin is active.
+ *
+ * @return string
+ */
+function webiro_theme_shop_url() {
+	if ( function_exists( 'wc_get_page_permalink' ) ) {
+		$url = wc_get_page_permalink( 'shop' );
+		if ( $url ) {
+			return $url;
+		}
+	}
+
+	return '';
+}
+
+/**
+ * URL of the WooCommerce My Account page when the plugin is active.
+ *
+ * @return string
+ */
+function webiro_theme_account_url() {
+	if ( function_exists( 'wc_get_page_permalink' ) ) {
+		$url = wc_get_page_permalink( 'myaccount' );
+		if ( $url ) {
+			return $url;
+		}
+	}
+
+	return '';
+}

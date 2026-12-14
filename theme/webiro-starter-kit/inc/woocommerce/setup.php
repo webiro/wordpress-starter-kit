@@ -50,13 +50,18 @@ function webiro_theme_woocommerce_compatibility() {
 add_action( 'before_woocommerce_init', 'webiro_theme_woocommerce_compatibility' );
 
 /**
- * Use the theme's card/button radius for WooCommerce.
+ * Declare the WooCommerce presentation scope classes on the body.
  *
- * @return array<string, string>
+ * `wb-wc-content` scopes the compiled WooCommerce stylesheet so the same rules
+ * apply to classic shortcode pages, block pages and theme-templated archives.
+ *
+ * @param string[] $classes Body classes.
+ * @return string[]
  */
 function webiro_theme_woocommerce_body_class( $classes ) {
 	if ( is_woocommerce() || is_cart() || is_checkout() || is_account_page() ) {
 		$classes[] = 'webiro-woocommerce';
+		$classes[] = 'wb-wc-content';
 	}
 	return $classes;
 }

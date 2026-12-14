@@ -16,7 +16,7 @@ defined( 'ABSPATH' ) || exit;
  * @return void
  */
 function webiro_theme_woocommerce_wrapper_start() {
-	echo '<div class="' . esc_attr( webiro_theme_container_class() ) . ' py-10">';
+	echo '<div class="' . esc_attr( webiro_theme_container_class() . ' wb-wc-content py-10' ) . '">';
 }
 add_action( 'woocommerce_before_main_content', 'webiro_theme_woocommerce_wrapper_start', 5 );
 

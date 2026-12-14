@@ -48,4 +48,8 @@ unset( $webiro_theme_includes, $webiro_theme_file, $webiro_theme_path );
 if ( class_exists( 'WooCommerce' ) ) {
 	require_once WEBIRO_THEME_DIR . '/inc/woocommerce/setup.php';
 	require_once WEBIRO_THEME_DIR . '/inc/woocommerce/template-hooks.php';
+	require_once WEBIRO_THEME_DIR . '/inc/woocommerce/archive.php';
+	require_once WEBIRO_THEME_DIR . '/inc/woocommerce/single-product.php';
+	require_once WEBIRO_THEME_DIR . '/inc/woocommerce/cart-checkout.php';
+	require_once WEBIRO_THEME_DIR . '/inc/woocommerce/my-account.php';
 }
