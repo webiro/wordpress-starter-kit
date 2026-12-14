@@ -15,6 +15,13 @@ _No unreleased changes._
 
 ## Theme — Webiro Starter Kit
 
+### [1.4.0] — 2026-12-15
+
+#### Added
+- Persian-first UI Component Kit: template-part variants for headers (5), footers (4), heroes (5), product cards (5), article cards (5), FAQ sections (4), carousels (4), grid layouts (5) and masonry layouts (2), plus primitives (button, badge, alert, tabs, search/newsletter forms, author profile, empty state, modal, dropdown, category filters, localized price, carousel shell, site brand).
+- Kit design tokens (`--wb-shadow-*`, `--wb-z-*`, transitions, Persian line heights), compiled `ui-kit.css`, and accessible carousel/tabs/modal/dropdown behaviour in `app.js` (RTL-aware, reduced-motion respected).
+- Development-only UI Kit showcase at `tooling/ui-kit/showcase.html` and guides in `docs/ui-kit.md` / `docs/component-usage.md`.
+
 ### [1.3.0] — 2026-12-15
 
 #### Added

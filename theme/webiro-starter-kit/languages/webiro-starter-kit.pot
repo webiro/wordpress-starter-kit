@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Webiro Starter Kit 1.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/webiro/wordpress-starter-kit/issues\n"
-"POT-Creation-Date: 2026-12-14 22:00+0000\n"
+"POT-Creation-Date: 2026-12-14 22:38+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -32,7 +32,24 @@ msgid_plural "%s comments"
 msgstr[0] ""
 msgstr[1] ""
 
+#: theme/webiro-starter-kit/template-parts/cards/articles/editorial.php
+#: theme/webiro-starter-kit/template-parts/cards/articles/featured.php
+#: theme/webiro-starter-kit/template-parts/cards/articles/horizontal.php
+#: theme/webiro-starter-kit/template-parts/cards/articles/standard.php
+#: theme/webiro-starter-kit/template-parts/cards/articles/text-only.php
+msgid "%s min read"
+msgstr ""
+
+#: theme/webiro-starter-kit/template-parts/cards/products/compact.php
+#: theme/webiro-starter-kit/template-parts/cards/products/discount.php
+msgid "%s%% off"
+msgstr ""
+
 #: theme/webiro-starter-kit/footer.php
+#: theme/webiro-starter-kit/template-parts/footers/corporate.php
+#: theme/webiro-starter-kit/template-parts/footers/editorial.php
+#: theme/webiro-starter-kit/template-parts/footers/minimal.php
+#: theme/webiro-starter-kit/template-parts/footers/newsletter.php
 msgid "© %s. All rights reserved."
 msgstr ""
 
@@ -69,12 +86,20 @@ msgstr ""
 msgid "Addresses"
 msgstr ""
 
+#: theme/webiro-starter-kit/components/category-filters.php
+msgid "All"
+msgstr ""
+
 #: theme/webiro-starter-kit/inc/woocommerce/archive.php
 msgid "All products"
 msgstr ""
 
 #: theme/webiro-starter-kit/patterns/pricing.php
 msgid "Analytics setup"
+msgstr ""
+
+#: theme/webiro-starter-kit/template-parts/sections/faq-editorial.php
+msgid "Answers, without the sales pitch."
 msgstr ""
 
 #: theme/webiro-starter-kit/inc/woocommerce/my-account.php
@@ -142,8 +167,21 @@ msgstr ""
 msgid "Can we update the site ourselves?"
 msgstr ""
 
+#: theme/webiro-starter-kit/components/carousel.php
+#: theme/webiro-starter-kit/template-parts/ui/carousels/articles.php
+#: theme/webiro-starter-kit/template-parts/ui/carousels/gallery.php
+#: theme/webiro-starter-kit/template-parts/ui/carousels/products.php
+#: theme/webiro-starter-kit/template-parts/ui/carousels/testimonials.php
+msgid "Carousel"
+msgstr ""
+
 #: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+#: theme/webiro-starter-kit/template-parts/headers/shop.php
 msgid "Cart"
+msgstr ""
+
+#: theme/webiro-starter-kit/components/category-filters.php
+msgid "Categories"
 msgstr ""
 
 #: theme/webiro-starter-kit/inc/template-tags.php
@@ -178,6 +216,10 @@ msgstr ""
 msgid "Client retention"
 msgstr ""
 
+#: theme/webiro-starter-kit/components/modal.php
+msgid "Close"
+msgstr ""
+
 #: theme/webiro-starter-kit/inc/enqueue.php
 msgid "Close menu"
 msgstr ""
@@ -198,6 +240,7 @@ msgstr ""
 msgid "Confirmation"
 msgstr ""
 
+#: theme/webiro-starter-kit/template-parts/footers/corporate.php
 #: theme/webiro-starter-kit/template-parts/pages/contact.php
 msgid "Contact"
 msgstr ""
@@ -256,6 +299,10 @@ msgstr ""
 msgid "Email"
 msgstr ""
 
+#: theme/webiro-starter-kit/components/newsletter-form.php
+msgid "Email address"
+msgstr ""
+
 #: theme/webiro-starter-kit/patterns/contact-split.php
 msgid "Email:"
 msgstr ""
@@ -277,6 +324,7 @@ msgid "Five-page site"
 msgstr ""
 
 #: theme/webiro-starter-kit/footer.php
+#: theme/webiro-starter-kit/template-parts/footers/editorial.php
 msgid "Footer"
 msgstr ""
 
@@ -337,6 +385,14 @@ msgstr ""
 msgid "How to reach us"
 msgstr ""
 
+#: theme/webiro-starter-kit/template-parts/cards/products/compact.php
+#: theme/webiro-starter-kit/template-parts/cards/products/discount.php
+#: theme/webiro-starter-kit/template-parts/cards/products/editorial.php
+#: theme/webiro-starter-kit/template-parts/cards/products/horizontal.php
+#: theme/webiro-starter-kit/template-parts/cards/products/minimal.php
+msgid "In stock"
+msgstr ""
+
 #: theme/webiro-starter-kit/patterns/contact-split.php
 msgid "Insert your form plugin shortcode or form block here. Keep the form short: name, email and message are usually enough."
 msgstr ""
@@ -355,6 +411,10 @@ msgstr ""
 
 #: theme/webiro-starter-kit/front-page.php
 msgid "Latest"
+msgstr ""
+
+#: theme/webiro-starter-kit/template-parts/footers/corporate.php
+msgid "Legal"
 msgstr ""
 
 #: theme/webiro-starter-kit/inc/setup.php
@@ -377,6 +437,10 @@ msgstr ""
 msgid "Most popular"
 msgstr ""
 
+#: theme/webiro-starter-kit/template-parts/headers/shop.php
+msgid "My Account"
+msgstr ""
+
 #: theme/webiro-starter-kit/inc/woocommerce/my-account.php
 msgid "Name, email and password"
 msgstr ""
@@ -397,6 +461,7 @@ msgstr ""
 msgid "Newer comments"
 msgstr ""
 
+#: theme/webiro-starter-kit/components/carousel.php
 #: theme/webiro-starter-kit/inc/template-tags.php
 msgid "Next"
 msgstr ""
@@ -435,6 +500,11 @@ msgstr ""
 
 #: theme/webiro-starter-kit/header.php
 #: theme/webiro-starter-kit/inc/enqueue.php
+#: theme/webiro-starter-kit/template-parts/headers/corporate.php
+#: theme/webiro-starter-kit/template-parts/headers/editorial.php
+#: theme/webiro-starter-kit/template-parts/headers/minimal.php
+#: theme/webiro-starter-kit/template-parts/headers/shop.php
+#: theme/webiro-starter-kit/template-parts/headers/transparent.php
 msgid "Open menu"
 msgstr ""
 
@@ -460,6 +530,14 @@ msgstr ""
 
 #: theme/webiro-starter-kit/inc/woocommerce/my-account.php
 msgid "Orders"
+msgstr ""
+
+#: theme/webiro-starter-kit/template-parts/cards/products/compact.php
+#: theme/webiro-starter-kit/template-parts/cards/products/discount.php
+#: theme/webiro-starter-kit/template-parts/cards/products/editorial.php
+#: theme/webiro-starter-kit/template-parts/cards/products/horizontal.php
+#: theme/webiro-starter-kit/template-parts/cards/products/minimal.php
+msgid "Out of stock"
 msgstr ""
 
 #: theme/webiro-starter-kit/404.php
@@ -500,6 +578,7 @@ msgstr ""
 msgid "Posts navigation"
 msgstr ""
 
+#: theme/webiro-starter-kit/components/carousel.php
 #: theme/webiro-starter-kit/inc/template-tags.php
 msgid "Previous"
 msgstr ""
@@ -509,6 +588,11 @@ msgid "Previous post"
 msgstr ""
 
 #: theme/webiro-starter-kit/header.php
+#: theme/webiro-starter-kit/template-parts/headers/corporate.php
+#: theme/webiro-starter-kit/template-parts/headers/editorial.php
+#: theme/webiro-starter-kit/template-parts/headers/minimal.php
+#: theme/webiro-starter-kit/template-parts/headers/shop.php
+#: theme/webiro-starter-kit/template-parts/headers/transparent.php
 msgid "Primary"
 msgstr ""
 
@@ -534,6 +618,18 @@ msgstr ""
 
 #: theme/webiro-starter-kit/inc/woocommerce/single-product.php
 msgid "Questions? %s"
+msgstr ""
+
+#: theme/webiro-starter-kit/template-parts/footers/corporate.php
+msgid "Quick links"
+msgstr ""
+
+#: theme/webiro-starter-kit/template-parts/cards/products/compact.php
+#: theme/webiro-starter-kit/template-parts/cards/products/discount.php
+#: theme/webiro-starter-kit/template-parts/cards/products/editorial.php
+#: theme/webiro-starter-kit/template-parts/cards/products/horizontal.php
+#: theme/webiro-starter-kit/template-parts/cards/products/minimal.php
+msgid "Rated %s out of 5"
 msgstr ""
 
 #: theme/webiro-starter-kit/template-parts/content.php
@@ -580,7 +676,9 @@ msgstr ""
 msgid "Saved payment options"
 msgstr ""
 
+#: theme/webiro-starter-kit/components/search-form.php
 #: theme/webiro-starter-kit/searchform.php
+#: theme/webiro-starter-kit/template-parts/headers/shop.php
 msgid "Search"
 msgstr ""
 
@@ -588,11 +686,16 @@ msgstr ""
 msgid "Search for:"
 msgstr ""
 
+#: theme/webiro-starter-kit/template-parts/headers/shop.php
+msgid "Search products…"
+msgstr ""
+
 #: theme/webiro-starter-kit/inc/template-tags.php
 #: theme/webiro-starter-kit/search.php
 msgid "Search results for “%s”"
 msgstr ""
 
+#: theme/webiro-starter-kit/components/search-form.php
 #: theme/webiro-starter-kit/searchform.php
 msgid "Search…"
 msgstr ""
@@ -637,6 +740,13 @@ msgstr ""
 msgid "Skip to content"
 msgstr ""
 
+#: theme/webiro-starter-kit/template-parts/footers/corporate.php
+#: theme/webiro-starter-kit/template-parts/footers/editorial.php
+#: theme/webiro-starter-kit/template-parts/footers/minimal.php
+#: theme/webiro-starter-kit/template-parts/footers/newsletter.php
+msgid "Social links"
+msgstr ""
+
 #: theme/webiro-starter-kit/patterns/hero-centered.php
 msgid "Start here"
 msgstr ""
@@ -645,8 +755,16 @@ msgstr ""
 msgid "Starter"
 msgstr ""
 
+#: theme/webiro-starter-kit/template-parts/footers/newsletter.php
+msgid "Stay in the loop"
+msgstr ""
+
 #: theme/webiro-starter-kit/patterns/features-grid.php
 msgid "Strategy"
+msgstr ""
+
+#: theme/webiro-starter-kit/components/newsletter-form.php
+msgid "Subscribe"
 msgstr ""
 
 #: theme/webiro-starter-kit/inc/woocommerce/my-account.php
@@ -655,6 +773,10 @@ msgstr ""
 
 #: theme/webiro-starter-kit/patterns/stats.php
 msgid "Support response"
+msgstr ""
+
+#: theme/webiro-starter-kit/components/tabs.php
+msgid "Tabs"
 msgstr ""
 
 #: theme/webiro-starter-kit/inc/template-tags.php
@@ -712,6 +834,10 @@ msgstr ""
 
 #: theme/webiro-starter-kit/patterns/hero-split.php
 msgid "Visual panel"
+msgstr ""
+
+#: theme/webiro-starter-kit/components/newsletter-form.php
+msgid "We only send emails you signed up for. Unsubscribe anytime."
 msgstr ""
 
 #: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
