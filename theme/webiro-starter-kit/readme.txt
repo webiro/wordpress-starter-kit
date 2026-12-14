@@ -1,9 +1,9 @@
 === Webiro Starter Kit ===
 Contributors: webiro
 Requires at least: 6.5
-Tested up to: 6.8
+Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.5.0
+Stable tag: 1.6.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -25,6 +25,10 @@ Persistent functionality (roles, settings, login, branding) belongs to the compa
 No Node.js, Composer or shell access is needed on the production server. Assets are precompiled and included in the package.
 
 == Changelog ==
+
+= 1.6.0 =
+* Redesigned the default header and footer (UI Kit corporate variants) and rebuilt the homepage from kit sections: hero, services, process, latest products/articles, FAQ and CTA.
+* Coming Soon landing has no site header/footer; its launch-date setting is now a date picker.
 
 = 1.5.0 =
 * The site now halts with a clear 503 error when Webiro Core is inactive (recovery paths stay reachable).

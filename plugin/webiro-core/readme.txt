@@ -1,9 +1,9 @@
 === Webiro Core ===
 Contributors: webiro
 Requires at least: 6.5
-Tested up to: 6.8
+Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.2.0
+Stable tag: 1.3.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -35,6 +35,11 @@ Use wp-login.php directly, or add `define( 'WEBIRO_DISABLE_CUSTOM_LOGIN', true )
 No. It intentionally does not include installer or update functionality.
 
 == Changelog ==
+
+= 1.3.0 =
+* Webiro-capable users landing on /wp-admin/ are redirected to the Webiro dashboard.
+* Coming Soon launch date is a date picker; title defaults to «بزودی...» and message to empty.
+* All font settings default to empty (bundled theme fonts), favicon defaults to empty.
 
 = 1.2.0 =
 * Added favicon (PNG) upload and uploaded custom font files (light/regular/bold) with site/admin/both scoping.

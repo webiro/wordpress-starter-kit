@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Webiro Starter Kit 1.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/webiro/wordpress-starter-kit/issues\n"
-"POT-Creation-Date: 2026-12-14 22:56+0000\n"
+"POT-Creation-Date: 2026-12-14 23:20+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -52,6 +52,10 @@ msgstr ""
 #: theme/webiro-starter-kit/template-parts/footers/newsletter.php
 #: theme/webiro-starter-kit/template-parts/ui/coming-soon.php
 msgid "© %s. All rights reserved."
+msgstr ""
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "A clear process, from brief to launch"
 msgstr ""
 
 #: theme/webiro-starter-kit/patterns/hero-centered.php
@@ -164,6 +168,14 @@ msgstr ""
 msgid "By %s"
 msgstr ""
 
+#: theme/webiro-starter-kit/front-page.php
+msgid "Can the site be Persian and English?"
+msgstr ""
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "Can we sell online?"
+msgstr ""
+
 #: theme/webiro-starter-kit/patterns/faq.php
 msgid "Can we update the site ourselves?"
 msgstr ""
@@ -241,6 +253,7 @@ msgstr ""
 msgid "Confirmation"
 msgstr ""
 
+#: theme/webiro-starter-kit/footer.php
 #: theme/webiro-starter-kit/template-parts/footers/corporate.php
 #: theme/webiro-starter-kit/template-parts/pages/contact.php
 msgid "Contact"
@@ -262,6 +275,10 @@ msgstr ""
 #: theme/webiro-starter-kit/patterns/cta-band.php
 #: theme/webiro-starter-kit/template-parts/pages/about.php
 msgid "Contact us"
+msgstr ""
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "Content & SEO"
 msgstr ""
 
 #: theme/webiro-starter-kit/template-parts/ui/coming-soon.php
@@ -288,8 +305,28 @@ msgstr ""
 msgid "Design"
 msgstr ""
 
+#: theme/webiro-starter-kit/front-page.php
+msgid "Design & build"
+msgstr ""
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "Design & development"
+msgstr ""
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "Design and development go hand in hand, tested on real content in both languages."
+msgstr ""
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "Discovery"
+msgstr ""
+
 #: theme/webiro-starter-kit/patterns/faq.php
 msgid "Do you offer support after launch?"
+msgstr ""
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "Do you provide support after launch?"
 msgstr ""
 
 #: theme/webiro-starter-kit/inc/woocommerce/my-account.php
@@ -328,6 +365,10 @@ msgstr ""
 msgid "Explain who this is for, what changes for them and why it matters. Keep it short enough to scan in a few seconds."
 msgstr ""
 
+#: theme/webiro-starter-kit/front-page.php
+msgid "Fast, accessible websites designed for your audience — in Persian and English, RTL and LTR."
+msgstr ""
+
 #: theme/webiro-starter-kit/patterns/pricing.php
 msgid "Five-page site"
 msgstr ""
@@ -349,6 +390,7 @@ msgstr ""
 msgid "For growing teams"
 msgstr ""
 
+#: theme/webiro-starter-kit/front-page.php
 #: theme/webiro-starter-kit/patterns/faq.php
 msgid "Frequently asked questions"
 msgstr ""
@@ -359,6 +401,10 @@ msgstr ""
 
 #: theme/webiro-starter-kit/front-page.php
 msgid "From the blog"
+msgstr ""
+
+#: theme/webiro-starter-kit/header.php
+msgid "Get a quote"
 msgstr ""
 
 #: theme/webiro-starter-kit/patterns/cta-band.php
@@ -394,12 +440,20 @@ msgstr ""
 msgid "Hours:"
 msgstr ""
 
+#: theme/webiro-starter-kit/front-page.php
+msgid "How does a project usually start?"
+msgstr ""
+
 #: theme/webiro-starter-kit/patterns/faq.php
 msgid "How long does a project take?"
 msgstr ""
 
 #: theme/webiro-starter-kit/template-parts/pages/contact.php
 msgid "How to reach us"
+msgstr ""
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "How we work"
 msgstr ""
 
 #: theme/webiro-starter-kit/template-parts/cards/products/compact.php
@@ -430,6 +484,15 @@ msgstr ""
 msgid "Latest"
 msgstr ""
 
+#: theme/webiro-starter-kit/front-page.php
+msgid "Latest products"
+msgstr ""
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "Launch & support"
+msgstr ""
+
+#: theme/webiro-starter-kit/footer.php
 #: theme/webiro-starter-kit/template-parts/footers/corporate.php
 msgid "Legal"
 msgstr ""
@@ -458,6 +521,7 @@ msgstr ""
 msgid "Most popular"
 msgstr ""
 
+#: theme/webiro-starter-kit/header.php
 #: theme/webiro-starter-kit/template-parts/headers/shop.php
 msgid "My Account"
 msgstr ""
@@ -517,6 +581,10 @@ msgstr ""
 
 #: theme/webiro-starter-kit/patterns/pricing.php
 msgid "one-time"
+msgstr ""
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "Online store"
 msgstr ""
 
 #: theme/webiro-starter-kit/header.php
@@ -645,6 +713,7 @@ msgstr ""
 msgid "Questions? %s"
 msgstr ""
 
+#: theme/webiro-starter-kit/footer.php
 #: theme/webiro-starter-kit/template-parts/footers/corporate.php
 msgid "Quick links"
 msgstr ""
@@ -671,6 +740,10 @@ msgstr ""
 
 #: theme/webiro-starter-kit/patterns/cta-band.php
 msgid "Ready for the next step?"
+msgstr ""
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "Replace these starter services with your own offering in a child theme or the front page content."
 msgstr ""
 
 #: theme/webiro-starter-kit/patterns/testimonials.php
@@ -702,6 +775,7 @@ msgid "Saved payment options"
 msgstr ""
 
 #: theme/webiro-starter-kit/components/search-form.php
+#: theme/webiro-starter-kit/header.php
 #: theme/webiro-starter-kit/searchform.php
 #: theme/webiro-starter-kit/template-parts/headers/shop.php
 msgid "Search"
@@ -741,8 +815,16 @@ msgstr ""
 msgid "Services built around one clear outcome"
 msgstr ""
 
+#: theme/webiro-starter-kit/front-page.php
+msgid "Services built around your goals"
+msgstr ""
+
 #: theme/webiro-starter-kit/patterns/features-grid.php
 msgid "Ship a tested package with local assets and a clear handover."
+msgstr ""
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "Shop"
 msgstr ""
 
 #: theme/webiro-starter-kit/front-page.php
@@ -776,10 +858,6 @@ msgstr ""
 msgid "Social links"
 msgstr ""
 
-#: theme/webiro-starter-kit/template-parts/ui/coming-soon.php
-msgid "Something new is on its way"
-msgstr ""
-
 #: theme/webiro-starter-kit/patterns/hero-centered.php
 msgid "Start here"
 msgstr ""
@@ -794,6 +872,10 @@ msgstr ""
 
 #: theme/webiro-starter-kit/patterns/features-grid.php
 msgid "Strategy"
+msgstr ""
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "Structured content and technical SEO foundations that keep working after launch."
 msgstr ""
 
 #: theme/webiro-starter-kit/components/newsletter-form.php
@@ -865,6 +947,10 @@ msgstr ""
 msgid "View all posts"
 msgstr ""
 
+#: theme/webiro-starter-kit/front-page.php
+msgid "View all products"
+msgstr ""
+
 #: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
 msgid "View your orders"
 msgstr ""
@@ -873,8 +959,16 @@ msgstr ""
 msgid "Visual panel"
 msgstr ""
 
+#: theme/webiro-starter-kit/front-page.php
+msgid "We agree on goals, audience and scope before anything is designed."
+msgstr ""
+
 #: theme/webiro-starter-kit/components/newsletter-form.php
 msgid "We only send emails you signed up for. Unsubscribe anytime."
+msgstr ""
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "We ship, then stay available for updates, training and improvements."
 msgstr ""
 
 #: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
@@ -921,20 +1015,41 @@ msgstr ""
 msgid "What is included in the price?"
 msgstr ""
 
+#: theme/webiro-starter-kit/front-page.php
 #: theme/webiro-starter-kit/patterns/features-grid.php
 msgid "What we do"
+msgstr ""
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "With a short discovery conversation about your goals, audience and timeline — then a clear scope and estimate."
 msgstr ""
 
 #: theme/webiro-starter-kit/patterns/pricing.php
 msgid "WooCommerce ready"
 msgstr ""
 
+#: theme/webiro-starter-kit/front-page.php
+msgid "WooCommerce storefronts with clear product pages, simple checkout and honest pricing."
+msgstr ""
+
 #: theme/webiro-starter-kit/patterns/stats.php
 msgid "Years of experience"
 msgstr ""
 
+#: theme/webiro-starter-kit/front-page.php
+msgid "Yes — updates, backups guidance and a handover session so your team can run the site confidently."
+msgstr ""
+
 #: theme/webiro-starter-kit/patterns/faq.php
 msgid "Yes. Content, menus, products and Webiro settings are available to the Site Manager role without installation or core-update access."
+msgstr ""
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "Yes. The theme is Persian-first with full RTL support and works with WPML or Polylang for multilingual sites."
+msgstr ""
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "Yes. WooCommerce shops are supported with product, cart and checkout layouts ready to brand."
 msgstr ""
 
 #: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php

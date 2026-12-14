@@ -15,6 +15,15 @@ _No unreleased changes._
 
 ## Theme — Webiro Starter Kit
 
+### [1.6.0] — 2026-12-15
+
+#### Added
+- New default header and footer (UI Kit corporate-style designs with top contact bar, account/search actions and multi-column footer).
+- Homepage rebuilt from UI Kit sections: split hero, services, process, latest WooCommerce products, latest articles, FAQ and CTA.
+
+#### Changed
+- Coming Soon landing page renders without the site header/footer (standalone document).
+
 ### [1.5.0] — 2026-12-15
 
 #### Added
@@ -33,6 +42,15 @@ _No unreleased changes._
 #### Added
 - Full Persian (`fa_IR`) translation files (`.po`/`.mo`) for the theme.
 - Default page seeding on theme activation (`inc/default-pages.php`): Home, Blog, About Us, Contact Us, Privacy Policy and WooCommerce store pages are created once per slug and existing content is never overwritten. The seeded language is Persian by default; when WPML or Polylang is active the site language is used instead.
+
+### [1.3.0] — 2026-12-15
+
+#### Added
+- Users with the Webiro capability are redirected from the default WordPress dashboard (`/wp-admin/`) to the Webiro dashboard.
+
+#### Changed
+- Coming Soon launch date is now a native date-time picker; its title defaults to «بزودی...» and the message to empty.
+- All font settings (families and custom stack) and the favicon default to empty; empty font settings resolve to the bundled theme fonts.
 
 ### [1.2.0] — 2026-12-15
 

@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Webiro Core 1.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/webiro/wordpress-starter-kit/issues\n"
-"POT-Creation-Date: 2026-12-14 22:56+0000\n"
+"POT-Creation-Date: 2026-12-14 23:20+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,6 +20,10 @@ msgstr ""
 
 #: plugin/webiro-core/includes/settings/class-settings.php
 msgid "%s must be a PNG or ICO image."
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/class-settings.php
+msgid "%s must be a valid date and time."
 msgstr ""
 
 #: plugin/webiro-core/includes/settings/class-settings.php
@@ -169,10 +173,6 @@ msgstr ""
 msgid "Colors, logos and attribution"
 msgstr ""
 
-#: plugin/webiro-core/includes/comingsoon/class-coming-soon.php
-msgid "Coming Soon"
-msgstr ""
-
 #: plugin/webiro-core/includes/settings/schema-general.php
 msgid "Coming Soon message"
 msgstr ""
@@ -235,6 +235,10 @@ msgstr ""
 
 #: plugin/webiro-core/includes/system/class-system-status.php
 msgid "Database"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "Default (bundled theme fonts)"
 msgstr ""
 
 #: plugin/webiro-core/admin/pages/dashboard.php
@@ -612,10 +616,6 @@ msgstr ""
 msgid "Small PNG icon shown in the browser tab. Overrides the WordPress site icon when set."
 msgstr ""
 
-#: plugin/webiro-core/includes/settings/schema-general.php
-msgid "Something new is on its way"
-msgstr ""
-
 #: plugin/webiro-core/includes/system/class-system-status.php
 msgid "SSL/HTTPS"
 msgstr ""
@@ -707,10 +707,6 @@ msgstr ""
 
 #: plugin/webiro-core/includes/settings/schema-typography.php
 msgid "Vazirmatn and Inter are included in the theme (SIL OFL). Choosing \"Custom stack\" keeps full control for projects with a different typeface."
-msgstr ""
-
-#: plugin/webiro-core/includes/settings/schema-general.php
-msgid "We are putting the final touches on this website. Please check back soon."
 msgstr ""
 
 #: plugin/webiro-core/includes/admin/class-admin-menu.php
