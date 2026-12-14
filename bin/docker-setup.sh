@@ -62,10 +62,6 @@ fi
 
 if compose_wp core is-installed --url="$WP_URL" >/dev/null 2>&1; then
   echo "✓ WordPress is already installed."
-  # Existing installs follow WP_LOCALE too (default fa_IR), so the admin,
-  # the branded login and the seeded default pages are Persian out of the box.
-  compose_wp core language install "$WP_LOCALE" >/dev/null 2>&1 || true
-  compose_wp option update WPLANG "$WP_LOCALE" >/dev/null 2>&1 || true
 else
   echo "→ Installing WordPress at ${WP_URL}…"
   compose_wp core install \
@@ -77,6 +73,12 @@ else
     --locale="$WP_LOCALE" \
     --skip-email
 fi
+
+# Always ensure the language pack is present and active (fresh installs on
+# newer WP-CLI do not download it via --locale alone), so the admin, settings
+# panel, branded login and seeded default pages are in WP_LOCALE (fa_IR).
+compose_wp core language install "$WP_LOCALE" >/dev/null 2>&1 || true
+compose_wp option update WPLANG "$WP_LOCALE" >/dev/null 2>&1 || true
 
 echo "→ Activating Webiro Starter Kit theme and Webiro Core plugin…"
 compose_wp theme activate webiro-starter-kit
