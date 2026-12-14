@@ -8,11 +8,11 @@ blockers/assumptions explicitly. Resume from the first unchecked task.
 
 ## In Progress
 
-- None. Resume at T010 (docs/version/commits — docs written, verification passed; commit + push remaining).
+- None. All registered tasks complete; future requests append new T-numbers here first.
 
 ## Pending
 
-- [ ] T010 — Docs (`docs/ui-kit.md`, `docs/component-usage.md`, design-system update, README), version bump, commits and push. Docs and 1.4.0 bump are written; remaining: commit and push.
+- [x] T010 — Docs (`docs/ui-kit.md`, `docs/component-usage.md`, design-system update, README), theme 1.4.0 bump, commits `4908be9`, `a891db4`, `5cf8d04` pushed to `main`.
 
 ## Completed
 
