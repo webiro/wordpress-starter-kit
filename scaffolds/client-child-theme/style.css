@@ -1,0 +1,19 @@
+/*
+Theme Name: Webiro Client
+Theme URI: https://webiro.ir
+Author: Webiro
+Author URI: https://webiro.ir
+Description: Project child theme scaffold for Webiro Starter Kit. Rename this folder and text domain to the client project slug, then add project-specific templates and styles here.
+Template: webiro-starter-kit
+Version: 1.0.0
+Requires at least: 6.5
+Requires PHP: 8.1
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: webiro-client
+*/
+
+/* Project-specific styles.
+ * Keep shared design decisions in Webiro settings and assets/custom/app.css;
+ * use this file for child-theme-only overrides and new project sections.
+ */
