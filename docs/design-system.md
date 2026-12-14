@@ -46,6 +46,17 @@ projects. A project picks its own palette (ui-ux-pro-max can be searched for
 industry-appropriate options), stores it in Webiro Core branding settings, and
 the whole stack — frontend, admin, login, WooCommerce — follows.
 
+## UI Kit structural tokens
+
+`branding.css` also defines the UI Kit's structural tokens (defaults;
+project-tunable via child theme/custom CSS): `--wb-radius-sm` (0.375rem,
+controls), `--wb-shadow-card` / `--wb-shadow-raised`, z-index layers
+(`--wb-z-header: 40`, `--wb-z-dropdown: 60`, `--wb-z-modal: 100`),
+`--wb-transition-fast/base` (150/220ms ease-out), and Persian reading rhythm
+`--wb-line-height-body: 1.9` / `--wb-line-height-heading: 1.45`. Component
+inventory and variants: [ui-kit.md](ui-kit.md); usage:
+[component-usage.md](component-usage.md).
+
 ## Typography
 
 - Bundled local variable fonts only (no external font service): **Vazirmatn**

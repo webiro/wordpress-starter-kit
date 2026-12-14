@@ -245,7 +245,12 @@ must read and actively use before UI work:
   [docs/ui-ux-pro-max.md](docs/ui-ux-pro-max.md).
 
 Token architecture and conventions all design work must reuse (never fork a
-parallel system): [docs/design-system.md](docs/design-system.md). The root
+parallel system): [docs/design-system.md](docs/design-system.md). The reusable
+Persian-first component kit built on those standards (headers, footers,
+heroes, product/article cards, carousels, layouts, FAQ variants and UI
+primitives, with an RTL/LTR dev showcase) is documented in
+[docs/ui-kit.md](docs/ui-kit.md) with PHP examples in
+[docs/component-usage.md](docs/component-usage.md). The root
 `AGENTS.md` contains the mandatory activation rules for agents, including
 client projects built on this kit. Both skills are development-time resources
 and are never included in the release ZIPs.

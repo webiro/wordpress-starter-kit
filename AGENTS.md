@@ -104,6 +104,41 @@ Rules:
     `docs/ui-ux-pro-max.md`. Skills are development-only and must never enter
     release ZIPs (see Golden rule 1 context and `docs/build-and-release.md`).
 
+## Task Tracking and Agent Handoff Protocol
+
+**Permanent. Applies to every user-requested task in this repository.**
+
+The root `tasks.md` is the running record of requested work. It exists so any
+agent can resume mid-task from the file alone, without the prior conversation.
+
+1. **Read first.** Before starting work, read `AGENTS.md` (this file) and
+   `tasks.md`. Continue the first unchecked task; never duplicate work that a
+   previous agent already registered or partially completed.
+2. **Register before implementing.** Break every new user request into small,
+   independently verifiable tasks with stable IDs (`T001`, `T002`, …) and add
+   them to `tasks.md` (Markdown checkboxes) *before* writing implementation
+   code. Note assumptions and scope decisions on the task or under
+   "Assumptions & decisions".
+3. **Work sequentially.** Complete and verify one task before moving to the
+   next. Update `tasks.md` immediately after each task is finished — move it
+   to Completed with its ID and a one-line outcome.
+4. **Never mark unverified work done.** A task is complete only after its
+   implementation *and* its verification (build/lint/runtime/visual check, as
+   applicable) passed. Partially implemented work stays unchecked with the
+   remaining step noted on its line.
+5. **Record blockers explicitly** in the "Blockers" section with what is needed
+   to unblock. Record technical decisions that affect future work under
+   "Assumptions & decisions".
+6. **Preserve history.** Completed tasks are never deleted or renumbered;
+   append new IDs at the end. If a task turns out to be wrong-scoped, note the
+   correction instead of rewriting history silently.
+7. **Handoff state.** Keep `tasks.md` accurate enough that a fresh agent can
+   resume immediately: current task, next tasks, blockers, decisions, and any
+   half-finished state (files touched, what remains).
+8. **Final check.** Before reporting completion to the user, confirm
+   `tasks.md` reflects reality: everything claimed done is checked and
+   verified; everything unfinished is unchecked with its blocker/next step.
+
 ## Golden rules
 
 1. **No runtime build steps.** Production sites run on plain cPanel hosting. All CSS/JS must be precompiled and committed under the package directories. Never add a CDN or external asset URL.

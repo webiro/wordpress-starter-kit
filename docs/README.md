@@ -25,6 +25,8 @@ Detailed guides for the Webiro WordPress Starter Kit. Start with the root [READM
 | [design-system.md](design-system.md) | Designers / developers | Token architecture, typography, spacing, breakpoints, RTL/LTR conventions |
 | [anti-ai-slop.md](anti-ai-slop.md) | Agents / designers | Mandatory anti-generic-AI design standard and review checklist |
 | [ui-ux-pro-max.md](ui-ux-pro-max.md) | Agents / maintainers | Official UI/UX Pro Max skill: location, usage, update procedure |
+| [ui-kit.md](ui-kit.md) | Developers / designers | Persian-first UI component kit: categories, variants, architecture |
+| [component-usage.md](component-usage.md) | Developers | PHP usage examples for UI Kit template parts and components |
 | [customization.md](customization.md) | Developers | Safe client customization workflow |
 | [troubleshooting.md](troubleshooting.md) | Support / developers | Symptom → cause → recovery table |
 
