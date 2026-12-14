@@ -10,6 +10,7 @@
     "node": ">=20.0.0"
   },
   "scripts": {
+    "start": "bash start.sh",
     "build": "npm run build:theme && npm run build:plugin",
     "build:theme": "node tooling/build/build-theme.mjs",
     "build:plugin": "node tooling/build/build-plugin.mjs",

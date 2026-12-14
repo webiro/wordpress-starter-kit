@@ -152,6 +152,7 @@ npm run validate       # integrity checks; must pass before push
 npm run package        # creates dist/webiro-starter-kit.zip and dist/webiro-core.zip
 npm run release:notes  # local preview of release notes (requires GITHUB_* env vars)
 npm run docker:setup   # start the local WordPress test site (Docker Compose)
+./start.sh             # one command: opens Docker, starts the stack, prints credentials
 npm run docker:down    # stop the test site, keep volumes
 npm run docker:reset   # remove containers and volumes
 npm run docker:wp -- plugin list   # WP-CLI inside the test site

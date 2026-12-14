@@ -46,6 +46,19 @@ services:
       - ./theme/webiro-starter-kit:/var/www/html/wp-content/themes/webiro-starter-kit
       - ./plugin/webiro-core:/var/www/html/wp-content/plugins/webiro-core
 
+  phpmyadmin:
+    image: phpmyadmin:5.2-apache
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${WP_PMA_PORT:-8081}:80"
+    environment:
+      PMA_HOST: db
+      PMA_PORT: 3306
+      UPLOAD_LIMIT: 256M
+
   wpcli:
     image: wordpress:cli
     profiles: ["tools"]

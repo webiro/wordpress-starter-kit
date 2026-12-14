@@ -40,7 +40,8 @@ Webiro Starter Kit gives agencies and developers a clean, maintainable foundatio
 ├── tooling/build/                # Node build, validation, packaging scripts
 ├── tooling/docker/               # Local environment bootstrap
 ├── bin/                          # Docker setup/reset/WP-CLI helpers
-├── compose.yaml                  # WordPress + MariaDB test stack
+├── start.sh                      # One-command local environment (Docker + credentials)
+├── compose.yaml                  # WordPress + MariaDB + phpMyAdmin test stack
 ├── docs/                         # Detailed developer and operator documentation
 ├── .github/workflows/release.yml # CI release pipeline (both ZIPs)
 ├── AGENTS.md                     # Guidance for coding agents/contributors
@@ -85,7 +86,8 @@ npm run package
 To test locally with Docker instead of a manual WordPress install:
 
 ```bash
-npm run docker:setup   # starts WordPress + MariaDB, installs and activates both packages
+./start.sh             # one command: opens Docker, starts the stack, prints credentials
+npm run docker:setup   # or the lower-level setup without the friendly wrapper
 ```
 
 Upload the resulting ZIPs from `dist/`:
@@ -420,6 +422,7 @@ npm run package   # build dist/*.zip
 ### Docker test environment
 
 ```bash
+npm start              # one command: Docker, WordPress, admin account and credentials
 npm run docker:setup   # create .env, start WordPress + MariaDB, install and activate
 npm run docker:wp -- plugin list
 npm run docker:seed    # create default pages and menus (idempotent)
@@ -427,7 +430,7 @@ npm run docker:down
 npm run docker:reset   # destroy local database/uploads
 ```
 
-The stack mounts the theme and plugin directly from this checkout, so PHP/CSS/JS changes are reflected immediately (run `npm run build` for compiled assets). Local passwords are generated into the gitignored `.env`. See [docs/docker.md](docs/docker.md) for ports, credentials, WP-CLI and troubleshooting.
+The stack mounts the theme and plugin directly from this checkout, so PHP/CSS/JS changes are reflected immediately (run `npm run build` for compiled assets). Database passwords are generated into the gitignored `.env`; `start.sh` pins and prints the local administrator account and also exposes phpMyAdmin on `http://localhost:8081`. See [docs/docker.md](docs/docker.md) for ports, credentials, WP-CLI and troubleshooting.
 
 `npm run dev` rebuilds assets as source files change. There is no hot-reload server; use the Docker stack above or another local WordPress environment and reload the browser.
 

@@ -40,8 +40,8 @@ compose_wp() {
   docker compose --profile tools run --rm wpcli wp "$@"
 }
 
-echo "→ Starting WordPress and MariaDB…"
-docker compose up -d db wordpress
+echo "→ Starting WordPress, MariaDB and phpMyAdmin…"
+docker compose up -d db wordpress phpmyadmin
 
 echo "→ Waiting for WordPress container to create wp-config.php…"
 ready=0
@@ -85,6 +85,7 @@ if [[ "${WP_SEED_CONTENT:-1}" != "0" ]]; then
   compose_wp eval-file wp-content/tooling/docker/seed-content.php || echo "Seed skipped (run npm run docker:seed later)."
 fi
 
+if [[ "${WEBIRO_SETUP_QUIET:-0}" != "1" ]]; then
 cat <<EOF
 
 ✓ WordPress test site is ready.
@@ -92,9 +93,11 @@ cat <<EOF
   Site:      ${WP_URL}
   Admin:     ${WP_URL}/wp-admin/
   Branded:   ${WP_URL}/wb-admin/
+  phpMyAdmin: http://localhost:${WP_PMA_PORT:-8081}
   Username:  ${WP_ADMIN_USER}
   Password:  stored in .env (WP_ADMIN_PASSWORD)
   WP-CLI:    npm run docker:wp -- plugin list
   Stop:      npm run docker:down
   Reset:     npm run docker:reset
 EOF
+fi

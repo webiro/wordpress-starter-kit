@@ -13,12 +13,27 @@ only and is never included in the theme or plugin ZIPs.
 ## Quick start
 
 ```bash
-npm install            # first time only
+npm install     # first time only
+./start.sh      # or: npm start
+```
+
+`./start.sh` is the friendly one-command path. It opens Docker Desktop when the
+engine is not running, creates `.env` with random local database passwords,
+starts WordPress, MariaDB and phpMyAdmin, installs and activates both packages,
+seeds the default pages and sets a known local administrator account. The
+administrator username and password are printed at the top of the terminal
+immediately, and again in the summary at the end. Override them by editing
+`WP_ADMIN_USER`, `WP_ADMIN_PASSWORD` and `WP_ADMIN_DISPLAY_NAME` in `.env`.
+
+For the lower-level path:
+
+```bash
 npm run docker:setup   # creates .env on first run, starts containers, installs WP
 ```
 
-Open `http://localhost:8080`. The setup script prints the admin URL, branded
-login URL and username. Passwords are generated randomly and stored only in the
+Open `http://localhost:8080` for the site and `http://localhost:8081` for
+phpMyAdmin. The setup script prints the admin URL, branded login URL and
+username. Database passwords are generated randomly and stored only in the
 gitignored `.env` file.
 
 On first setup it also creates the default Home, Blog, About Us, Contact Us and
@@ -36,6 +51,9 @@ Footer and Legal menus. Set `WP_SEED_CONTENT=0` in `.env` to skip this.
   repository `tooling/` directory is mounted read-only at
   `/var/www/html/wp-content/tooling`, so the page seeder can run with
   `wp eval-file`.
+- `phpmyadmin` — phpMyAdmin 5.2 on `http://localhost:8081`, preconfigured to
+  connect to the `db` service. Sign in with `WP_DB_USER` / `WP_DB_PASSWORD` from
+  `.env`. Change the port with `WP_PMA_PORT`.
 
 Because the theme and plugin are mounted directly from the checkout, editing
 PHP/CSS/JS in the repository is reflected immediately. Run `npm run build` after
@@ -45,6 +63,7 @@ changing Tailwind/JS sources so the compiled assets are refreshed.
 
 | Command | Purpose |
 | --- | --- |
+| `npm start` (`./start.sh`) | One command: Docker, full stack, admin account and credentials |
 | `npm run docker:setup` | Start stack and install/activate theme + plugin |
 | `npm run docker:up` | Start containers without running installation |
 | `npm run docker:down` | Stop containers (data volumes kept) |
