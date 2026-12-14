@@ -1,0 +1,677 @@
+# Copyright (C) 2026 Webiro
+# This file is distributed under the GNU GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Webiro Core 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/webiro/wordpress-starter-kit/issues\n"
+"POT-Creation-Date: 2026-12-14 19:41+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: webiro-core\n"
+
+#: plugin/webiro-core/includes/settings/class-settings.php
+msgid "%s must be a valid email address."
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/class-settings.php
+msgid "%s must be a valid hex color."
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/class-settings.php
+msgid "%s must be a valid URL."
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+msgid "A client-friendly role with content, WooCommerce and Webiro settings access — but no plugin/theme installation, core updates or file editing."
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-branding.php
+msgid "Accent color"
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Active plugins"
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Active theme"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "Admin & login font"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-customization.php
+msgid "Admin CSS"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-general.php
+msgid "Admin experience"
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Allowed"
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Allowed — recommend disabling in production"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-customization.php
+msgid "Applied only to Webiro admin screens and the branded login page. Frontend project CSS belongs in the theme file assets/custom/app.css."
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "Applied to the frontend root font size. Keep 16px for accessible defaults."
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "Applied to the WordPress admin (can be disabled with the webiro_core_apply_admin_typography filter) and the branded login page."
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-branding.php
+msgid "Attribution"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/settings.php
+msgid "Back to dashboard"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/login.php
+msgid "Back to site"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-branding.php
+msgid "Base color behind the glass login panel. A subtle local geometric pattern is layered on top."
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "Base font size (px)"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "Body font"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-branding.php
+msgid "Brand identity is centralized here and exposed as CSS variables, PHP values and JavaScript configuration. The defaults identify Webiro; replace them for each client project."
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-branding.php
+msgid "Brand logo"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-branding.php
+msgid "Brand name"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-branding.php
+msgid "Brand names and logos. All images are stored locally in the Media Library."
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Branded login"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+msgid "Branded route and recovery"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+#: plugin/webiro-core/includes/settings/schema-branding.php
+msgid "Branding"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/class-settings.php
+msgid "Choose a login slug that is not empty and not a reserved WordPress path (for example: wb-admin)."
+msgstr ""
+
+#: plugin/webiro-core/includes/admin/class-admin-assets.php
+msgid "Choose image"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-branding.php
+msgid "Colors"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+msgid "Colors, logos and attribution"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/login.php
+msgid "Continue to %s"
+msgstr ""
+
+#: plugin/webiro-core/includes/admin/class-admin-assets.php
+msgid "Copied to clipboard."
+msgstr ""
+
+#: plugin/webiro-core/includes/admin/class-admin-assets.php
+msgid "Copy failed. Select the text manually."
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Copy report"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+msgid "Create a user"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-branding.php
+msgid "Credit text"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-branding.php
+msgid "Credit URL"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-customization.php
+msgid "Custom CSS"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "Custom font stack"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "Custom stack (use the field below)"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-customization.php
+msgid "Customization"
+msgstr ""
+
+#: plugin/webiro-core/includes/admin/class-admin-menu.php
+msgid "Dashboard"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-general.php
+msgid "Dashboard introduction"
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Database"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Disabled"
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Disabled (using wp-login.php)"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-general.php
+msgid "Enable branded login page"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Enabled"
+msgstr ""
+
+#: plugin/webiro-core/includes/login/class-login.php
+msgid "Enter your username or email and password."
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Environment"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+msgid "Environment diagnostics"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-customization.php
+msgid "Escape hatches for client-specific adjustments. Keep custom CSS small and documented in the project changelog."
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "File editor (DISALLOW_FILE_EDIT)"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "Font families"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "Fonts are bundled locally; no external font service is contacted. The theme loads its font files, while the plugin exposes the chosen stacks to admin and login screens."
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/login.php
+msgid "Forgot your password?"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-general.php
+msgid "General"
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Hardening"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "Heading font"
+msgstr ""
+
+#: plugin/webiro-core/includes/admin/class-admin-assets.php
+msgid "Hide password"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "HTTPS"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-branding.php
+msgid "Identity"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Integrations"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "Inter (Latin)"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "LiteSpeed Cache"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+msgid "Local fonts and scale"
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Locale"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+msgid "Login"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-general.php
+msgid "Login access"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-general.php
+msgid "Login access and day-to-day administration."
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-branding.php
+msgid "Login background"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-customization.php
+msgid "Login CSS"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-branding.php
+msgid "Login logo"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-general.php
+msgid "Login slug"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Login URL"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-branding.php
+msgid "Logo displayed on the branded login page. Falls back to the brand logo, then to the bundled Webiro wordmark."
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Max execution time"
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Max post size"
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Max upload size"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Multilingual"
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "No"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+msgid "No account is created automatically. An administrator assigns the role to a user."
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+msgid "None"
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "None (database fallback)"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "None detected"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Not active"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Object cache"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-branding.php
+msgid "Optional horizontal logo (SVG or PNG) used in Webiro admin screens. The theme uses the WordPress custom logo on the frontend."
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/login.php
+msgid "Password"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-general.php
+msgid "Path used for the branded login (default: /wb-admin). Reserved WordPress paths are rejected. On plain permalinks the URL falls back to /?webiro_login=1."
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Permalinks"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+msgid "Persistent"
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Persistent object cache"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "PHP"
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "PHP extensions"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "PHP memory limit"
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Plain (login uses ?webiro_login=1)"
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Plugin/theme installer (DISALLOW_FILE_MODS)"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-branding.php
+msgid "Primary color"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+msgid "Quick actions"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/class-settings.php
+msgid "Read-only diagnostics for support and hosting checks."
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/login.php
+msgid "Remember me"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/class-settings.php
+msgid "Remove"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/settings.php
+msgid "Save changes"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "Scale"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-customization.php
+msgid "Scoped to .webiro-admin. Do not use it to hide security or update controls."
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-customization.php
+msgid "Scoped to the branded login page body."
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-branding.php
+msgid "Secondary color"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/class-settings.php
+msgid "Select image"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "SEO plugin"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-general.php
+msgid "Serves the Webiro login experience and points WordPress login URLs to it. Disable to restore the default wp-login.php entry point."
+msgstr ""
+
+#: plugin/webiro-core/includes/admin/class-admin-menu.php
+#: plugin/webiro-core/webiro-core.php
+msgid "Settings"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-branding.php
+msgid "Show attribution"
+msgstr ""
+
+#: plugin/webiro-core/includes/admin/class-admin-assets.php
+msgid "Show password"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-general.php
+msgid "Shown at the top of the Webiro dashboard. Leave empty to hide it."
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-branding.php
+msgid "Shown in the WordPress admin footer and on the custom login page. Replace it with client-specific wording when appropriate."
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/login.php
+msgid "Sign in"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/login.php
+msgid "Sign in · %s"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+msgid "Signed in as %s"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+msgid "Site at a glance"
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Site Manager users"
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "SSL/HTTPS"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/class-settings.php
+msgid "System"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+msgid "System status"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "System UI (no bundled font)"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-general.php
+msgid "The branded login route is an alternative front door. wp-login.php always remains functional for recovery, password resets and security plugins."
+msgstr ""
+
+#: plugin/webiro-core/includes/login/class-login.php
+msgid "The username or password is incorrect. Please try again."
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+msgid "Theme"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-general.php
+msgid "These options affect authenticated administrators only."
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-branding.php
+msgid "These values become CSS custom properties (--wb-color-*) and are never hardcoded in templates."
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Timezone"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "Typography"
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Unknown"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-branding.php
+msgid "Use plain text only. The URL below is appended automatically."
+msgstr ""
+
+#: plugin/webiro-core/includes/admin/class-admin-assets.php
+msgid "Use this image"
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Use this report when requesting hosting or plugin support. It contains no secrets."
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-branding.php
+msgid "Used in the admin footer, login page, dashboard and frontend configuration. Does not rename the WordPress site title."
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "Used when any family above is set to \"Custom stack\". Provide a full CSS font-family stack. Only letters, numbers, quotes, commas, dots, underscores and hyphens are allowed."
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/login.php
+msgid "Username or email"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "Vazirmatn (Persian, Arabic and Latin)"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "Vazirmatn and Inter are included in the theme (SIL OFL). Choosing \"Custom stack\" keeps full control for projects with a different typeface."
+msgstr ""
+
+#: plugin/webiro-core/includes/admin/class-admin-menu.php
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Webiro"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+#: plugin/webiro-core/admin/pages/settings.php
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Webiro Core"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/class-settings.php
+msgid "Webiro Core settings"
+msgstr ""
+
+#: plugin/webiro-core/includes/admin/class-admin-menu.php
+msgid "Webiro Dashboard"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/settings.php
+#: plugin/webiro-core/includes/admin/class-admin-menu.php
+msgid "Webiro Settings"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/settings.php
+msgid "Webiro settings sections"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+#: plugin/webiro-core/includes/roles/class-roles.php
+msgid "Webiro Site Manager"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-general.php
+msgid "Welcome to your Webiro-managed website. Use the shortcuts below to manage content, branding and system health."
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "WooCommerce"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "WordPress"
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "WordPress & server"
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "WP_DEBUG"
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "WP_DEBUG_LOG"
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "Yes"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/settings.php
+#: plugin/webiro-core/includes/admin/class-admin-menu.php
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: plugin/webiro-core/includes/system/class-system-status.php
+msgid "You do not have permission to view this report."
+msgstr ""

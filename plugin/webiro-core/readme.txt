@@ -1,0 +1,44 @@
+=== Webiro Core ===
+Contributors: webiro
+Requires at least: 6.5
+Tested up to: 6.8
+Requires PHP: 8.1
+Stable tag: 1.0.0
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
+Shared Webiro functionality: branded admin dashboard, extensible settings, branding, custom login, site manager role and diagnostics.
+
+== Description ==
+
+Webiro Core is theme-independent. It provides the Webiro admin menu, centralized branding, typography configuration, a branded login route, an extensible Settings API, a restricted Webiro Site Manager role, system diagnostics and integration hooks for SEO, WooCommerce and LiteSpeed Cache.
+
+The branded login posts to WordPress's standard authentication flow. wp-login.php remains available for recovery, password resets and two-factor authentication plugins.
+
+No administrator account and no password is created on activation.
+
+== Installation ==
+
+1. Upload `webiro-core.zip` via Plugins → Add New → Upload Plugin.
+2. Activate the plugin.
+3. Open the Webiro menu in the admin sidebar.
+4. Configure branding, typography and login settings.
+
+== Frequently Asked Questions ==
+
+= How do I recover access if the custom login page breaks? =
+
+Use wp-login.php directly, or add `define( 'WEBIRO_DISABLE_CUSTOM_LOGIN', true );` to wp-config.php.
+
+= Does this plugin install or update themes/plugins? =
+
+No. It intentionally does not include installer or update functionality.
+
+== Changelog ==
+
+= 1.0.0 =
+* Initial release: admin dashboard, settings API, branding, typography, custom login, site manager role, system status, LiteSpeed and WooCommerce integration hooks.
+
+== Copyright ==
+
+Webiro Core is distributed under the terms of the GNU GPL v2 or later.

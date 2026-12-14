@@ -1,0 +1,427 @@
+/*
+ * Webiro admin dashboard & settings.
+ *
+ * Every selector is scoped to .webiro-admin (or a Webiro-specific class) so
+ * third-party plugin screens are never affected.
+ */
+
+.webiro-admin {
+  --wb-admin-radius: 16px;
+  --wb-admin-border: #e2e8f0;
+  --wb-admin-muted: #64748b;
+  font-family: var(--wb-font-admin, system-ui, -apple-system, "Segoe UI", sans-serif);
+  color: var(--wb-color-text, #1e293b);
+  max-width: 1180px;
+  margin-top: 1.25rem;
+}
+
+.webiro-admin * {
+  box-sizing: border-box;
+}
+
+.webiro-admin h1,
+.webiro-admin h2 {
+  font-family: var(--wb-font-heading, var(--wb-font-admin));
+}
+
+.webiro-admin__hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.5rem 1.75rem;
+  border-radius: var(--wb-admin-radius);
+  background:
+    radial-gradient(circle at 100% 0%, color-mix(in srgb, var(--wb-color-accent, #16a3a3) 55%, transparent), transparent 45%),
+    linear-gradient(135deg, var(--wb-color-primary, #0b1f3a), var(--wb-color-secondary, #12365f));
+  color: #fff;
+  box-shadow: 0 18px 40px rgba(2, 8, 23, 0.18);
+}
+
+.webiro-admin__hero--compact {
+  padding: 1.15rem 1.5rem;
+}
+
+.webiro-admin__brand {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.webiro-admin__logo {
+  width: auto;
+  max-width: 190px;
+  max-height: 52px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 0.45rem 0.65rem;
+  object-fit: contain;
+}
+
+.webiro-admin__eyebrow {
+  margin: 0 0 0.2rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+
+.webiro-admin__hero h1 {
+  margin: 0;
+  font-size: 1.7rem;
+  line-height: 1.15;
+  color: #fff;
+}
+
+.webiro-admin__welcome {
+  margin: 0;
+  font-size: 0.8125rem;
+  opacity: 0.8;
+}
+
+.webiro-admin__intro {
+  margin: 1.25rem 0;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--wb-admin-border);
+  border-inline-start: 4px solid var(--wb-color-accent, #16a3a3);
+  border-radius: 12px;
+  background: #fff;
+  color: #334155;
+}
+
+.webiro-admin__intro p {
+  margin: 0;
+}
+
+.webiro-admin__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin: 1.5rem 0;
+}
+
+.webiro-card {
+  background: #fff;
+  border: 1px solid var(--wb-admin-border);
+  border-radius: var(--wb-admin-radius);
+  padding: 1.4rem 1.5rem;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+}
+
+.webiro-card--wide {
+  grid-column: 1 / -1;
+}
+
+.webiro-card h2 {
+  margin: 0 0 0.9rem;
+  font-size: 1rem;
+  letter-spacing: -0.01em;
+  color: #0f172a;
+}
+
+.webiro-card p {
+  margin: 0 0 0.75rem;
+  color: #475569;
+  font-size: 0.875rem;
+  line-height: 1.55;
+}
+
+.webiro-card p:last-child {
+  margin-bottom: 0;
+}
+
+.webiro-muted {
+  color: var(--wb-admin-muted) !important;
+  font-size: 0.8125rem;
+}
+
+.webiro-quick-links {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.webiro-quick-link {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--wb-admin-border);
+  border-radius: 12px;
+  background: #f8fafc;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.15s ease, transform 0.15s ease, background-color 0.15s ease;
+}
+
+.webiro-quick-link:hover,
+.webiro-quick-link:focus-visible {
+  border-color: var(--wb-color-primary, #0b1f3a);
+  background: #fff;
+  transform: translateY(-1px);
+  color: inherit;
+}
+
+.webiro-quick-link__label {
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: #0f172a;
+}
+
+.webiro-quick-link__desc {
+  font-size: 0.75rem;
+  color: var(--wb-admin-muted);
+  line-height: 1.4;
+}
+
+.webiro-kv {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.webiro-kv li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 0.8125rem;
+}
+
+.webiro-kv li:last-child {
+  border-bottom: 0;
+}
+
+.webiro-kv span {
+  color: var(--wb-admin-muted);
+}
+
+.webiro-kv strong {
+  font-weight: 600;
+  color: #0f172a;
+  text-align: end;
+}
+
+.webiro-admin__footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+  padding: 1rem 0.25rem;
+  border-top: 1px solid var(--wb-admin-border);
+  color: var(--wb-admin-muted);
+  font-size: 0.75rem;
+}
+
+.webiro-admin__footer a {
+  color: var(--wb-color-primary, #0b1f3a);
+  text-decoration: none;
+}
+
+/* ------------------------------------------------------------ settings page */
+.webiro-settings__intro {
+  margin: 0.9rem 0 1.25rem;
+  max-width: 78ch;
+  color: #475569;
+  font-size: 0.875rem;
+}
+
+.webiro-admin .nav-tab-wrapper {
+  border-bottom: 1px solid var(--wb-admin-border);
+  padding-bottom: 0;
+  margin-bottom: 1.25rem;
+}
+
+.webiro-admin .nav-tab {
+  border-radius: 8px 8px 0 0;
+  font-size: 0.8125rem;
+}
+
+.webiro-admin .nav-tab-active,
+.webiro-admin .nav-tab-active:hover {
+  background: #fff;
+  border-bottom-color: #fff;
+  color: var(--wb-color-primary, #0b1f3a);
+}
+
+.webiro-settings__form,
+.webiro-settings__panel {
+  background: #fff;
+  border: 1px solid var(--wb-admin-border);
+  border-radius: var(--wb-admin-radius);
+  padding: 1.5rem 1.75rem;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+}
+
+.webiro-settings__form h2 {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #f1f5f9;
+  font-size: 1rem;
+}
+
+.webiro-settings__form h2:first-of-type {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+
+.webiro-settings__form .form-table th {
+  width: 220px;
+  font-weight: 600;
+}
+
+.webiro-field input.regular-text,
+.webiro-field textarea,
+.webiro-field select {
+  max-width: 480px;
+}
+
+.webiro-field textarea.code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.8125rem;
+}
+
+.webiro-field .description {
+  max-width: 62ch;
+}
+
+.webiro-checkbox {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.webiro-color-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.webiro-color-wrap code {
+  background: #f1f5f9;
+}
+
+.webiro-color-input {
+  width: 48px;
+  height: 34px;
+  padding: 2px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.webiro-image-field img {
+  max-width: 180px;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid var(--wb-admin-border);
+  background: #f8fafc;
+  padding: 0.35rem;
+  margin-bottom: 0.6rem;
+}
+
+/* ------------------------------------------------------------- system report */
+.webiro-system__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.webiro-system__section {
+  margin-bottom: 1.5rem;
+}
+
+.webiro-system__section h2 {
+  margin: 0 0 0.5rem;
+  font-size: 0.95rem;
+}
+
+.webiro-system__table th {
+  width: 240px;
+  font-weight: 600;
+}
+
+.webiro-system__table td {
+  word-break: break-word;
+}
+
+.webiro-status--warn {
+  color: #b45309;
+  font-weight: 600;
+}
+
+.webiro-status--ok {
+  color: #15803d;
+}
+
+.webiro-status--info {
+  color: #0f172a;
+}
+
+/* --------------------------------------------------------------- responsive */
+@media (max-width: 960px) {
+  .webiro-quick-links {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 782px) {
+  .webiro-admin__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .webiro-admin__hero {
+    padding: 1.1rem 1.25rem;
+  }
+
+  .webiro-admin__logo {
+    max-width: 140px;
+  }
+
+  .webiro-admin__hero h1 {
+    font-size: 1.35rem;
+  }
+
+  .webiro-settings__form,
+  .webiro-settings__panel {
+    padding: 1.1rem;
+  }
+
+  .webiro-settings__form .form-table th {
+    width: auto;
+  }
+}
+
+@media (max-width: 520px) {
+  .webiro-quick-links {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .webiro-quick-link {
+    transition: none;
+  }
+
+  .webiro-quick-link:hover {
+    transform: none;
+  }
+}
+
+/* RTL: logical properties cover most cases; keep numeric system columns LTR. */
+[dir="rtl"] .webiro-admin .webiro-status,
+[dir="rtl"] .webiro-admin code {
+  direction: ltr;
+  unicode-bidi: embed;
+  text-align: start;
+}
