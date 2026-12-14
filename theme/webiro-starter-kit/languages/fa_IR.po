@@ -1,0 +1,789 @@
+# Copyright (C) 2026 Webiro
+# This file is distributed under the GNU GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Webiro Starter Kit 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/webiro/wordpress-starter-kit/issues\n"
+"POT-Creation-Date: 2026-12-14 20:35+0000\n"
+"PO-Revision-Date: 2026-12-15 12:00+0000\n"
+"Last-Translator: Webiro\n"
+"Language-Team: Persian\n"
+"Language: fa_IR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: webiro-starter-kit\n"
+
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d فایل"
+msgstr[1] "%d فایل"
+
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+msgid "%d order"
+msgid_plural "%d orders"
+msgstr[0] "%d سفارش"
+msgstr[1] "%d سفارش"
+
+#: theme/webiro-starter-kit/comments.php
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s دیدگاه"
+msgstr[1] "%s دیدگاه"
+
+#: theme/webiro-starter-kit/footer.php
+msgid "© %s. All rights reserved."
+msgstr "© %s. تمامی حقوق محفوظ است."
+
+#: theme/webiro-starter-kit/patterns/hero-centered.php
+msgid "A clear promise goes here"
+msgstr "یک وعدهٔ روشن اینجا قرار می‌گیرد"
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "A flexible WordPress foundation for your next project."
+msgstr "پایه‌ای انعطاف‌پذیر از WordPress برای پروژهٔ بعدی شما."
+
+#: theme/webiro-starter-kit/front-page.php
+#: theme/webiro-starter-kit/template-parts/pages/about.php
+msgid "About us"
+msgstr "دربارهٔ ما"
+
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+msgid "Account details"
+msgstr "جزئیات حساب"
+
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+msgid "Account shortcuts"
+msgstr "میان‌برهای حساب"
+
+#: theme/webiro-starter-kit/patterns/contact-split.php
+msgid "Add a short expectation for the reply, office hours and the best way to reach you."
+msgstr "انتظار کوتاهی از پاسخ، ساعات کاری و بهترین روش ارتباط با خود را اضافه کنید."
+
+#: theme/webiro-starter-kit/template-parts/pages/contact.php
+msgid "Address"
+msgstr "نشانی"
+
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+msgid "Addresses"
+msgstr "نشانی‌ها"
+
+#: theme/webiro-starter-kit/inc/woocommerce/archive.php
+msgid "All products"
+msgstr "همهٔ محصولات"
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Analytics setup"
+msgstr "راه‌اندازی آمار و تحلیل"
+
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+msgid "Ask about an order"
+msgstr "پرسش دربارهٔ سفارش"
+
+#: theme/webiro-starter-kit/404.php
+msgid "Back to home"
+msgstr "بازگشت به خانه"
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Basic SEO setup"
+msgstr "راه‌اندازی سئوی پایه"
+
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+msgid "Billing and shipping"
+msgstr "صورتحساب و ارسال"
+
+#: theme/webiro-starter-kit/home.php
+msgid "Blog"
+msgstr "وبلاگ"
+
+#: theme/webiro-starter-kit/inc/setup.php
+msgid "Blog Sidebar"
+msgstr "نوار کناری وبلاگ"
+
+#: theme/webiro-starter-kit/home.php
+msgid "Blog topics"
+msgstr "موضوعات وبلاگ"
+
+#: theme/webiro-starter-kit/patterns/hero-split.php
+msgid "Book a call"
+msgstr "رزرو تماس"
+
+#: theme/webiro-starter-kit/inc/template-tags.php
+#: theme/webiro-starter-kit/inc/woocommerce/template-hooks.php
+msgid "Breadcrumb"
+msgstr "مسیر راهنما"
+
+#: theme/webiro-starter-kit/inc/woocommerce/template-hooks.php
+msgid "Browse products"
+msgstr "مرور محصولات"
+
+#: theme/webiro-starter-kit/inc/woocommerce/archive.php
+msgid "Browse the full catalog"
+msgstr "مرور کامل کاتالوگ"
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "Browse the shop"
+msgstr "مرور فروشگاه"
+
+#: theme/webiro-starter-kit/inc/woocommerce/archive.php
+msgid "Browsing %s"
+msgstr "در حال مرور %s"
+
+#: theme/webiro-starter-kit/patterns/hero-split.php
+msgid "Built for the work you repeat"
+msgstr "ساخته‌شده برای کاری که تکرار می‌کنید"
+
+#: theme/webiro-starter-kit/inc/template-tags.php
+msgid "By %s"
+msgstr "نوشتهٔ %s"
+
+#: theme/webiro-starter-kit/patterns/faq.php
+msgid "Can we update the site ourselves?"
+msgstr "آیا می‌توانیم خودمان سایت را به‌روزرسانی کنیم؟"
+
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+msgid "Cart"
+msgstr "سبد خرید"
+
+#: theme/webiro-starter-kit/inc/template-tags.php
+msgid "Categories:"
+msgstr "دسته‌ها:"
+
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+msgid "Checkout"
+msgstr "تسویه حساب"
+
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+msgid "Checkout progress"
+msgstr "مراحل تسویه حساب"
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Choose Growth"
+msgstr "طرح رشد را انتخاب کنید"
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Choose Starter"
+msgstr "طرح پایه را انتخاب کنید"
+
+#: theme/webiro-starter-kit/patterns/features-grid.php
+msgid "Clarify the audience, offer and next step before design starts."
+msgstr "پیش از شروع طراحی، مخاطب، پیشنهاد و گام بعدی را روشن کنید."
+
+#: theme/webiro-starter-kit/patterns/testimonials.php
+msgid "Client name, Company"
+msgstr "نام مشتری، شرکت"
+
+#: theme/webiro-starter-kit/patterns/stats.php
+msgid "Client retention"
+msgstr "حفظ مشتری"
+
+#: theme/webiro-starter-kit/inc/enqueue.php
+msgid "Close menu"
+msgstr "بستن منو"
+
+#: theme/webiro-starter-kit/inc/enqueue.php
+msgid "Collapse submenu"
+msgstr "بستن زیرمنو"
+
+#: theme/webiro-starter-kit/comments.php
+msgid "Comments are closed."
+msgstr "دیدگاه‌ها بسته شده‌اند."
+
+#: theme/webiro-starter-kit/patterns/features-grid.php
+msgid "Compose from the starter components instead of reinventing every page."
+msgstr "به‌جای ساختن دوبارهٔ هر صفحه، از اجزای آمادهٔ استارتر استفاده کنید."
+
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+msgid "Confirmation"
+msgstr "تأیید"
+
+#: theme/webiro-starter-kit/template-parts/pages/contact.php
+msgid "Contact"
+msgstr "تماس"
+
+#: theme/webiro-starter-kit/template-parts/pages/contact.php
+msgid "Contact details"
+msgstr "اطلاعات تماس"
+
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+msgid "Contact support"
+msgstr "تماس با پشتیبانی"
+
+#: theme/webiro-starter-kit/front-page.php
+#: theme/webiro-starter-kit/inc/woocommerce/archive.php
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+#: theme/webiro-starter-kit/inc/woocommerce/single-product.php
+#: theme/webiro-starter-kit/patterns/cta-band.php
+#: theme/webiro-starter-kit/template-parts/pages/about.php
+msgid "Contact us"
+msgstr "با ما تماس بگیرید"
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Custom components"
+msgstr "اجزای سفارشی"
+
+#: theme/webiro-starter-kit/patterns/features-grid.php
+msgid "Delivery"
+msgstr "تحویل"
+
+#: theme/webiro-starter-kit/patterns/faq.php
+msgid "Describe the support window, response expectations and how to request help."
+msgstr "بازهٔ پشتیبانی، زمان پاسخ‌گویی و روش درخواست کمک را توضیح دهید."
+
+#: theme/webiro-starter-kit/patterns/features-grid.php
+msgid "Design"
+msgstr "طراحی"
+
+#: theme/webiro-starter-kit/patterns/faq.php
+msgid "Do you offer support after launch?"
+msgstr "آیا پس از راه‌اندازی پشتیبانی ارائه می‌دهید؟"
+
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+msgid "Downloads"
+msgstr "دانلودها"
+
+#: theme/webiro-starter-kit/patterns/hero-split.php
+msgid "Drop in a product shot, illustration or a short proof point."
+msgstr "یک تصویر محصول، طرح یا یک نکتهٔ کوتاه برای اثبات ارزش اینجا قرار دهید."
+
+#: theme/webiro-starter-kit/template-parts/content-page.php
+msgid "Edit this page"
+msgstr "ویرایش این صفحه"
+
+#: theme/webiro-starter-kit/template-parts/pages/contact.php
+msgid "Email"
+msgstr "ایمیل"
+
+#: theme/webiro-starter-kit/patterns/contact-split.php
+msgid "Email:"
+msgstr "ایمیل:"
+
+#: theme/webiro-starter-kit/404.php
+msgid "Error 404"
+msgstr "خطای ۴۰۴"
+
+#: theme/webiro-starter-kit/inc/enqueue.php
+msgid "Expand submenu"
+msgstr "باز کردن زیرمنو"
+
+#: theme/webiro-starter-kit/patterns/hero-centered.php
+msgid "Explain who this is for, what changes for them and why it matters. Keep it short enough to scan in a few seconds."
+msgstr "توضیح دهید این برای چه کسی است، چه چیزی برای او تغییر می‌کند و چرا اهمیت دارد. آن‌قدر کوتاه باشد که در چند ثانیه مرور شود."
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Five-page site"
+msgstr "سایت پنج‌صفحه‌ای"
+
+#: theme/webiro-starter-kit/footer.php
+msgid "Footer"
+msgstr "پاورقی"
+
+#: theme/webiro-starter-kit/inc/setup.php
+msgid "Footer Column %d"
+msgstr "ستون پاورقی %d"
+
+#: theme/webiro-starter-kit/inc/setup.php
+msgid "Footer Menu"
+msgstr "منوی پاورقی"
+
+#: theme/webiro-starter-kit/patterns/hero-split.php
+msgid "For growing teams"
+msgstr "برای تیم‌های در حال رشد"
+
+#: theme/webiro-starter-kit/patterns/faq.php
+msgid "Frequently asked questions"
+msgstr "پرسش‌های متداول"
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "from"
+msgstr "از"
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "From the blog"
+msgstr "از وبلاگ"
+
+#: theme/webiro-starter-kit/patterns/cta-band.php
+msgid "Get started"
+msgstr "شروع کنید"
+
+#: theme/webiro-starter-kit/inc/woocommerce/archive.php
+msgid "Go to your account"
+msgstr "به حساب خود بروید"
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Growth"
+msgstr "رشد"
+
+#: theme/webiro-starter-kit/front-page.php
+#: theme/webiro-starter-kit/home.php
+msgid "Guides, updates and notes from the team."
+msgstr "راهنماها، به‌روزرسانی‌ها و یادداشت‌های تیم."
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "Have a project in mind?"
+msgstr "پروژه‌ای در ذهن دارید؟"
+
+#: theme/webiro-starter-kit/patterns/contact-split.php
+msgid "Hours:"
+msgstr "ساعات کاری:"
+
+#: theme/webiro-starter-kit/patterns/faq.php
+msgid "How long does a project take?"
+msgstr "یک پروژه چقدر زمان می‌برد؟"
+
+#: theme/webiro-starter-kit/template-parts/pages/contact.php
+msgid "How to reach us"
+msgstr "راه‌های ارتباط با ما"
+
+#: theme/webiro-starter-kit/patterns/contact-split.php
+msgid "Insert your form plugin shortcode or form block here. Keep the form short: name, email and message are usually enough."
+msgstr "کد کوتاه افزونهٔ فرم یا بلوک فرم خود را اینجا قرار دهید. فرم را کوتاه نگه دارید: نام، ایمیل و پیام معمولاً کافی است."
+
+#: theme/webiro-starter-kit/home.php
+msgid "Journal"
+msgstr "مجله"
+
+#: theme/webiro-starter-kit/patterns/testimonials.php
+msgid "Keep the quote focused on the problem, the change and the outcome. Remove anything that sounds like a brochure."
+msgstr "نقل‌قول را بر مشکل، تغییر و نتیجه متمرکز کنید. هر چیزی را که شبیه بروشور تبلیغاتی است حذف کنید."
+
+#: theme/webiro-starter-kit/inc/template-tags.php
+msgid "Language"
+msgstr "زبان"
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "Latest"
+msgstr "تازه‌ترین"
+
+#: theme/webiro-starter-kit/inc/setup.php
+msgid "Legal Menu"
+msgstr "منوی حقوقی"
+
+#: theme/webiro-starter-kit/patterns/contact-split.php
+msgid "Let’s talk about your project"
+msgstr "بیایید دربارهٔ پروژهٔ شما صحبت کنیم"
+
+#: theme/webiro-starter-kit/patterns/faq.php
+msgid "List what is included and what is not. Clear boundaries prevent support requests later."
+msgstr "فهرست کنید چه چیزی شامل می‌شود و چه چیزی نه. مرزهای روشن از درخواست‌های پشتیبانی بعدی جلوگیری می‌کند."
+
+#: theme/webiro-starter-kit/patterns/contact-split.php
+msgid "Monday–Friday, 9:00–17:00"
+msgstr "دوشنبه تا جمعه، ۹:۰۰–۱۷:۰۰"
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Most popular"
+msgstr "محبوب‌ترین"
+
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+msgid "Name, email and password"
+msgstr "نام، ایمیل و گذرواژه"
+
+#: theme/webiro-starter-kit/inc/woocommerce/archive.php
+msgid "Need a hand?"
+msgstr "کمک لازم دارید؟"
+
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+msgid "Need help with your order? %s"
+msgstr "برای سفارش خود به کمک نیاز دارید؟ %s"
+
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+msgid "Need to change or return an order? %s"
+msgstr "می‌خواهید سفارشی را تغییر دهید یا مرجوع کنید؟ %s"
+
+#: theme/webiro-starter-kit/comments.php
+msgid "Newer comments"
+msgstr "دیدگاه‌های جدیدتر"
+
+#: theme/webiro-starter-kit/inc/template-tags.php
+msgid "Next"
+msgstr "بعدی"
+
+#: theme/webiro-starter-kit/single.php
+msgid "Next post"
+msgstr "نوشتهٔ بعدی"
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "Next step"
+msgstr "گام بعدی"
+
+#: theme/webiro-starter-kit/template-parts/content-none.php
+msgid "No content has been published here yet."
+msgstr "هنوز هیچ محتوایی اینجا منتشر نشده است."
+
+#: theme/webiro-starter-kit/template-parts/content-none.php
+msgid "No results matched your search. Try a different keyword."
+msgstr "هیچ نتیجه‌ای با جست‌وجوی شما مطابقت نداشت. واژهٔ دیگری را امتحان کنید."
+
+#: theme/webiro-starter-kit/patterns/logo-cloud.php
+msgid "Northwind · Acme Studio · Blue Harbor · Meridian"
+msgstr "Northwind · Acme Studio · Blue Harbor · Meridian"
+
+#: theme/webiro-starter-kit/template-parts/content-none.php
+msgid "Nothing found"
+msgstr "چیزی یافت نشد"
+
+#: theme/webiro-starter-kit/comments.php
+msgid "Older comments"
+msgstr "دیدگاه‌های قدیمی‌تر"
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "one-time"
+msgstr "یک‌باره"
+
+#: theme/webiro-starter-kit/header.php
+#: theme/webiro-starter-kit/inc/enqueue.php
+msgid "Open menu"
+msgstr "باز کردن منو"
+
+#: theme/webiro-starter-kit/template-parts/pages/contact.php
+msgid "Opening hours"
+msgstr "ساعات کاری"
+
+#: theme/webiro-starter-kit/inc/setup.php
+msgid "Optional footer widget column."
+msgstr "ستون اختیاری ابزارک پاورقی."
+
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+msgid "Order %s"
+msgstr "سفارش %s"
+
+#: theme/webiro-starter-kit/inc/woocommerce/single-product.php
+msgid "Order confirmation sent by email"
+msgstr "تأیید سفارش از طریق ایمیل ارسال می‌شود"
+
+#: theme/webiro-starter-kit/inc/woocommerce/archive.php
+msgid "Order help and product questions"
+msgstr "کمک دربارهٔ سفارش و پرسش‌های محصول"
+
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+msgid "Orders"
+msgstr "سفارش‌ها"
+
+#: theme/webiro-starter-kit/404.php
+#: theme/webiro-starter-kit/inc/template-tags.php
+msgid "Page not found"
+msgstr "صفحه پیدا نشد"
+
+#: theme/webiro-starter-kit/single.php
+#: theme/webiro-starter-kit/template-parts/content-page.php
+msgid "Pages"
+msgstr "صفحه‌ها"
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Partner"
+msgstr "شریک"
+
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+msgid "Payment methods"
+msgstr "روش‌های پرداخت"
+
+#: theme/webiro-starter-kit/template-parts/pages/contact.php
+msgid "Phone"
+msgstr "تلفن"
+
+#: theme/webiro-starter-kit/patterns/contact-split.php
+msgid "Phone:"
+msgstr "تلفن:"
+
+#: theme/webiro-starter-kit/single.php
+msgid "Post navigation"
+msgstr "ناوبری نوشته‌ها"
+
+#: theme/webiro-starter-kit/inc/template-tags.php
+msgid "Posts"
+msgstr "نوشته‌ها"
+
+#: theme/webiro-starter-kit/inc/template-tags.php
+msgid "Posts navigation"
+msgstr "ناوبری نوشته‌ها"
+
+#: theme/webiro-starter-kit/inc/template-tags.php
+msgid "Previous"
+msgstr "قبلی"
+
+#: theme/webiro-starter-kit/single.php
+msgid "Previous post"
+msgstr "نوشتهٔ قبلی"
+
+#: theme/webiro-starter-kit/header.php
+msgid "Primary"
+msgstr "اصلی"
+
+#: theme/webiro-starter-kit/inc/setup.php
+msgid "Primary Menu"
+msgstr "منوی اصلی"
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Priority support"
+msgstr "پشتیبانی اولویت‌دار"
+
+#: theme/webiro-starter-kit/inc/woocommerce/archive.php
+msgid "Product categories"
+msgstr "دسته‌های محصول"
+
+#: theme/webiro-starter-kit/patterns/stats.php
+msgid "Projects delivered"
+msgstr "پروژه‌های تحویل‌شده"
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Quarterly reviews"
+msgstr "بازبینی‌های فصلی"
+
+#: theme/webiro-starter-kit/inc/woocommerce/single-product.php
+msgid "Questions? %s"
+msgstr "پرسشی دارید؟ %s"
+
+#: theme/webiro-starter-kit/template-parts/content.php
+msgid "Read more"
+msgstr "ادامهٔ مطلب"
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "Read the blog"
+msgstr "وبلاگ را بخوانید"
+
+#: theme/webiro-starter-kit/inc/woocommerce/single-product.php
+msgid "Read the store terms and policies"
+msgstr "شرایط و سیاست‌های فروشگاه را بخوانید"
+
+#: theme/webiro-starter-kit/patterns/cta-band.php
+msgid "Ready for the next step?"
+msgstr "برای گام بعدی آماده‌اید؟"
+
+#: theme/webiro-starter-kit/patterns/testimonials.php
+msgid "Replace this with a specific result or a sentence the client actually said. Specific quotes are more credible than generic praise."
+msgstr "این را با یک نتیجهٔ مشخص یا جمله‌ای که مشتری واقعاً گفته است جایگزین کنید. نقل‌قول‌های مشخص معتبرتر از تعریف‌های کلی هستند."
+
+#: theme/webiro-starter-kit/patterns/cta-band.php
+msgid "Replace this with the action you want a visitor to take. One primary action is usually enough."
+msgstr "این را با اقدامی که می‌خواهید بازدیدکننده انجام دهد جایگزین کنید. یک اقدام اصلی معمولاً کافی است."
+
+#: theme/webiro-starter-kit/patterns/hero-split.php
+msgid "Replace this with the outcome the visitor gets. One idea, one promise, one clear next step."
+msgstr "این را با نتیجه‌ای که بازدیدکننده به دست می‌آورد جایگزین کنید. یک ایده، یک وعده، یک گام بعدی روشن."
+
+#: theme/webiro-starter-kit/patterns/faq.php
+msgid "Replace with a realistic answer. If timelines depend on scope, say what the common ranges are."
+msgstr "با پاسخی واقع‌بینانه جایگزین کنید. اگر زمان‌بندی به دامنهٔ کار بستگی دارد، بازه‌های رایج را بگویید."
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Responsive layout"
+msgstr "چیدمان واکنش‌گرا"
+
+#: theme/webiro-starter-kit/inc/block-patterns.php
+msgid "Reusable Webiro starter kit patterns."
+msgstr "الگوهای قابل استفادهٔ مجدد وبی‌رو استارتر کیت."
+
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+msgid "Saved payment options"
+msgstr "گزینه‌های پرداخت ذخیره‌شده"
+
+#: theme/webiro-starter-kit/searchform.php
+msgid "Search"
+msgstr "جست‌وجو"
+
+#: theme/webiro-starter-kit/searchform.php
+msgid "Search for:"
+msgstr "جست‌وجو برای:"
+
+#: theme/webiro-starter-kit/inc/template-tags.php
+#: theme/webiro-starter-kit/search.php
+msgid "Search results for “%s”"
+msgstr "نتایج جست‌وجو برای «%s»"
+
+#: theme/webiro-starter-kit/searchform.php
+msgid "Search…"
+msgstr "جست‌وجو…"
+
+#: theme/webiro-starter-kit/patterns/hero-centered.php
+msgid "See how it works"
+msgstr "ببینید چگونه کار می‌کند"
+
+#: theme/webiro-starter-kit/template-parts/pages/contact.php
+msgid "Send a message or use the details below."
+msgstr "پیامی بفرستید یا از اطلاعات زیر استفاده کنید."
+
+#: theme/webiro-starter-kit/patterns/features-grid.php
+msgid "Services built around one clear outcome"
+msgstr "خدماتی که حول یک نتیجهٔ روشن ساخته شده‌اند"
+
+#: theme/webiro-starter-kit/patterns/features-grid.php
+msgid "Ship a tested package with local assets and a clear handover."
+msgstr "بسته‌ای آزمایش‌شده با فایل‌های محلی و تحویل روشن ارائه دهید."
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "Shop now"
+msgstr "همین حالا خرید کنید"
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Show three plans, the value metric and what happens after someone chooses one."
+msgstr "سه طرح، معیار ارزش و آنچه پس از انتخاب یکی از آن‌ها رخ می‌دهد را نشان دهید."
+
+#: theme/webiro-starter-kit/inc/setup.php
+msgid "Shown on the blog index and archives when widgets are present."
+msgstr "در فهرست وبلاگ و آرشیوها، وقتی ابزارک وجود دارد نمایش داده می‌شود."
+
+#: theme/webiro-starter-kit/sidebar.php
+msgid "Sidebar"
+msgstr "نوار کناری"
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Simple, transparent pricing"
+msgstr "قیمت‌گذاری ساده و شفاف"
+
+#: theme/webiro-starter-kit/header.php
+msgid "Skip to content"
+msgstr "رفتن به محتوا"
+
+#: theme/webiro-starter-kit/patterns/hero-centered.php
+msgid "Start here"
+msgstr "از اینجا شروع کنید"
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Starter"
+msgstr "پایه"
+
+#: theme/webiro-starter-kit/patterns/features-grid.php
+msgid "Strategy"
+msgstr "استراتژی"
+
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+msgid "Support"
+msgstr "پشتیبانی"
+
+#: theme/webiro-starter-kit/patterns/stats.php
+msgid "Support response"
+msgstr "پاسخ پشتیبانی"
+
+#: theme/webiro-starter-kit/inc/template-tags.php
+msgid "Tags:"
+msgstr "برچسب‌ها:"
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Talk to us"
+msgstr "با ما صحبت کنید"
+
+#: theme/webiro-starter-kit/front-page.php
+#: theme/webiro-starter-kit/template-parts/pages/contact.php
+msgid "Tell us what you need and we will get back to you with the next steps."
+msgstr "به ما بگویید چه نیاز دارید و ما با گام‌های بعدی با شما تماس می‌گیریم."
+
+#: theme/webiro-starter-kit/404.php
+msgid "The page you are looking for may have moved or no longer exists. Try searching below."
+msgstr "صفحه‌ای که به دنبال آن هستید ممکن است جابه‌جا شده باشد یا دیگر وجود نداشته باشد. جست‌وجو را در پایین امتحان کنید."
+
+#: theme/webiro-starter-kit/inc/woocommerce/archive.php
+msgid "Track an existing order from your account or contact us if you need help choosing a product."
+msgstr "سفارش موجود را از حساب خود پیگیری کنید یا اگر برای انتخاب محصول به کمک نیاز دارید با ما تماس بگیرید."
+
+#: theme/webiro-starter-kit/inc/woocommerce/single-product.php
+msgid "Track your order from %s"
+msgstr "سفارش خود را از %s پیگیری کنید"
+
+#: theme/webiro-starter-kit/patterns/logo-cloud.php
+msgid "Trusted by teams at"
+msgstr "مورد اعتماد تیم‌هایی در"
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Unlimited pages"
+msgstr "صفحه‌های نامحدود"
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Up to ten pages"
+msgstr "تا ده صفحه"
+
+#: theme/webiro-starter-kit/patterns/features-grid.php
+msgid "Use three cards for the main services, then link to a dedicated page for detail and pricing."
+msgstr "برای خدمات اصلی از سه کارت استفاده کنید، سپس برای جزئیات و قیمت به صفحهٔ اختصاصی پیوند دهید."
+
+#: theme/webiro-starter-kit/patterns/testimonials.php
+msgid "Use two or three short quotes. Pair each one with a name, role and company so visitors can judge relevance."
+msgstr "از دو یا سه نقل‌قول کوتاه استفاده کنید. هر کدام را با نام، نقش و شرکت همراه کنید تا بازدیدکنندگان بتوانند مرتبط بودن آن را بسنجند."
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "View all posts"
+msgstr "مشاهدهٔ همهٔ نوشته‌ها"
+
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+msgid "View your orders"
+msgstr "مشاهدهٔ سفارش‌های شما"
+
+#: theme/webiro-starter-kit/patterns/hero-split.php
+msgid "Visual panel"
+msgstr "پنل تصویری"
+
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+msgid "We will let you know when the order is being prepared."
+msgstr "وقتی سفارش در حال آماده‌سازی باشد به شما اطلاع می‌دهیم."
+
+#: theme/webiro-starter-kit/patterns/hero-centered.php
+msgid "Webiro starter kit"
+msgstr "وبیرو استارتر کیت"
+
+#: theme/webiro-starter-kit/inc/block-patterns.php
+msgid "Webiro: Calls to action"
+msgstr "وبیرو: فراخوان به اقدام"
+
+#: theme/webiro-starter-kit/inc/block-patterns.php
+msgid "Webiro: Commerce"
+msgstr "وبیرو: فروش"
+
+#: theme/webiro-starter-kit/inc/block-patterns.php
+msgid "Webiro: Hero"
+msgstr "وبیرو: بخش نخست"
+
+#: theme/webiro-starter-kit/inc/block-patterns.php
+msgid "Webiro: Sections"
+msgstr "وبیرو: بخش‌ها"
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "Welcome"
+msgstr "خوش آمدید"
+
+#: theme/webiro-starter-kit/patterns/testimonials.php
+msgid "What clients say"
+msgstr "مشتریان چه می‌گویند"
+
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+msgid "What happens next"
+msgstr "بعد از این چه می‌شود"
+
+#: theme/webiro-starter-kit/patterns/faq.php
+msgid "What is included in the price?"
+msgstr "چه چیزی در قیمت گنجانده شده است؟"
+
+#: theme/webiro-starter-kit/patterns/features-grid.php
+msgid "What we do"
+msgstr "چه می‌کنیم"
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "WooCommerce ready"
+msgstr "آمادهٔ WooCommerce"
+
+#: theme/webiro-starter-kit/patterns/stats.php
+msgid "Years of experience"
+msgstr "سال‌های تجربه"
+
+#: theme/webiro-starter-kit/patterns/faq.php
+msgid "Yes. Content, menus, products and Webiro settings are available to the Site Manager role without installation or core-update access."
+msgstr "بله. محتوا، منوها، محصولات و تنظیمات وبی‌رو برای نقش مدیر سایت، بدون دسترسی به نصب یا به‌روزرسانی هسته، در دسترس است."
+
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+msgid "You can follow progress from %s."
+msgstr "می‌توانید پیشرفت را از %s دنبال کنید."
+
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+msgid "You will receive an order confirmation by email after placing the order."
+msgstr "پس از ثبت سفارش، تأیید سفارش را از طریق ایمیل دریافت خواهید کرد."
+
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+msgid "You will receive an order confirmation by email."
+msgstr "تأیید سفارش را از طریق ایمیل دریافت خواهید کرد."
+
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+#: theme/webiro-starter-kit/inc/woocommerce/single-product.php
+msgid "your account"
+msgstr "حساب شما"

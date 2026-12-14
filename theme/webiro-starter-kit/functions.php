@@ -31,6 +31,7 @@ $webiro_theme_includes = array(
 	'inc/compatibility/seo.php',
 	'inc/compatibility/litespeed.php',
 	'inc/compatibility/multilingual.php',
+	'inc/default-pages.php',
 	'inc/integrations/core.php',
 );
 
