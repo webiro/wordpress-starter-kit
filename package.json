@@ -1,8 +1,8 @@
 {
   "name": "webiro-starter-kit",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
-  "description": "Build tooling for the Webiro WordPress Starter Kit (theme + core plugin monorepo).",
+  "description": "Build tooling and Docker test environment for the Webiro WordPress Starter Kit (theme + core plugin monorepo).",
   "license": "GPL-2.0-or-later",
   "author": "Webiro <https://webiro.ir>",
   "type": "module",
@@ -17,7 +17,14 @@
     "validate": "node tooling/build/validate.mjs",
     "package": "node tooling/build/package.mjs",
     "release:notes": "node tooling/build/release-notes.mjs",
-    "verify": "npm run validate"
+    "verify": "npm run validate",
+    "docker:init": "node tooling/docker/init.mjs",
+    "docker:setup": "bash bin/docker-setup.sh",
+    "docker:up": "docker compose up -d",
+    "docker:down": "docker compose down",
+    "docker:reset": "bash bin/docker-reset.sh",
+    "docker:logs": "docker compose logs -f wordpress",
+    "docker:wp": "bash bin/docker-wp.sh"
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.5",
