@@ -65,6 +65,7 @@ services:
       - wp_data:/var/www/html
       - ./theme/webiro-starter-kit:/var/www/html/wp-content/themes/webiro-starter-kit
       - ./plugin/webiro-core:/var/www/html/wp-content/plugins/webiro-core
+      - ./tooling:/var/www/html/wp-content/tooling:ro
     working_dir: /var/www/html
 
 volumes:

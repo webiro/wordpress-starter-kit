@@ -80,6 +80,11 @@ echo "→ Setting pretty permalinks for /wb-admin/…"
 compose_wp rewrite structure '/%postname%/' --hard
 compose_wp rewrite flush --hard
 
+if [[ "${WP_SEED_CONTENT:-1}" != "0" ]]; then
+  echo "→ Creating default pages and menus…"
+  compose_wp eval-file wp-content/tooling/docker/seed-content.php || echo "Seed skipped (run npm run docker:seed later)."
+fi
+
 cat <<EOF
 
 ✓ WordPress test site is ready.
