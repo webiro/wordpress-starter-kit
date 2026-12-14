@@ -287,6 +287,24 @@
   font-size: 0.8125rem;
 }
 
+/* CodeMirror replaces the textarea on Webiro code fields. */
+.webiro-field .CodeMirror.webiro-code-editor {
+  max-width: 100%;
+  border: 1px solid #c3c4c7;
+  border-radius: 4px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.8125rem;
+}
+
+.webiro-field .CodeMirror.webiro-code-editor.CodeMirror-focused {
+  border-color: var(--webiro-accent, #16a3a3);
+  box-shadow: 0 0 0 1px var(--webiro-accent, #16a3a3);
+}
+
+.webiro-field .CodeMirror.webiro-code-editor .CodeMirror-lines {
+  padding: 8px 0;
+}
+
 .webiro-field .description {
   max-width: 62ch;
 }

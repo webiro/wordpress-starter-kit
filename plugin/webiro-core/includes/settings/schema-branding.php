@@ -81,7 +81,7 @@ return array(
 				'credit_text' => array(
 					'label'       => __( 'Credit text', 'webiro-core' ),
 					'type'        => 'text',
-					'default'     => 'Designed & Developed by Webiro',
+					'default'     => __( 'Built with ❤️ by Webiro', 'webiro-core' ),
 					'description' => __( 'Use plain text only. The URL below is appended automatically.', 'webiro-core' ),
 				),
 				'credit_url'  => array(

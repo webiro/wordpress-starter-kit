@@ -62,12 +62,10 @@ final class Webiro_Core_Admin_Assets {
 	 * @return void
 	 */
 	public function enqueue_admin_assets( $hook_suffix ) {
-		$webiro_screens = array(
-			'toplevel_page_' . Webiro_Core_Admin_Menu::MENU_SLUG,
-			Webiro_Core_Admin_Menu::MENU_SLUG . '_page_' . Webiro_Core_Admin_Menu::SETTINGS_SLUG,
-		);
+		$is_dashboard = ( 'toplevel_page_' . Webiro_Core_Admin_Menu::MENU_SLUG === $hook_suffix );
+		$is_settings  = Webiro_Core_Admin_Menu::is_settings_screen( $hook_suffix );
 
-		if ( ! in_array( $hook_suffix, $webiro_screens, true ) ) {
+		if ( ! $is_dashboard && ! $is_settings ) {
 			return;
 		}
 
@@ -91,8 +89,13 @@ final class Webiro_Core_Admin_Assets {
 			wp_add_inline_style( 'webiro-dashboard', $custom_css );
 		}
 
-		if ( Webiro_Core_Admin_Menu::MENU_SLUG . '_page_' . Webiro_Core_Admin_Menu::SETTINGS_SLUG === $hook_suffix ) {
+		if ( $is_settings ) {
 			wp_enqueue_media();
+		}
+
+		$code_editor_settings = false;
+		if ( $is_settings ) {
+			$code_editor_settings = wp_enqueue_code_editor( array( 'type' => 'text/css' ) );
 		}
 
 		$branding = webiro_core_get_branding();
@@ -112,6 +115,7 @@ final class Webiro_Core_Admin_Assets {
 					'copied'      => __( 'Copied to clipboard.', 'webiro-core' ),
 					'copyFailed'  => __( 'Copy failed. Select the text manually.', 'webiro-core' ),
 				),
+				'codeEditor' => $code_editor_settings,
 			)
 		);
 	}

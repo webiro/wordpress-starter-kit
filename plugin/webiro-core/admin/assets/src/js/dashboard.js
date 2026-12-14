@@ -107,4 +107,26 @@
       }, 2200);
     });
   });
+
+  /* ------------------------------------------------------------ code editors */
+  const codeEditorSettings = config.codeEditor;
+
+  document.querySelectorAll('textarea[data-webiro-code-editor]').forEach((textarea) => {
+    if (!window.wp || !window.wp.codeEditor || !codeEditorSettings) return;
+
+    const rows = Number(textarea.getAttribute('data-webiro-code-rows')) || 8;
+    const lineHeight = 20;
+
+    try {
+      const instance = window.wp.codeEditor.initialize(textarea, codeEditorSettings);
+      const wrapper = instance && instance.codemirror && instance.codemirror.getWrapperElement();
+
+      if (wrapper) {
+        wrapper.classList.add('webiro-code-editor');
+        instance.codemirror.setSize(null, rows * lineHeight);
+      }
+    } catch (error) {
+      // Leave the plain textarea usable if CodeMirror cannot start.
+    }
+  });
 })();

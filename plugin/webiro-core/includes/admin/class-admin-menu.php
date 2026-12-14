@@ -113,6 +113,23 @@ final class Webiro_Core_Admin_Menu {
 	}
 
 	/**
+	 * Whether a hook suffix / screen id belongs to the Webiro settings page.
+	 *
+	 * WordPress builds submenu hook suffixes from the translated parent menu
+	 * title when it differs from the slug (e.g. «وبیرو» on fa_IR sites), so an
+	 * exact `webiro_page_webiro-settings` comparison misses localized sites.
+	 * Match the suffix tail instead, which is stable across locales.
+	 *
+	 * @param string $hook_suffix Hook suffix or screen id.
+	 * @return bool
+	 */
+	public static function is_settings_screen( $hook_suffix ) {
+		return is_string( $hook_suffix )
+			&& '' !== $hook_suffix
+			&& str_ends_with( $hook_suffix, '_page_' . self::SETTINGS_SLUG );
+	}
+
+	/**
 	 * Add a scoping class on Webiro admin screens only.
 	 *
 	 * @param string $classes Existing body classes.
@@ -121,7 +138,7 @@ final class Webiro_Core_Admin_Menu {
 	public function admin_body_class( $classes ) {
 		$screen = function_exists( 'get_current_screen' ) ? get_current_screen() : null;
 
-		if ( $screen && in_array( $screen->id, array( 'toplevel_page_' . self::MENU_SLUG, self::MENU_SLUG . '_page_' . self::SETTINGS_SLUG ), true ) ) {
+		if ( $screen && ( 'toplevel_page_' . self::MENU_SLUG === $screen->id || self::is_settings_screen( $screen->id ) ) ) {
 			$classes .= ' webiro-admin-page';
 		}
 

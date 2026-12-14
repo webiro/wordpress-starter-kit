@@ -92,10 +92,15 @@ final class Webiro_Core_Branding {
 			'font_heading'           => $this->resolve_font( (string) webiro_core_get_option( 'heading_font', 'vazirmatn' ) ),
 			'font_admin'             => $this->resolve_font( (string) webiro_core_get_option( 'admin_font', 'vazirmatn' ) ),
 			'font_size_base'         => max( 12, min( 24, $size ) ) . 'px',
-			'credit_text'            => (string) webiro_core_get_option( 'credit_text', 'Designed & Developed by Webiro' ),
+			'credit_text'            => (string) webiro_core_get_option( 'credit_text', __( 'Built with ❤️ by Webiro', 'webiro-core' ) ),
 			'credit_url'             => (string) webiro_core_get_option( 'credit_url', 'https://webiro.ir' ),
 			'show_credit'            => (bool) webiro_core_get_option( 'show_credit', true ),
 		);
+
+		// Migrate the previous hardcoded credit wording to the current default.
+		if ( 'Designed & Developed by Webiro' === $branding['credit_text'] ) {
+			$branding['credit_text'] = __( 'Built with ❤️ by Webiro', 'webiro-core' );
+		}
 
 		/**
 		 * Filter resolved branding values.

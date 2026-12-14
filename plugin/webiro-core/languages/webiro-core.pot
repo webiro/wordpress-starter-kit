@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Webiro Core 1.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/webiro/wordpress-starter-kit/issues\n"
-"POT-Creation-Date: 2026-12-14 20:21+0000\n"
+"POT-Creation-Date: 2026-12-14 22:00+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -128,6 +128,11 @@ msgstr ""
 msgid "Branding"
 msgstr ""
 
+#: plugin/webiro-core/includes/branding/class-branding.php
+#: plugin/webiro-core/includes/settings/schema-branding.php
+msgid "Built with ❤️ by Webiro"
+msgstr ""
+
 #: plugin/webiro-core/includes/settings/class-settings.php
 msgid "Choose a login slug that is not empty and not a reserved WordPress path (for example: wb-admin)."
 msgstr ""
@@ -142,10 +147,6 @@ msgstr ""
 
 #: plugin/webiro-core/admin/pages/dashboard.php
 msgid "Colors, logos and attribution"
-msgstr ""
-
-#: plugin/webiro-core/admin/pages/login.php
-msgid "Continue to %s"
 msgstr ""
 
 #: plugin/webiro-core/includes/admin/class-admin-assets.php
@@ -245,10 +246,6 @@ msgstr ""
 
 #: plugin/webiro-core/includes/settings/schema-typography.php
 msgid "Fonts are bundled locally; no external font service is contacted. The theme loads its font files, while the plugin exposes the chosen stacks to admin and login screens."
-msgstr ""
-
-#: plugin/webiro-core/admin/pages/login.php
-msgid "Forgot your password?"
 msgstr ""
 
 #: plugin/webiro-core/includes/settings/schema-general.php

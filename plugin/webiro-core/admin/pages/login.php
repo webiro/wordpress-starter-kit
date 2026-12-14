@@ -12,11 +12,8 @@ defined( 'ABSPATH' ) || exit;
 
 $GLOBALS['webiro_core_custom_login_template'] = true;
 
-$webiro_branding  = webiro_core_get_branding();
-$webiro_logo      = Webiro_Core_Branding::instance()->get_login_logo();
 $webiro_redirect  = isset( $GLOBALS['webiro_core_login_redirect'] ) ? (string) $GLOBALS['webiro_core_login_redirect'] : admin_url();
 $webiro_error     = Webiro_Core_Login::instance()->get_error_message();
-$webiro_lost_url  = wp_lostpassword_url( webiro_core_login_url() );
 $webiro_credit    = webiro_core_get_credit_html();
 $webiro_site_name = get_bloginfo( 'name', 'display' );
 ?>
@@ -47,23 +44,6 @@ $webiro_site_name = get_bloginfo( 'name', 'display' );
 
 	<main class="wb-login__main">
 		<div class="wb-login__panel">
-			<a class="wb-login__logo" href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home">
-				<img src="<?php echo esc_url( $webiro_logo ); ?>" alt="<?php echo esc_attr( $webiro_branding['brand_name'] ); ?>" width="240" height="64">
-			</a>
-
-			<div class="wb-login__heading">
-				<h1><?php esc_html_e( 'Sign in', 'webiro-core' ); ?></h1>
-				<p>
-					<?php
-					printf(
-						/* translators: %s: brand name. */
-						esc_html__( 'Continue to %s', 'webiro-core' ),
-						esc_html( $webiro_branding['brand_name'] )
-					);
-					?>
-				</p>
-			</div>
-
 			<?php if ( '' !== $webiro_error ) : ?>
 				<div class="wb-login__error" role="alert">
 					<?php echo esc_html( $webiro_error ); ?>
@@ -91,7 +71,6 @@ $webiro_site_name = get_bloginfo( 'name', 'display' );
 			?>
 
 			<div class="wb-login__links">
-				<a href="<?php echo esc_url( $webiro_lost_url ); ?>"><?php esc_html_e( 'Forgot your password?', 'webiro-core' ); ?></a>
 				<a href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php esc_html_e( 'Back to site', 'webiro-core' ); ?></a>
 			</div>
 		</div>

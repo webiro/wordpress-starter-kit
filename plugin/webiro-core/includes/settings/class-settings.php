@@ -533,6 +533,17 @@ final class Webiro_Core_Settings {
 				);
 				break;
 
+			case 'css':
+				printf(
+					'<textarea id="%1$s" name="%2$s" rows="%3$d" class="large-text code webiro-code-field" data-webiro-code-editor="css" data-webiro-code-rows="%3$d" spellcheck="false" autocapitalize="off" autocomplete="off" placeholder="%4$s">%5$s</textarea>',
+					esc_attr( $id ),
+					esc_attr( $name ),
+					(int) $field['rows'],
+					esc_attr( $field['placeholder'] ),
+					esc_textarea( (string) $value )
+				);
+				break;
+
 			case 'select':
 				printf( '<select id="%1$s" name="%2$s">', esc_attr( $id ), esc_attr( $name ) );
 				foreach ( (array) $field['options'] as $option_value => $option_label ) {

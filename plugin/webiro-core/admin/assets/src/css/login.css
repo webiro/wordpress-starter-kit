@@ -76,42 +76,6 @@
   padding: 2.25rem;
 }
 
-.wb-login__logo {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  margin-bottom: 1.5rem;
-}
-
-.wb-login__logo img {
-  display: block;
-  width: auto;
-  max-width: 220px;
-  height: auto;
-  max-height: 64px;
-}
-
-.wb-login__heading {
-  margin-bottom: 1.5rem;
-  text-align: start;
-}
-
-.wb-login__heading h1 {
-  margin: 0;
-  font-family: var(--wb-font-heading, var(--wb-font-admin));
-  font-size: 1.75rem;
-  line-height: 1.2;
-  letter-spacing: -0.02em;
-  color: var(--wb-color-text, #0f172a);
-}
-
-.wb-login__heading p {
-  margin: 0.4rem 0 0;
-  color: var(--wb-color-muted, #64748b);
-  font-size: 0.875rem;
-}
-
 .wb-login__error {
   margin-bottom: 1.25rem;
   border: 1px solid color-mix(in srgb, #dc2626 35%, transparent);
