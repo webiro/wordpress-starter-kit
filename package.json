@@ -1,0 +1,28 @@
+{
+  "name": "webiro-starter-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Build tooling for the Webiro WordPress Starter Kit (theme + core plugin monorepo).",
+  "license": "GPL-2.0-or-later",
+  "author": "Webiro <https://webiro.ir>",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "npm run build:theme && npm run build:plugin",
+    "build:theme": "node tooling/build/build-theme.mjs",
+    "build:plugin": "node tooling/build/build-plugin.mjs",
+    "dev": "node tooling/build/dev.mjs",
+    "validate": "node tooling/build/validate.mjs",
+    "package": "node tooling/build/package.mjs",
+    "release:notes": "node tooling/build/release-notes.mjs",
+    "verify": "npm run validate"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "@tailwindcss/typography": "^0.5.20",
+    "esbuild": "^0.28.2",
+    "tailwindcss": "^4.3.5"
+  }
+}
