@@ -1,6 +1,6 @@
 {
   "name": "webiro-starter-kit",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "private": true,
   "description": "Build tooling and Docker test environment for the Webiro WordPress Starter Kit (theme + core plugin monorepo).",
   "license": "GPL-2.0-or-later",
@@ -23,6 +23,7 @@
     "docker:up": "docker compose up -d",
     "docker:down": "docker compose down",
     "docker:reset": "bash bin/docker-reset.sh",
+    "docker:seed": "bash bin/docker-seed.sh",
     "docker:logs": "docker compose logs -f wordpress",
     "docker:wp": "bash bin/docker-wp.sh"
   },

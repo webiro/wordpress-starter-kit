@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Webiro Starter Kit 1.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/webiro/wordpress-starter-kit/issues\n"
-"POT-Creation-Date: 2026-12-14 20:21+0000\n"
+"POT-Creation-Date: 2026-12-14 20:35+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -13,6 +13,18 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Domain: webiro-starter-kit\n"
+
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] ""
+msgstr[1] ""
+
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+msgid "%d order"
+msgid_plural "%d orders"
+msgstr[0] ""
+msgstr[1] ""
 
 #: theme/webiro-starter-kit/comments.php
 msgid "%s comment"
@@ -28,12 +40,45 @@ msgstr ""
 msgid "A clear promise goes here"
 msgstr ""
 
+#: theme/webiro-starter-kit/front-page.php
+msgid "A flexible WordPress foundation for your next project."
+msgstr ""
+
+#: theme/webiro-starter-kit/front-page.php
+#: theme/webiro-starter-kit/template-parts/pages/about.php
+msgid "About us"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+msgid "Account details"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+msgid "Account shortcuts"
+msgstr ""
+
 #: theme/webiro-starter-kit/patterns/contact-split.php
 msgid "Add a short expectation for the reply, office hours and the best way to reach you."
 msgstr ""
 
+#: theme/webiro-starter-kit/template-parts/pages/contact.php
+msgid "Address"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+msgid "Addresses"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/woocommerce/archive.php
+msgid "All products"
+msgstr ""
+
 #: theme/webiro-starter-kit/patterns/pricing.php
 msgid "Analytics setup"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+msgid "Ask about an order"
 msgstr ""
 
 #: theme/webiro-starter-kit/404.php
@@ -44,8 +89,20 @@ msgstr ""
 msgid "Basic SEO setup"
 msgstr ""
 
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+msgid "Billing and shipping"
+msgstr ""
+
+#: theme/webiro-starter-kit/home.php
+msgid "Blog"
+msgstr ""
+
 #: theme/webiro-starter-kit/inc/setup.php
 msgid "Blog Sidebar"
+msgstr ""
+
+#: theme/webiro-starter-kit/home.php
+msgid "Blog topics"
 msgstr ""
 
 #: theme/webiro-starter-kit/patterns/hero-split.php
@@ -61,6 +118,18 @@ msgstr ""
 msgid "Browse products"
 msgstr ""
 
+#: theme/webiro-starter-kit/inc/woocommerce/archive.php
+msgid "Browse the full catalog"
+msgstr ""
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "Browse the shop"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/woocommerce/archive.php
+msgid "Browsing %s"
+msgstr ""
+
 #: theme/webiro-starter-kit/patterns/hero-split.php
 msgid "Built for the work you repeat"
 msgstr ""
@@ -73,8 +142,20 @@ msgstr ""
 msgid "Can we update the site ourselves?"
 msgstr ""
 
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+msgid "Cart"
+msgstr ""
+
 #: theme/webiro-starter-kit/inc/template-tags.php
 msgid "Categories:"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+msgid "Checkout"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+msgid "Checkout progress"
 msgstr ""
 
 #: theme/webiro-starter-kit/patterns/pricing.php
@@ -113,7 +194,29 @@ msgstr ""
 msgid "Compose from the starter components instead of reinventing every page."
 msgstr ""
 
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+msgid "Confirmation"
+msgstr ""
+
+#: theme/webiro-starter-kit/template-parts/pages/contact.php
+msgid "Contact"
+msgstr ""
+
+#: theme/webiro-starter-kit/template-parts/pages/contact.php
+msgid "Contact details"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+msgid "Contact support"
+msgstr ""
+
+#: theme/webiro-starter-kit/front-page.php
+#: theme/webiro-starter-kit/inc/woocommerce/archive.php
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+#: theme/webiro-starter-kit/inc/woocommerce/single-product.php
 #: theme/webiro-starter-kit/patterns/cta-band.php
+#: theme/webiro-starter-kit/template-parts/pages/about.php
 msgid "Contact us"
 msgstr ""
 
@@ -137,12 +240,20 @@ msgstr ""
 msgid "Do you offer support after launch?"
 msgstr ""
 
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+msgid "Downloads"
+msgstr ""
+
 #: theme/webiro-starter-kit/patterns/hero-split.php
 msgid "Drop in a product shot, illustration or a short proof point."
 msgstr ""
 
 #: theme/webiro-starter-kit/template-parts/content-page.php
 msgid "Edit this page"
+msgstr ""
+
+#: theme/webiro-starter-kit/template-parts/pages/contact.php
+msgid "Email"
 msgstr ""
 
 #: theme/webiro-starter-kit/patterns/contact-split.php
@@ -189,12 +300,29 @@ msgstr ""
 msgid "from"
 msgstr ""
 
+#: theme/webiro-starter-kit/front-page.php
+msgid "From the blog"
+msgstr ""
+
 #: theme/webiro-starter-kit/patterns/cta-band.php
 msgid "Get started"
 msgstr ""
 
+#: theme/webiro-starter-kit/inc/woocommerce/archive.php
+msgid "Go to your account"
+msgstr ""
+
 #: theme/webiro-starter-kit/patterns/pricing.php
 msgid "Growth"
+msgstr ""
+
+#: theme/webiro-starter-kit/front-page.php
+#: theme/webiro-starter-kit/home.php
+msgid "Guides, updates and notes from the team."
+msgstr ""
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "Have a project in mind?"
 msgstr ""
 
 #: theme/webiro-starter-kit/patterns/contact-split.php
@@ -205,8 +333,16 @@ msgstr ""
 msgid "How long does a project take?"
 msgstr ""
 
+#: theme/webiro-starter-kit/template-parts/pages/contact.php
+msgid "How to reach us"
+msgstr ""
+
 #: theme/webiro-starter-kit/patterns/contact-split.php
 msgid "Insert your form plugin shortcode or form block here. Keep the form short: name, email and message are usually enough."
+msgstr ""
+
+#: theme/webiro-starter-kit/home.php
+msgid "Journal"
 msgstr ""
 
 #: theme/webiro-starter-kit/patterns/testimonials.php
@@ -215,6 +351,10 @@ msgstr ""
 
 #: theme/webiro-starter-kit/inc/template-tags.php
 msgid "Language"
+msgstr ""
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "Latest"
 msgstr ""
 
 #: theme/webiro-starter-kit/inc/setup.php
@@ -237,6 +377,22 @@ msgstr ""
 msgid "Most popular"
 msgstr ""
 
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+msgid "Name, email and password"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/woocommerce/archive.php
+msgid "Need a hand?"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+msgid "Need help with your order? %s"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+msgid "Need to change or return an order? %s"
+msgstr ""
+
 #: theme/webiro-starter-kit/comments.php
 msgid "Newer comments"
 msgstr ""
@@ -247,6 +403,10 @@ msgstr ""
 
 #: theme/webiro-starter-kit/single.php
 msgid "Next post"
+msgstr ""
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "Next step"
 msgstr ""
 
 #: theme/webiro-starter-kit/template-parts/content-none.php
@@ -278,8 +438,28 @@ msgstr ""
 msgid "Open menu"
 msgstr ""
 
+#: theme/webiro-starter-kit/template-parts/pages/contact.php
+msgid "Opening hours"
+msgstr ""
+
 #: theme/webiro-starter-kit/inc/setup.php
 msgid "Optional footer widget column."
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+msgid "Order %s"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/woocommerce/single-product.php
+msgid "Order confirmation sent by email"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/woocommerce/archive.php
+msgid "Order help and product questions"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+msgid "Orders"
 msgstr ""
 
 #: theme/webiro-starter-kit/404.php
@@ -294,6 +474,14 @@ msgstr ""
 
 #: theme/webiro-starter-kit/patterns/pricing.php
 msgid "Partner"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+msgid "Payment methods"
+msgstr ""
+
+#: theme/webiro-starter-kit/template-parts/pages/contact.php
+msgid "Phone"
 msgstr ""
 
 #: theme/webiro-starter-kit/patterns/contact-split.php
@@ -332,6 +520,10 @@ msgstr ""
 msgid "Priority support"
 msgstr ""
 
+#: theme/webiro-starter-kit/inc/woocommerce/archive.php
+msgid "Product categories"
+msgstr ""
+
 #: theme/webiro-starter-kit/patterns/stats.php
 msgid "Projects delivered"
 msgstr ""
@@ -340,8 +532,20 @@ msgstr ""
 msgid "Quarterly reviews"
 msgstr ""
 
+#: theme/webiro-starter-kit/inc/woocommerce/single-product.php
+msgid "Questions? %s"
+msgstr ""
+
 #: theme/webiro-starter-kit/template-parts/content.php
 msgid "Read more"
+msgstr ""
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "Read the blog"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/woocommerce/single-product.php
+msgid "Read the store terms and policies"
 msgstr ""
 
 #: theme/webiro-starter-kit/patterns/cta-band.php
@@ -372,6 +576,10 @@ msgstr ""
 msgid "Reusable Webiro starter kit patterns."
 msgstr ""
 
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+msgid "Saved payment options"
+msgstr ""
+
 #: theme/webiro-starter-kit/searchform.php
 msgid "Search"
 msgstr ""
@@ -393,12 +601,20 @@ msgstr ""
 msgid "See how it works"
 msgstr ""
 
+#: theme/webiro-starter-kit/template-parts/pages/contact.php
+msgid "Send a message or use the details below."
+msgstr ""
+
 #: theme/webiro-starter-kit/patterns/features-grid.php
 msgid "Services built around one clear outcome"
 msgstr ""
 
 #: theme/webiro-starter-kit/patterns/features-grid.php
 msgid "Ship a tested package with local assets and a clear handover."
+msgstr ""
+
+#: theme/webiro-starter-kit/front-page.php
+msgid "Shop now"
 msgstr ""
 
 #: theme/webiro-starter-kit/patterns/pricing.php
@@ -433,6 +649,10 @@ msgstr ""
 msgid "Strategy"
 msgstr ""
 
+#: theme/webiro-starter-kit/inc/woocommerce/my-account.php
+msgid "Support"
+msgstr ""
+
 #: theme/webiro-starter-kit/patterns/stats.php
 msgid "Support response"
 msgstr ""
@@ -445,8 +665,21 @@ msgstr ""
 msgid "Talk to us"
 msgstr ""
 
+#: theme/webiro-starter-kit/front-page.php
+#: theme/webiro-starter-kit/template-parts/pages/contact.php
+msgid "Tell us what you need and we will get back to you with the next steps."
+msgstr ""
+
 #: theme/webiro-starter-kit/404.php
 msgid "The page you are looking for may have moved or no longer exists. Try searching below."
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/woocommerce/archive.php
+msgid "Track an existing order from your account or contact us if you need help choosing a product."
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/woocommerce/single-product.php
+msgid "Track your order from %s"
 msgstr ""
 
 #: theme/webiro-starter-kit/patterns/logo-cloud.php
@@ -469,8 +702,20 @@ msgstr ""
 msgid "Use two or three short quotes. Pair each one with a name, role and company so visitors can judge relevance."
 msgstr ""
 
+#: theme/webiro-starter-kit/front-page.php
+msgid "View all posts"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+msgid "View your orders"
+msgstr ""
+
 #: theme/webiro-starter-kit/patterns/hero-split.php
 msgid "Visual panel"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+msgid "We will let you know when the order is being prepared."
 msgstr ""
 
 #: theme/webiro-starter-kit/patterns/hero-centered.php
@@ -493,8 +738,16 @@ msgstr ""
 msgid "Webiro: Sections"
 msgstr ""
 
+#: theme/webiro-starter-kit/front-page.php
+msgid "Welcome"
+msgstr ""
+
 #: theme/webiro-starter-kit/patterns/testimonials.php
 msgid "What clients say"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+msgid "What happens next"
 msgstr ""
 
 #: theme/webiro-starter-kit/patterns/faq.php
@@ -515,4 +768,21 @@ msgstr ""
 
 #: theme/webiro-starter-kit/patterns/faq.php
 msgid "Yes. Content, menus, products and Webiro settings are available to the Site Manager role without installation or core-update access."
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+msgid "You can follow progress from %s."
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+msgid "You will receive an order confirmation by email after placing the order."
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+msgid "You will receive an order confirmation by email."
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
+#: theme/webiro-starter-kit/inc/woocommerce/single-product.php
+msgid "your account"
 msgstr ""

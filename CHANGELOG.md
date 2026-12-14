@@ -15,6 +15,27 @@ _No unreleased changes._
 
 ## Theme — Webiro Starter Kit
 
+### [1.2.0] — 2026-12-15
+
+#### Added
+- Default homepage (`front-page.php`) with static front page content, latest posts and an optional contact call to action.
+- Default blog index (`home.php`) with editorial header, topic links, post grid, sidebar and pagination.
+- Default About and Contact layouts for the `about`, `about-us`, `contact` and `contact-us` slugs, plus selectable About Page and Contact Page templates.
+- Shared `template-parts/pages/` markup with `webiro_about_after_content`, `webiro_contact_after_content`, `webiro_theme_contact_details` and `webiro_theme_contact_form` extension points.
+- Complete WooCommerce presentation structure: shop, product category and tag archives, single product, cart, checkout, order received and My Account.
+- Catalog hero, product category shortcuts, catalog support panel, product assurance list, cart/checkout progress steps, order confirmation next steps and account dashboard shortcut cards.
+- Cart and Checkout block support through the `render_block` filter in addition to classic shortcode pages.
+- Compiled `assets/css/woocommerce.css` built from `assets/src/css/woocommerce.css`.
+- Page and URL helpers: `webiro_theme_find_page_url()`, `webiro_theme_blog_url()`, `webiro_theme_shop_url()`, `webiro_theme_account_url()`.
+
+#### Added (development tooling)
+- Development-only page and menu seeder (`tooling/docker/seed-content.php`, `npm run docker:seed`) that creates the default Home, Blog, About Us, Contact Us, legal and WooCommerce pages without overwriting existing content.
+- Optional automatic seeding during `npm run docker:setup` through `WP_SEED_CONTENT`.
+
+#### Documentation
+- New `docs/page-layouts.md` and `docs/woocommerce.md`.
+- Updated theme, architecture, components, Docker, blueprint and project-adoption docs.
+
 ### [1.1.0] — 2026-12-14
 
 #### Added

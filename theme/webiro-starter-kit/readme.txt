@@ -3,7 +3,7 @@ Contributors: webiro
 Requires at least: 6.5
 Tested up to: 6.8
 Requires PHP: 8.1
-Stable tag: 1.1.0
+Stable tag: 1.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -25,6 +25,12 @@ Persistent functionality (roles, settings, login, branding) belongs to the compa
 No Node.js, Composer or shell access is needed on the production server. Assets are precompiled and included in the package.
 
 == Changelog ==
+
+= 1.2.0 =
+* Added default Home, Blog, About Us and Contact Us layouts with slug templates and selectable About/Contact page templates.
+* Added complete WooCommerce presentation for shop, category/tag archives, single product, cart, checkout, order received and My Account without template overrides.
+* Added compiled WooCommerce stylesheet, Cart/Checkout block support and account dashboard shortcut cards.
+* Added a development-only Docker page and menu seeder.
 
 = 1.1.0 =
 * Added reusable PHP component library, section parts, landing/sectioned page templates and block patterns for corporate, service, ecommerce and blog projects.
