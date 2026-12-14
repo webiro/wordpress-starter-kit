@@ -1,0 +1,165 @@
+<!doctype html>
+<!--
+  Webiro UI Kit — development showcase (NOT packaged, never shipped).
+  Open directly in a browser: tooling/ui-kit/showcase.html
+  Styles come from the theme's compiled assets; toggle RTL/LTR at the top.
+-->
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Webiro UI Kit — Showcase</title>
+<link rel="stylesheet" href="../../theme/webiro-starter-kit/assets/css/fonts.css">
+<link rel="stylesheet" href="../../theme/webiro-starter-kit/assets/css/branding.css">
+<link rel="stylesheet" href="../../theme/webiro-starter-kit/assets/css/app.css">
+<link rel="stylesheet" href="../../theme/webiro-starter-kit/assets/css/ui-kit.css">
+<style>
+  .wb-sample-media { display:flex; align-items:center; justify-content:center; background:#e8eef4; color:#64748b; font-size:.8rem; aspect-ratio:16/10; }
+  .wb-sample-media--sq { aspect-ratio:1; }
+</style>
+</head>
+<body class="bg-[var(--wb-color-surface)] text-[var(--wb-color-text)]">
+<script src="../../theme/webiro-starter-kit/assets/js/app.js" defer></script>
+
+<div class="bg-[var(--wb-color-primary)] text-white">
+  <div class="mx-auto flex max-w-[var(--wb-container)] flex-wrap items-center gap-3 px-4 py-3">
+    <p class="font-bold">شوکیس UI Kit وبیرو <span class="text-white/60">(فقط توسعه)</span></p>
+    <div class="ms-auto flex gap-2">
+      <button type="button" class="rounded bg-white px-3 py-1 text-sm font-semibold text-[var(--wb-color-primary)]" onclick="document.documentElement.dir='rtl';document.documentElement.lang='fa'">فارسی / راست‌چین</button>
+      <button type="button" class="rounded border border-white/40 px-3 py-1 text-sm" onclick="document.documentElement.dir='ltr';document.documentElement.lang='en'">English / LTR</button>
+    </div>
+  </div>
+</div>
+
+<!-- Header: minimal -->
+<header class="border-b border-[var(--wb-color-border)] bg-white">
+  <div class="mx-auto flex max-w-[var(--wb-container)] items-center gap-4 px-4 py-3">
+    <a class="text-lg font-bold text-[var(--wb-color-primary)]" href="#">وبیرو دیزاین</a>
+    <nav aria-label="Primary" class="ms-auto hidden lg:block">
+      <ul class="wb-menu flex gap-2">
+        <li><a href="#">خانه</a></li><li><a href="#">خدمات</a></li><li><a href="#">نمونه‌کارها</a></li><li><a href="#">وبلاگ</a></li><li><a href="#">تماس با ما</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="mx-auto max-w-[var(--wb-container)] px-4 py-10 space-y-16">
+
+  <!-- Hero: split -->
+  <section>
+    <h2 class="mb-4 text-sm font-bold text-[var(--wb-color-accent)]">Hero — چیدمان دو بخشی</h2>
+    <div class="grid items-center gap-10 rounded-[var(--wb-radius)] bg-white p-8 lg:grid-cols-2">
+      <div>
+        <p class="text-sm font-semibold text-[var(--wb-color-accent)]">آژانس خدمات دیجیتال</p>
+        <h1 class="mt-2 text-4xl font-bold leading-[var(--wb-line-height-heading)]">وب‌سایتی می‌سازیم که مشتری بیاورد، نه فقط دیده شود</h1>
+        <p class="mt-4 leading-[var(--wb-line-height-body)] text-[var(--wb-color-muted)]">طراحی و توسعه‌ی وب‌سایت‌های شرکتی و فروشگاهی با تمرکز بر سرعت، سئو و تجربه‌ی کاربری فارسی‌زبان.</p>
+        <div class="mt-6 flex gap-3">
+          <a href="#" class="rounded-[var(--wb-radius-sm)] bg-[var(--wb-color-accent)] px-6 py-3 font-semibold text-white">مشاوره‌ی رایگان</a>
+          <a href="#" class="rounded-[var(--wb-radius-sm)] border border-[var(--wb-color-border)] px-6 py-3 font-semibold">مشاهده نمونه‌کارها</a>
+        </div>
+      </div>
+      <div class="wb-sample-media rounded-[var(--wb-radius)]">تصویر نمونه — هیرو</div>
+    </div>
+  </section>
+
+  <!-- Product cards -->
+  <section>
+    <h2 class="mb-4 text-sm font-bold text-[var(--wb-color-accent)]">کارت محصول — فروشگاهی با تخفیف</h2>
+    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <article class="relative overflow-hidden rounded-[var(--wb-radius)] border border-[var(--wb-color-border)] bg-white p-3 shadow-[var(--wb-shadow-card)]">
+        <span class="absolute start-3 top-3 z-10 rounded bg-red-600 px-2 py-0.5 text-xs font-semibold text-white">۲۰٪ تخفیف</span>
+        <div class="wb-sample-media wb-sample-media--sq rounded-[var(--wb-radius-sm)]">گوشی موبایل</div>
+        <h3 class="mt-3 font-bold">گوشی سامسونگ گلکسی A55</h3>
+        <p class="mt-1 text-sm text-[var(--wb-color-muted)]">حافظه ۲۵۶ گیگ، رم ۸ گیگ</p>
+        <p class="mt-2"><del class="text-sm text-[var(--wb-color-muted)]">۲۴٬۹۰۰٬۰۰۰ تومان</del> <strong class="text-[var(--wb-color-primary)]">۱۹٬۹۲۰٬۰۰۰ تومان</strong></p>
+        <a href="#" class="mt-3 inline-flex w-full items-center justify-center rounded-[var(--wb-radius-sm)] bg-[var(--wb-color-primary)] px-4 py-2 text-sm font-semibold text-white">افزودن به سبد خرید</a>
+      </article>
+      <article class="border-s-2 border-[var(--wb-color-primary)] ps-4">
+        <p class="text-xs font-semibold text-[var(--wb-color-accent)]">موجود در انبار</p>
+        <h3 class="mt-1 text-xl font-bold">هدفون بی‌سیم سونی WH-1000XM5</h3>
+        <p class="mt-2"><strong class="text-[var(--wb-color-primary)]">۱۴٬۵۰۰٬۰۰۰ تومان</strong></p>
+        <div class="wb-sample-media mt-3 rounded-[var(--wb-radius-sm)]">تصویر محصول</div>
+      </article>
+      <article class="flex gap-4 border-b border-[var(--wb-color-border)] py-4">
+        <div class="wb-sample-media h-24 w-24 shrink-0 rounded-[var(--wb-radius-sm)]" style="aspect-ratio:auto">ماوس</div>
+        <div>
+          <h3 class="font-semibold">ماوس بی‌سیم لاجیتک M331</h3>
+          <p class="mt-1 font-bold text-[var(--wb-color-primary)]">۹۸۰٬۰۰۰ تومان</p>
+        </div>
+      </article>
+      <article class="rounded-[var(--wb-radius)] border border-[var(--wb-color-border)] bg-white p-5">
+        <h3 class="font-bold">کارت استاندارد مقاله</h3>
+        <p class="mt-2 text-xs text-[var(--wb-color-muted)]">آموزش · سارا محمدی · ۱۲ آبان ۱۴۰۴</p>
+        <p class="mt-2 text-sm leading-7 text-[var(--wb-color-muted)]">خلاصه‌ی مقاله با متنی واقعی و فارسی درباره‌ی اصول طراحی رابط کاربری برای وب‌سایت‌های فارسی‌زبان.</p>
+        <p class="mt-1 text-xs text-[var(--wb-color-muted)]">۵ دقیقه مطالعه</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Carousel -->
+  <section>
+    <h2 class="mb-4 text-sm font-bold text-[var(--wb-color-accent)]">کاروسل مقالات</h2>
+    <section data-webiro-carousel data-autoplay="0" aria-roledescription="carousel" aria-label="مقالات">
+      <div class="flex gap-2">
+        <button type="button" data-wb-carousel-prev aria-label="قبلی" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[var(--wb-color-border)] bg-white"><span class="wb-icon-prev" aria-hidden="true">←</span></button>
+        <button type="button" data-wb-carousel-next aria-label="بعدی" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[var(--wb-color-border)] bg-white"><span class="wb-icon-next" aria-hidden="true">→</span></button>
+        <p data-wb-carousel-status class="ms-auto text-xs text-[var(--wb-color-muted)]" aria-live="polite"></p>
+      </div>
+      <div class="wb-carousel__track mt-4 flex gap-4 overflow-x-auto pb-2" tabindex="0">
+        <div class="wb-carousel__item w-[82%] shrink-0 sm:w-[46%] lg:w-[31%]"><div class="wb-sample-media rounded-[var(--wb-radius-sm)]">مقاله ۱</div><h3 class="mt-2 font-bold">راهنمای کامل سئوی ووکامرس</h3></div>
+        <div class="wb-carousel__item w-[82%] shrink-0 sm:w-[46%] lg:w-[31%]"><div class="wb-sample-media rounded-[var(--wb-radius-sm)]">مقاله ۲</div><h3 class="mt-2 font-bold">چرا سرعت سایت روی فروش اثر دارد؟</h3></div>
+        <div class="wb-carousel__item w-[82%] shrink-0 sm:w-[46%] lg:w-[31%]"><div class="wb-sample-media rounded-[var(--wb-radius-sm)]">مقاله ۳</div><h3 class="mt-2 font-bold">چک‌لیست راه‌اندازی فروشگاه اینترنتی</h3></div>
+        <div class="wb-carousel__item w-[82%] shrink-0 sm:w-[46%] lg:w-[31%]"><div class="wb-sample-media rounded-[var(--wb-radius-sm)]">مقاله ۴</div><h3 class="mt-2 font-bold">تجربه کاربری در موبایل</h3></div>
+      </div>
+    </section>
+  </section>
+
+  <!-- FAQ + forms + components -->
+  <section class="grid gap-10 lg:grid-cols-2">
+    <div>
+      <h2 class="mb-4 text-sm font-bold text-[var(--wb-color-accent)]">پرسش‌های متداول</h2>
+      <details class="group mb-3 rounded-[var(--wb-radius-sm)] border border-[var(--wb-color-border)] bg-white p-5">
+        <summary class="flex cursor-pointer items-center justify-between gap-4 font-semibold">سفارش من چه زمانی ارسال می‌شود؟<span aria-hidden="true">+</span></summary>
+        <p class="mt-3 text-sm leading-7 text-[var(--wb-color-muted)]">سفارش‌های ثبت‌شده قبل از ساعت ۱۴ همان روز کاری ارسال می‌شوند و کد رهگیری پیامک می‌شود.</p>
+      </details>
+      <details class="group rounded-[var(--wb-radius-sm)] border border-[var(--wb-color-border)] bg-white p-5">
+        <summary class="flex cursor-pointer items-center justify-between gap-4 font-semibold">امکان بازگشت کالا وجود دارد؟<span aria-hidden="true">+</span></summary>
+        <p class="mt-3 text-sm leading-7 text-[var(--wb-color-muted)]">تا ۷ روز پس از تحویل، در صورت باز نشدن پلمب کالا، امکان بازگشت کامل وجه وجود دارد.</p>
+      </details>
+    </div>
+    <div>
+      <h2 class="mb-4 text-sm font-bold text-[var(--wb-color-accent)]">فرم خبرنامه و هشدار</h2>
+      <form class="flex gap-2" onsubmit="return false">
+        <label class="sr-only" for="wb-nl">ایمیل</label>
+        <input id="wb-nl" type="email" dir="ltr" placeholder="you@example.com" class="w-full rounded-[var(--wb-radius-sm)] border border-[var(--wb-color-border)] px-3 py-2.5 text-sm">
+        <button class="shrink-0 rounded-[var(--wb-radius-sm)] bg-[var(--wb-color-accent)] px-5 py-2.5 text-sm font-semibold text-white">عضویت</button>
+      </form>
+      <div role="status" class="mt-4 rounded-[var(--wb-radius-sm)] border border-emerald-300 bg-emerald-50 px-4 py-3 text-sm text-emerald-900"><strong class="block font-semibold">ثبت شد</strong><span>ایمیل شما با موفقیت ثبت شد.</span></div>
+      <div class="mt-4 flex flex-wrap gap-2">
+        <span class="rounded bg-[var(--wb-color-accent)] px-2 py-0.5 text-xs font-semibold text-white">پیشنهاد ویژه</span>
+        <span class="rounded border border-[var(--wb-color-border)] bg-white px-2 py-0.5 text-xs font-semibold">جدید</span>
+        <span class="rounded bg-red-600 px-2 py-0.5 text-xs font-semibold text-white">۲۰٪ تخفیف</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Masonry -->
+  <section>
+    <h2 class="mb-4 text-sm font-bold text-[var(--wb-color-accent)]">ماسونری گالری (CSS columns)</h2>
+    <div class="columns-2 gap-3 sm:columns-3 lg:columns-4">
+      <div class="wb-sample-media mb-3 break-inside-avoid rounded-[var(--wb-radius-sm)]" style="aspect-ratio:3/4">نمونه ۱</div>
+      <div class="wb-sample-media mb-3 break-inside-avoid rounded-[var(--wb-radius-sm)]" style="aspect-ratio:4/3">نمونه ۲</div>
+      <div class="wb-sample-media mb-3 break-inside-avoid rounded-[var(--wb-radius-sm)]" style="aspect-ratio:1">نمونه ۳</div>
+      <div class="wb-sample-media mb-3 break-inside-avoid rounded-[var(--wb-radius-sm)]" style="aspect-ratio:16/10">نمونه ۴</div>
+      <div class="wb-sample-media mb-3 break-inside-avoid rounded-[var(--wb-radius-sm)]" style="aspect-ratio:3/4">نمونه ۵</div>
+      <div class="wb-sample-media mb-3 break-inside-avoid rounded-[var(--wb-radius-sm)]" style="aspect-ratio:4/3">نمونه ۶</div>
+    </div>
+  </section>
+</main>
+
+<footer class="border-t border-[var(--wb-color-border)] bg-[var(--wb-color-primary)] py-8 text-center text-white">
+  <p class="font-bold">وبیرو دیزاین</p>
+  <p class="mt-2 text-sm text-white/70">© ۱۴۰۴ — تمامی حقوق محفوظ است. شوکیس فقط برای توسعه است و در خروجی نهایی سایت استفاده نمی‌شود.</p>
+</footer>
+</body>
+</html>

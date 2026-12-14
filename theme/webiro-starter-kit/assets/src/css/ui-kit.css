@@ -1,0 +1,88 @@
+/*
+ * Webiro UI Kit styles.
+ *
+ * Source compiled to assets/css/ui-kit.css by the theme build (esbuild,
+ * same step as woocommerce.css). Component layout itself is Tailwind
+ * utilities in the PHP template parts; this file only holds behaviour that
+ * utilities cannot express: scroll-snap carousels, native details/dialog
+ * polish, RTL icon mirroring and reduced-motion rules.
+ */
+
+/* Carousel: native scroll-snap track, no JS layout math */
+.wb-carousel__track {
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.wb-carousel__track::-webkit-scrollbar {
+  display: none;
+}
+
+.wb-carousel__item {
+  scroll-snap-align: start;
+}
+
+/* Directional carousel arrows mirror under RTL */
+[dir="rtl"] .wb-icon-prev,
+[dir="rtl"] .wb-icon-next {
+  transform: scaleX(-1);
+}
+
+/* Native details dropdowns/modals */
+.wb-dropdown > summary::-webkit-details-marker {
+  display: none;
+}
+
+.wb-dropdown:not([open]) .wb-dropdown__menu {
+  display: none;
+}
+
+.wb-modal::backdrop {
+  background: rgb(2 6 23 / 0.6);
+}
+
+.wb-modal {
+  margin: auto;
+}
+
+/* Transparent header variant sits over hero media */
+.wb-header-transparent {
+  background: linear-gradient(to bottom, rgb(2 6 23 / 0.45), transparent);
+}
+
+.wb-header-transparent .wb-menu a {
+  color: #fff;
+}
+
+.wb-header-transparent .wb-menu a:hover,
+.wb-header-transparent .wb-menu .current-menu-item > a {
+  background-color: rgb(255 255 255 / 0.14);
+  color: #fff;
+}
+
+/* Bordered FAQ sits on a plain divider rail, not cards */
+.wb-faq-bordered details {
+  border-radius: 0;
+  border: 0;
+  box-shadow: none;
+}
+
+/* Persian reading rhythm where kit text blocks opt in */
+.wb-fa-text {
+  line-height: var(--wb-line-height-body);
+}
+
+/* Reduced motion: kill kit transitions/animations */
+@media (prefers-reduced-motion: reduce) {
+  .wb-carousel__track {
+    scroll-behavior: auto;
+  }
+
+  .wb-header-transparent,
+  .wb-dropdown *,
+  .wb-modal {
+    transition: none !important;
+    animation: none !important;
+  }
+}

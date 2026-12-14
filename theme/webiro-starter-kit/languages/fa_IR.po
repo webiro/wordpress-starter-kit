@@ -787,3 +787,63 @@ msgstr "تأیید سفارش را از طریق ایمیل دریافت خوا�
 #: theme/webiro-starter-kit/inc/woocommerce/single-product.php
 msgid "your account"
 msgstr "حساب شما"
+
+msgid "%s min read"
+msgstr "%s دقیقه مطالعه"
+
+msgid "%s%% off"
+msgstr "%s٪ تخفیف"
+
+msgid "All"
+msgstr "همه"
+
+msgid "Answers, without the sales pitch."
+msgstr "پاسخ‌ها، بدون حرف اضافه‌ی تبلیغاتی."
+
+msgid "Carousel"
+msgstr "نمایش چرخشی"
+
+msgid "Categories"
+msgstr "دسته‌بندی‌ها"
+
+msgid "Close"
+msgstr "بستن"
+
+msgid "Email address"
+msgstr "نشانی ایمیل"
+
+msgid "In stock"
+msgstr "موجود در انبار"
+
+msgid "Legal"
+msgstr "حقوقی"
+
+msgid "My Account"
+msgstr "حساب کاربری من"
+
+msgid "Out of stock"
+msgstr "ناموجود"
+
+msgid "Quick links"
+msgstr "دسترسی سریع"
+
+msgid "Rated %s out of 5"
+msgstr "امتیاز %s از ۵"
+
+msgid "Social links"
+msgstr "شبکه‌های اجتماعی"
+
+msgid "Stay in the loop"
+msgstr "در جریان بمانید"
+
+msgid "Subscribe"
+msgstr "عضویت"
+
+msgid "Tabs"
+msgstr "زبانه‌ها"
+
+msgid "We only send emails you signed up for. Unsubscribe anytime."
+msgstr "فقط ایمیل‌هایی را می‌فرستیم که برایشان ثبت‌نام کرده‌اید. هر زمان می‌توانید لغو عضویت کنید."
+
+msgid "Search products…"
+msgstr "جستجوی محصول…"

@@ -32,6 +32,20 @@ function webiro_theme_load_components() {
 		'pricing-card',
 		'logo-cloud',
 		'contact-panel',
+		'site-brand',
+		'button',
+		'badge',
+		'alert',
+		'tabs',
+		'search-form',
+		'newsletter-form',
+		'author-profile',
+		'empty-state',
+		'modal',
+		'dropdown',
+		'category-filters',
+		'price',
+		'carousel',
 	);
 
 	foreach ( $components as $component ) {

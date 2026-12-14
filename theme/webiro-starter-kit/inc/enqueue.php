@@ -54,6 +54,13 @@ function webiro_theme_enqueue_assets() {
 		);
 	}
 
+	wp_enqueue_style(
+		'webiro-ui-kit',
+		WEBIRO_THEME_URI . '/assets/css/ui-kit.css',
+		array( 'webiro-app' ),
+		webiro_theme_asset_version( 'assets/css/ui-kit.css' )
+	);
+
 	if ( class_exists( 'WooCommerce' ) ) {
 		wp_enqueue_style(
 			'webiro-woocommerce',

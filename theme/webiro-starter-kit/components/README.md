@@ -23,6 +23,24 @@ child themes. Each component:
 | `webiro_component_pricing_card()` | Pricing plan card |
 | `webiro_component_logo_cloud()` | Client/partner logo row |
 | `webiro_component_contact_panel()` | Contact details plus optional shortcode area |
+| `webiro_component_button()` | Button link/button (primary, secondary, ghost, danger; sm/md/lg) |
+| `webiro_component_badge()` | Status/category badge (text carries meaning, never colour alone) |
+| `webiro_component_alert()` | Alert/status message with optional title |
+| `webiro_component_tabs()` | Accessible tabs (ARIA pattern, RTL-aware arrow keys) |
+| `webiro_component_search_form()` | Site search form |
+| `webiro_component_newsletter_form()` | Email capture form (nonce + honeypot; wire a handler in a companion plugin) |
+| `webiro_component_author_profile()` | Author avatar, name, role and bio |
+| `webiro_component_empty_state()` | Empty-results state with optional action |
+| `webiro_component_modal()` | Native `<dialog>` modal with optional trigger |
+| `webiro_component_dropdown()` | Native `<details>` dropdown menu |
+| `webiro_component_category_filters()` | Category chips/list with `aria-current` |
+| `webiro_component_price()` | Locale-formatted price (`number_format_i18n`, optional old price) |
+| `webiro_component_carousel()` | Scroll-snap carousel shell with controls/status |
+| `webiro_component_site_brand()` | Custom logo or site name (+ optional tagline) for headers/footers |
+
+Template-part variants built on these (headers, footers, heroes, product and
+article cards, layouts, FAQ sections, carousels) are catalogued in
+`docs/ui-kit.md` with PHP examples in `docs/component-usage.md`.
 
 ## Example
 
