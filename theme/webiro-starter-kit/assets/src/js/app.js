@@ -243,6 +243,30 @@
     });
   });
 
+  /* ------------------------------------------- UI Kit: Coming Soon countdown */
+  document.querySelectorAll('[data-wb-countdown]').forEach((widget) => {
+    const target = Date.parse(widget.getAttribute('data-target') || '');
+    if (!Number.isFinite(target)) return;
+    const fields = {
+      days: widget.querySelector('[data-cd-days]'),
+      hours: widget.querySelector('[data-cd-hours]'),
+      minutes: widget.querySelector('[data-cd-minutes]'),
+      seconds: widget.querySelector('[data-cd-seconds]'),
+    };
+    const pad = (value) => String(value).padStart(2, '0');
+    const tick = () => {
+      const diff = Math.max(0, target - Date.now());
+      const totalSeconds = Math.floor(diff / 1000);
+      if (fields.days) fields.days.textContent = String(Math.floor(totalSeconds / 86400));
+      if (fields.hours) fields.hours.textContent = pad(Math.floor((totalSeconds % 86400) / 3600));
+      if (fields.minutes) fields.minutes.textContent = pad(Math.floor((totalSeconds % 3600) / 60));
+      if (fields.seconds) fields.seconds.textContent = pad(totalSeconds % 60);
+      if (diff <= 0) window.clearInterval(timer);
+    };
+    const timer = window.setInterval(tick, 1000);
+    tick();
+  });
+
   /* --------------------------------------------------- reduced-motion helper */
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     root.classList.add('webiro-reduced-motion');

@@ -847,3 +847,33 @@ msgstr "فقط ایمیل‌هایی را می‌فرستیم که برایشا�
 
 msgid "Search products…"
 msgstr "جستجوی محصول…"
+
+msgid "Countdown to launch"
+msgstr "شمارش معکوس تا راه‌اندازی"
+
+msgid "Days"
+msgstr "روز"
+
+msgid "Go to Plugins"
+msgstr "رفتن به افزونه‌ها"
+
+msgid "Hours"
+msgstr "ساعت"
+
+msgid "Minutes"
+msgstr "دقیقه"
+
+msgid "Seconds"
+msgstr "ثانیه"
+
+msgid "Something new is on its way"
+msgstr "یک چیز تازه در راه است"
+
+msgid "This website requires the Webiro Core plugin to be active."
+msgstr "این وب‌سایت برای اجرا شدن به فعال بودن افزونه‌ی Webiro Core نیاز دارد."
+
+msgid "Webiro Core required"
+msgstr "Webiro Core لازم است"
+
+msgid "Please activate “Webiro Core” from the Plugins screen and reload."
+msgstr "لطفاً افزونه‌ی «Webiro Core» را از صفحه‌ی افزونه‌ها فعال کنید و صفحه را تازه‌سازی کنید."

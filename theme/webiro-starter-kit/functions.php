@@ -20,6 +20,7 @@ if ( ! defined( 'WEBIRO_THEME_URI' ) ) {
 require_once WEBIRO_THEME_DIR . '/inc/version.php';
 
 $webiro_theme_includes = array(
+	'inc/required-core.php',
 	'inc/setup.php',
 	'inc/enqueue.php',
 	'inc/template-functions.php',
