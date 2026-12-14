@@ -7,6 +7,10 @@ Detailed guides for the Webiro WordPress Starter Kit. Start with the root [READM
 | [architecture.md](architecture.md) | Developers | Repository layers, package boundaries, request flow |
 | [installation.md](installation.md) | Site owners / developers | Theme and plugin installation, upgrades, rollback |
 | [development.md](development.md) | Developers | Local setup, commands, coding conventions |
+| [docker.md](docker.md) | Developers | Local WordPress/MariaDB test stack, WP-CLI, reset |
+| [using-in-a-project.md](using-in-a-project.md) | Agents / developers | Client project adoption, prompt template, workflow |
+| [site-blueprints.md](site-blueprints.md) | Agents / designers | Corporate, service, ecommerce and blog page maps |
+| [components-and-patterns.md](components-and-patterns.md) | Developers | PHP components, section parts, block patterns |
 | [build-and-release.md](build-and-release.md) | Maintainers | Build pipeline, validation, ZIP packaging, GitHub Actions |
 | [theme.md](theme.md) | Theme developers | Templates, hooks, asset loading, child themes |
 | [plugin.md](plugin.md) | Plugin developers | Bootstrap, modules, public API, lifecycle |
@@ -24,3 +28,4 @@ Conventions used throughout:
 - `theme/` refers to `theme/webiro-starter-kit/`.
 - `plugin/` refers to `plugin/webiro-core/`.
 - Commands run from the repository root unless stated otherwise.
+- Docker is development-only; production installs use the release ZIPs.

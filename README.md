@@ -15,6 +15,9 @@ Webiro Starter Kit gives agencies and developers a clean, maintainable foundatio
 ## Key Features
 
 - Classic PHP template hierarchy with Tailwind CSS v4, vanilla JavaScript and `theme.json` tokens — no headless setup, React or full-site editing requirement.
+- **Docker test environment** with WordPress 6.8, MariaDB and WP-CLI, mounting the theme and plugin live for safe local testing.
+- **Reusable component library** (`components/`), **section parts** (`template-parts/sections/`) and **block patterns** (`patterns/`) for composing corporate, service, ecommerce and blog pages without starting from scratch.
+- **Site blueprints** and a copy-paste agent prompt for adopting the kit in a new client project, plus a child-theme scaffold.
 - Local variable fonts: **Vazirmatn** (Persian, Arabic and Latin) and **Inter** (Latin), with OFL license texts included.
 - First-class RTL/LTR support using logical CSS properties, with WPML and Polylang compatibility.
 - Centralized branding (colors, logos, brand name, attribution) exposed as CSS variables, PHP values and a read-only JavaScript object.
@@ -31,7 +34,11 @@ Webiro Starter Kit gives agencies and developers a clean, maintainable foundatio
 .
 ├── theme/webiro-starter-kit/     # Installable WordPress theme
 ├── plugin/webiro-core/           # Installable WordPress plugin
+├── scaffolds/client-child-theme/ # Starting point for a client project
 ├── tooling/build/                # Node build, validation, packaging scripts
+├── tooling/docker/               # Local environment bootstrap
+├── bin/                          # Docker setup/reset/WP-CLI helpers
+├── compose.yaml                  # WordPress + MariaDB test stack
 ├── docs/                         # Detailed developer and operator documentation
 ├── .github/workflows/release.yml # CI release pipeline (both ZIPs)
 ├── AGENTS.md                     # Guidance for coding agents/contributors
@@ -57,6 +64,7 @@ Build outputs (`dist/`) and dependencies (`node_modules/`) are ignored by git an
 - Node.js 20 or newer (tested on Node 22) and npm
 - PHP 8.1+ CLI for linting (`php -l`)
 - `git`, `zip` and `unzip`
+- Optional: Docker Desktop/Engine with Compose v2 for the local WordPress test stack
 - Optional: GNU gettext tools (`msgfmt`) to validate translation templates
 
 ## Quick Start
@@ -70,6 +78,12 @@ npm install
 npm run build
 npm run validate
 npm run package
+```
+
+To test locally with Docker instead of a manual WordPress install:
+
+```bash
+npm run docker:setup   # starts WordPress + MariaDB, installs and activates both packages
 ```
 
 Upload the resulting ZIPs from `dist/`:
@@ -110,6 +124,12 @@ When both packages are active:
 
 No hard dependency exists in either direction.
 
+### Using this kit in a client project
+
+For a new project, hand the agent or developer this repository URL together with the project brief. They should read [AGENTS.md](AGENTS.md), [docs/using-in-a-project.md](docs/using-in-a-project.md) and [docs/site-blueprints.md](docs/site-blueprints.md), identify the site archetype, and reuse the existing layers instead of rebuilding them.
+
+The copy `scaffolds/client-child-theme/` is a ready child-theme starting point. Keep project-specific templates and logic there, use Webiro Core settings for branding, and only propose changes to the shared theme/plugin when they benefit every future project.
+
 ## Theme Architecture
 
 ```text
@@ -123,11 +143,15 @@ theme/webiro-starter-kit/
 │   ├── template-tags.php         # Posted-on, pagination, breadcrumbs, language switcher
 │   ├── nav-fallback.php          # Accessible menu fallback
 │   ├── hooks.php                 # Small focused output filters
+│   ├── components.php            # Loads the reusable component library
+│   ├── block-patterns.php        # Registers pattern categories
 │   ├── compatibility/            # SEO, LiteSpeed, WPML/Polylang bridges
 │   ├── integrations/core.php     # Guarded Webiro Core integration
 │   └── woocommerce/              # WooCommerce setup and presentation hooks
-├── templates/                    # Full-width and canvas page templates
-├── template-parts/               # Content, search, page and empty-state parts
+├── components/                   # Reusable PHP components (hero, cards, FAQ…)
+├── patterns/                     # Editor block patterns for common sections
+├── templates/                    # Full-width, canvas, landing, sectioned pages
+├── template-parts/               # Content parts + reusable sections/
 ├── assets/
 │   ├── src/                      # Tailwind and JS sources (development only)
 │   ├── css/                      # Built app.css/editor.css + fonts/branding/rtl/woo
@@ -151,8 +175,13 @@ The theme implements the standard classic hierarchy:
 - `404.php` — not found
 - `sidebar.php` and `searchform.php` — reusable sidebar and search form
 - `templates/full-width.php` — page template without the content max-width constraint
-- `templates/canvas.php` — blank canvas page template for landing pages
+- `templates/canvas.php` — blank canvas page template for standalone campaigns
+- `templates/landing.php` — marketing landing page with hero from title/excerpt
+- `templates/sectioned.php` — content plus reusable section parts via `webiro_page_sections`
+- `template-parts/sections/` — hero, features, stats, testimonials, FAQ, pricing, logos, contact, post grid and CTA
 - `template-parts/content-none.php` and `content-search.php` — empty and search result parts
+
+The reusable component library (`components/`) and block patterns (`patterns/`) are documented in [docs/components-and-patterns.md](docs/components-and-patterns.md).
 
 The `webiro_theme_has_sidebar()` helper controls sidebar visibility for singular views and is filterable.
 
@@ -160,7 +189,7 @@ The `webiro_theme_has_sidebar()` helper controls sidebar visibility for singular
 
 - Source: `theme/webiro-starter-kit/assets/src/css/tailwind.css` and `editor.css`.
 - Build: Tailwind CSS v4 CLI with `@tailwindcss/typography`, compiled to `assets/css/app.css` and `assets/css/editor.css`.
-- Tailwind scans PHP templates and `assets/custom/app.js` for class names.
+- Tailwind scans all theme PHP (templates, `components/`, `template-parts/`, `patterns/`) plus `assets/custom/app.css` and `assets/custom/app.js` for class names.
 - Base tokens are mapped to CSS variables (`--wb-color-primary`, `--wb-font-body`, etc.) through `@theme inline`.
 - `assets/css/branding.css` provides theme fallback tokens; `fonts.css` defines local `@font-face` rules; `rtl.css` holds RTL-specific fixes; `woocommerce.css` styles store presentation.
 - No CDN is used. WordPress emoji remote assets and `s.w.org` DNS prefetch hints are removed.
@@ -337,11 +366,12 @@ The report contains no secrets and can be copied for support requests. Extend it
 ## Customization Workflow
 
 1. Start from the released theme; keep the built CSS/JS pipeline intact for upstream merges.
-2. Put project-specific selectors and utilities in `theme/webiro-starter-kit/assets/custom/app.css` (Tailwind scans this file for class names) and behaviour in `assets/custom/app.js`.
-3. For structural changes, copy a template file into a **child theme** rather than editing upstream templates in place.
-4. Use Webiro Core settings for branding, typography, custom admin/login CSS and attribution.
-5. Prefer hooks/filters listed in `AGENTS.md` over modifying vendored package files.
-6. Document client-specific decisions in the project repository/changelog and test RTL/LTR at mobile and desktop widths.
+2. Copy `scaffolds/client-child-theme/` into the project as `wp-content/themes/<client-slug>/` and rename it. Use the child theme for structural overrides and project-only code.
+3. Compose pages from `components/`, `template-parts/sections/` and `patterns/` before creating new layouts. See [docs/components-and-patterns.md](docs/components-and-patterns.md) and [docs/site-blueprints.md](docs/site-blueprints.md).
+4. Put project-specific selectors and utilities in `theme/webiro-starter-kit/assets/custom/app.css` (Tailwind scans this file for class names) and behaviour in `assets/custom/app.js`.
+5. Use Webiro Core settings for branding, typography, custom admin/login CSS and attribution.
+6. Prefer hooks/filters listed in `AGENTS.md` over modifying vendored package files. Business logic, custom post types and integrations belong in a companion plugin.
+7. Document client-specific decisions in the project repository/changelog and test RTL/LTR at mobile and desktop widths.
 
 ## Preserved Custom Assets
 
@@ -360,6 +390,7 @@ They ship with the theme, are enqueued after generated assets, and must only be 
 - `tooling/build/package.mjs` — stages both packages with exclusions (`assets/src`, `.md` docs, maps, OS files), normalizes timestamps to the last commit time and creates the ZIPs with asserted top-level folders.
 - `tooling/build/make-pot.mjs` — regenerates both `.pot` translation templates.
 - `tooling/build/release-notes.mjs` — generates the Markdown release body from build metadata and changed files.
+- `tooling/docker/init.mjs` and `bin/docker-*.sh` — create a local `.env`, start WordPress/MariaDB, install the packages and expose WP-CLI.
 
 Tooling dependencies are development-only and are never shipped in the ZIPs.
 
@@ -373,7 +404,18 @@ npm run validate  # run integrity checks
 npm run package   # build dist/*.zip
 ```
 
-`npm run dev` rebuilds assets as source files change. There is no hot-reload server; use your normal WordPress development environment (Local, Docker, MAMP, etc.) and reload the browser.
+### Docker test environment
+
+```bash
+npm run docker:setup   # create .env, start WordPress + MariaDB, install and activate
+npm run docker:wp -- plugin list
+npm run docker:down
+npm run docker:reset   # destroy local database/uploads
+```
+
+The stack mounts the theme and plugin directly from this checkout, so PHP/CSS/JS changes are reflected immediately (run `npm run build` for compiled assets). Local passwords are generated into the gitignored `.env`. See [docs/docker.md](docs/docker.md) for ports, credentials, WP-CLI and troubleshooting.
+
+`npm run dev` rebuilds assets as source files change. There is no hot-reload server; use the Docker stack above or another local WordPress environment and reload the browser.
 
 ## Validation and Packaging
 
@@ -439,6 +481,8 @@ If you discover a security issue, please report it privately to the maintainers 
 | Site Manager cannot access a screen | Check that the plugin is active and role version refreshed under **Webiro → Settings → System**. Remember the role intentionally excludes plugin/theme/core management. |
 | Build fails due to missing binary | Run `npm install` from the repository root; the theme build expects `node_modules/.bin/tailwindcss`. |
 | Missing fonts on production | Verify `assets/fonts/*.woff2` exist in the deployed theme ZIP; they are bundled with no external requests. |
+| Docker test site unreachable or DB error | See [docs/docker.md](docs/docker.md); change `WP_PORT`, check logs, and run `npm run docker:reset` after changing database credentials. |
+| Need a new project built from this kit | Follow [docs/using-in-a-project.md](docs/using-in-a-project.md) and choose a blueprint in [docs/site-blueprints.md](docs/site-blueprints.md). |
 
 More detail is available in [docs/troubleshooting.md](docs/troubleshooting.md).
 

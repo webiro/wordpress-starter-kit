@@ -13,6 +13,46 @@ Monorepo for the **Webiro WordPress Starter Kit**:
 
 The two packages are released independently and can be installed separately. They are versioned independently with SemVer.
 
+## Non-negotiable product mindset
+
+**This repository is a starter kit, not a finished website.** Its purpose is to
+remove the repetitive first 60% of every WordPress project while staying flexible
+for the next one. Never forget this when adding features, templates or code.
+
+Every client project is likely to be one of these archetypes (or a deliberate
+hybrid):
+
+| Archetype | Primary goal | Typical emphasis |
+| --- | --- | --- |
+| Corporate / company | Credibility and enquiries | About, services, case studies, team, contact |
+| Service business / local | Calls, bookings, quotes | Offers, process, pricing, proof, FAQ, contact |
+| Ecommerce / WooCommerce | Product discovery and checkout | Shop, product, cart, checkout, policies |
+| Blog / content / publication | Readership and subscriptions | Archives, single posts, topics, newsletter |
+
+Therefore:
+
+1. **Never assume the project type.** Identify the archetype during intake from
+   the brief; ask when it is ambiguous. Use `docs/site-blueprints.md`.
+2. **Design for reuse before today's page.** Components, section parts and
+   patterns must be parameterized, translatable and free of client-specific copy.
+3. **Compose, do not duplicate.** Check `components/`, `template-parts/sections/`
+   and `patterns/` before creating a new block. One-off layouts belong in the
+   child theme or companion plugin, not in the shared packages.
+4. **Customization has layers.** Plugin settings → `assets/custom/` → child theme
+   → companion plugin → upstream contribution. Do not solve project-specific
+   requests by editing shared internals.
+5. **Every feature must work for all archetypes.** A shop-only assumption in the
+   base theme or a blog-only assumption in the plugin is a bug. Guard optional
+   integrations with `class_exists()` / `function_exists()`.
+6. **Test the reusable path, not only the happy path.** Use the Docker
+   environment, RTL/LTR, mobile/desktop, plugin absent, WooCommerce absent, and
+   the Site Manager role.
+7. **Content honesty.** Never invent testimonials, statistics or certifications;
+   use clearly marked placeholders and replace them before launch.
+8. **When handed this repository link for a client project,** read
+   `docs/using-in-a-project.md` first, choose a blueprint, and follow its prompt
+   template and checklist. Reuse the Docker setup for verification.
+
 ## Golden rules
 
 1. **No runtime build steps.** Production sites run on plain cPanel hosting. All CSS/JS must be precompiled and committed under the package directories. Never add a CDN or external asset URL.
@@ -25,6 +65,9 @@ The two packages are released independently and can be installed separately. The
 8. **Keep versions synchronized inside each package.** When bumping a package, update its header, PHP constant, `readme.txt` Stable tag, `CHANGELOG.md`, and regenerate the POT if strings changed.
 9. **Use Conventional Commits** (`feat(theme): ...`, `fix(core): ...`, `docs: ...`, `build: ...`, `ci: ...`, `chore: ...`). One logical change per commit.
 10. **Review diffs before committing.** Run `npm run build`, `npm run validate`, and `npm run package` before pushing.
+11. **No client-specific content in shared packages.** Brand names, phone numbers, testimonials, service lists, product data and page copy belong in project content, child themes or companion plugins — not in the theme/plugin packages.
+12. **Keep the component and pattern layer documented.** A new reusable component or pattern is not done until its arguments/usage are listed in the relevant README and the changelog.
+13. **Test with Docker when the change affects runtime behaviour.** Start from `npm run docker:setup`; see `docs/docker.md`. Docker files are development-only and must not leak into release ZIPs.
 
 ## Package ownership boundaries
 
@@ -51,7 +94,13 @@ The two packages are released independently and can be installed separately. The
 - `inc/template-tags.php` — posting metadata, pagination, breadcrumbs, language switcher.
 - `inc/compatibility/` — SEO, LiteSpeed, WPML/Polylang integration.
 - `inc/integrations/core.php` — guarded bridge to Webiro Core.
+- `inc/components.php` — loads the reusable component library.
+- `inc/block-patterns.php` — registers pattern categories.
 - `inc/woocommerce/` — hooks and CSS only; no template overrides.
+- `components/` — reusable, parameterized PHP components (`webiro_component_*`).
+- `patterns/` — auto-registered block patterns for editor-composed pages.
+- `templates/` — page templates (full width, canvas, landing, sectioned).
+- `template-parts/sections/` — reusable section parts for PHP-rendered pages.
 - `assets/src/css/tailwind.css` and `editor.css` — Tailwind v4 sources.
 - `assets/src/js/app.js` — source for `assets/js/app.js`.
 - `assets/custom/` — **hand-maintained project overrides; never touched by tooling.**
@@ -78,6 +127,9 @@ The two packages are released independently and can be installed separately. The
 - `tooling/build/package.mjs` — builds ZIPs with one top-level folder and normalized timestamps.
 - `tooling/build/make-pot.mjs` — regenerates both `.pot` files.
 - `tooling/build/release-notes.mjs` — GitHub Release body.
+- `tooling/docker/init.mjs` — creates a local `.env` with random passwords.
+- `compose.yaml`, `bin/docker-*.sh` — local WordPress/MariaDB test stack.
+- `scaffolds/client-child-theme/` — starting point for every client project.
 - `.github/workflows/release.yml` — builds and publishes both ZIPs on every push to `main`.
 
 ## Common commands
@@ -90,15 +142,23 @@ npm run build:plugin
 npm run validate       # integrity checks; must pass before push
 npm run package        # creates dist/webiro-starter-kit.zip and dist/webiro-core.zip
 npm run release:notes  # local preview of release notes (requires GITHUB_* env vars)
+npm run docker:setup   # start the local WordPress test site (Docker Compose)
+npm run docker:down    # stop the test site, keep volumes
+npm run docker:reset   # remove containers and volumes
+npm run docker:wp -- plugin list   # WP-CLI inside the test site
 ```
 
-There is no PHP test harness in the repository. Before pushing, at minimum run `php -l` on changed PHP files, `npm run build`, `npm run validate`, and `npm run package`. Inspect `unzip -l dist/*.zip` to confirm package contents.
+There is no PHP unit-test harness in the repository. Before pushing, at minimum run `php -l` on changed PHP files, `npm run build`, `npm run validate`, and `npm run package`. Inspect `unzip -Z1 dist/*.zip` to confirm package contents. For runtime changes, smoke-test in the Docker stack (`npm run docker:setup`) with the plugin active and inactive, an RTL locale, and a Site Manager account.
 
 ## Extension points
 
 - **Settings:** `add_action( 'webiro_core_register_settings', function ( $settings ) { ... } )` — register tabs, sections and fields using the documented field types in `docs/settings-api.md`.
 - **Lifecycle:** `webiro_core_loaded`, `webiro_core_activated`, `webiro_core_deactivated`, `webiro_core_woocommerce_loaded`, `webiro_core_settings_saved`.
-- **Filters:** `webiro_core_branding`, `webiro_core_branding_css`, `webiro_core_options`, `webiro_core_login_url`, `webiro_core_login_slug`, `webiro_core_custom_login_enabled`, `webiro_core_site_manager_capabilities`, `webiro_core_system_status`, `webiro_theme_localized_data`, `webiro_theme_branding`, `webiro_theme_has_sidebar`.
+- **Filters:** `webiro_core_branding`, `webiro_core_branding_css`, `webiro_core_options`, `webiro_core_login_url`, `webiro_core_login_slug`, `webiro_core_custom_login_enabled`, `webiro_core_site_manager_capabilities`, `webiro_core_system_status`, `webiro_theme_localized_data`, `webiro_theme_branding`, `webiro_theme_has_sidebar`, `webiro_landing_hero`, `webiro_landing_after_content`, `webiro_page_sections`.
+- **Components:** add `webiro_component_*()` files under `theme/webiro-starter-kit/components/` and load them from `inc/components.php`; document arguments in `components/README.md`.
+- **Patterns:** add PHP pattern files under `theme/webiro-starter-kit/patterns/` with a `Title`, `Slug` and `Categories` header; use the Webiro pattern categories.
+- **Section parts:** add files under `template-parts/sections/` and call with `get_template_part( ..., null, $args )`; list them in `docs/components-and-patterns.md`.
+- **Client projects:** copy `scaffolds/client-child-theme/`, do not fork shared packages unless the change is generally useful. See `docs/using-in-a-project.md`.
 
 ## Release checklist
 
@@ -106,4 +166,5 @@ There is no PHP test harness in the repository. Before pushing, at minimum run `
 2. Add a dated entry to `CHANGELOG.md` (and the package `readme.txt`).
 3. Run `node tooling/build/make-pot.mjs` if UI strings changed.
 4. Run `npm run build && npm run validate && npm run package`.
-5. Commit with Conventional Commits and push to `main`; the workflow creates the GitHub Release and uploads both ZIPs.
+5. Smoke-test runtime changes with Docker (`npm run docker:setup`), including the plugin-absent theme path.
+6. Commit with Conventional Commits and push to `main`; the workflow creates the GitHub Release and uploads both ZIPs.

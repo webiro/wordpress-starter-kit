@@ -1,6 +1,6 @@
 # Theme Reference
 
-Package: `theme/webiro-starter-kit` · Text domain: `webiro-starter-kit` · Version: `1.0.0`
+Package: `theme/webiro-starter-kit` · Text domain: `webiro-starter-kit` · Version: `1.1.0`
 
 ## Templates
 
@@ -19,8 +19,15 @@ Package: `theme/webiro-starter-kit` · Text domain: `webiro-starter-kit` · Vers
 | `searchform.php` | Accessible search form |
 | `templates/full-width.php` | Page template: full-width main container |
 | `templates/canvas.php` | Page template: blank canvas without header/footer |
+| `templates/landing.php` | Page template: hero + content + `webiro_landing_after_content` hook |
+| `templates/sectioned.php` | Page template: content + sections from `webiro_page_sections` |
 | `template-parts/content*.php` | Post card, page, search result and empty state |
 | `template-parts/content-none.php` | No-results message |
+| `template-parts/sections/*.php` | Reusable section parts (hero, features, stats, testimonials, FAQ, pricing, logos, contact, post grid, CTA) |
+| `components/*.php` | PHP component library loaded by `inc/components.php` |
+| `patterns/*.php` | Auto-registered block patterns with Webiro categories |
+
+See [components-and-patterns.md](components-and-patterns.md) for component arguments, section-part examples and pattern descriptions.
 
 ## Helpers
 
@@ -30,6 +37,7 @@ Package: `theme/webiro-starter-kit` · Text domain: `webiro-starter-kit` · Vers
 - `webiro_theme_has_sidebar()` — sidebar visibility (singular views and 404 default to hidden).
 - `webiro_theme_content_classes()`, `webiro_theme_container_class()`, `webiro_theme_card_classes()`, `webiro_theme_grid_classes()` — shared utility class strings.
 - `webiro_theme_asset_version( $relative )` — `filemtime()` cache busting with version fallback.
+- `webiro_component_*()` — presentation components under `components/` (see [components-and-patterns.md](components-and-patterns.md)).
 
 Template tags in `inc/template-tags.php` cover posted-on metadata, pagination, breadcrumbs and a guarded multilingual language switcher.
 
@@ -61,6 +69,9 @@ Editor: `add_editor_style( 'assets/css/editor.css' )` plus `webiro_theme_editor_
   - `webiro_theme_has_sidebar` — force sidebar visibility.
   - `webiro_theme_excerpt_length`, `webiro_theme_content_width`.
   - `webiro_theme_localized_data` — data passed to `window.webiroTheme` (plugin adds `brand` and `hasCore`).
+  - `webiro_landing_hero` — hero arguments on the Landing Page template.
+  - `webiro_page_sections` — section definitions on the Sectioned Page template.
+  - `webiro_landing_after_content` — action after landing page content.
 
 ## Menus and widgets
 

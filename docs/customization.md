@@ -6,9 +6,21 @@ This guide describes safe ways to adapt the starter kit per client project witho
 
 1. **Settings** — branding colors, logos, typography, login, custom admin/login CSS, attribution.
 2. **Preserved custom assets** — `theme/webiro-starter-kit/assets/custom/app.css` and `app.js`.
-3. **Child theme** — template overrides and structural changes.
-4. **Companion plugin** — business logic, custom post types, settings extensions.
-5. **Fork/upstream patch** — only for changes that must ship to all projects; follow the repo build and release process.
+3. **Components, sections and patterns** — compose pages from the bundled library before writing new layouts.
+4. **Child theme** — copy `scaffolds/client-child-theme/` for template overrides and project-only code.
+5. **Companion plugin** — business logic, custom post types, settings extensions.
+6. **Fork/upstream patch** — only for changes that must ship to all projects; follow the repo build and release process.
+
+## Start from the child theme scaffold
+
+```bash
+cp -R scaffolds/client-child-theme wp-content/themes/<client-slug>
+```
+
+Rename the folder and update `Theme Name` / `Text Domain`. The child inherits
+templates, components, section parts and patterns automatically. See
+[using-in-a-project.md](using-in-a-project.md) for the full intake and handover
+workflow.
 
 ## Preserved custom assets
 
@@ -50,6 +62,9 @@ wp-content/themes/client-theme/
 ├── functions.php
 └── (overridden templates)
 ```
+
+Start from `scaffolds/client-child-theme/`; the example below shows the minimum
+required header if you create one manually.
 
 `style.css`:
 

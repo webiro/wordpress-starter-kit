@@ -19,9 +19,17 @@ The repository separates **presentation** (theme) from **persistent site functio
 │ templates, CSS, JS       │ settings, branding, login,   │
 │ menus, Woo presentation  │ roles, diagnostics, admin UI │
 ├──────────────────────────┴──────────────────────────────┤
+│ Theme presentation library                              │
+│ components/ · template-parts/sections/ · patterns/      │
+├─────────────────────────────────────────────────────────┤
 │ Optional third-party plugins (Woo, SEO, WPML, LiteSpeed) │
 └─────────────────────────────────────────────────────────┘
 ```
+
+The presentation library is deliberately shared across project archetypes:
+corporate, service, ecommerce and blog sites compose different pages from the
+same parameterized components and patterns. Client-specific layouts belong in a
+child theme, not in this shared layer.
 
 The only allowed direction of dependency is **theme → plugin via guarded calls**. The plugin never calls theme functions.
 
@@ -69,6 +77,8 @@ Custom login implementations frequently break password resets, two-factor plugin
 - `webiro_core_site_manager_capabilities` — add capabilities (denied capabilities are still removed afterward).
 - `webiro_theme_localized_data`, `webiro_theme_branding`, `webiro_theme_has_sidebar` — adjust theme output.
 - `webiro_core_system_status` — add diagnostics rows.
+- `webiro_landing_hero`, `webiro_landing_after_content`, `webiro_page_sections` — compose landing and sectioned pages.
+- `components/`, `template-parts/sections/`, `patterns/` — reusable presentation layers documented in [components-and-patterns.md](components-and-patterns.md).
 
 ## Non-goals
 

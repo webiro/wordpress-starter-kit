@@ -29,6 +29,11 @@ Symlinks are convenient during development; release ZIPs contain real files.
 | `npm run package` | Build deterministic ZIPs in `dist/` |
 | `npm run release:notes` | Preview GitHub Release Markdown |
 | `node tooling/build/make-pot.mjs` | Regenerate `.pot` files |
+| `npm run docker:setup` | Start WordPress/MariaDB and install/activate both packages |
+| `npm run docker:down` / `docker:reset` | Stop the test site / destroy its volumes |
+| `npm run docker:wp -- <args>` | Run WP-CLI inside the test site |
+
+The Docker stack is documented in [docker.md](docker.md). It mounts the theme and plugin directly from the checkout.
 
 ## PHP checks
 
@@ -73,6 +78,13 @@ admin/assets/src/js/*.js     -> admin/assets/js/*.js
 
 Built files are committed for cPanel deployment. Sources are excluded from release ZIPs. The `assets/custom/` files are never build outputs; edit them by hand.
 
+## Reusing components and patterns
+
+Before creating a new layout, check `components/`, `template-parts/sections/` and
+`patterns/` (see [components-and-patterns.md](components-and-patterns.md)). Add a
+new reusable component only when the existing set cannot express the design;
+otherwise keep the layout in the client child theme.
+
 ## Adding a template
 
 1. Create the PHP file following the hierarchy (`archive-{post_type}.php`, `single-{post_type}.php`, etc.).
@@ -80,6 +92,10 @@ Built files are committed for cPanel deployment. Sources are excluded from relea
 3. Escape all dynamic output.
 4. Test with no sidebar, with sidebar, RTL and long titles.
 5. Run the build so Tailwind includes new utility classes, then validate.
+
+Page templates live in `templates/` with a `Template Name:` header. Reusable
+section parts live in `template-parts/sections/` and accept `$args` through
+`get_template_part( ..., null, $args )`.
 
 ## Adding a settings field
 
