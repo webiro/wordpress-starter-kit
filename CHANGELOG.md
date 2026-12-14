@@ -1,0 +1,59 @@
+# Changelog
+
+All notable changes to the Webiro WordPress Starter Kit are documented in this file.
+
+The repository contains two independently versioned packages:
+
+- **Theme — Webiro Starter Kit** (`theme/webiro-starter-kit`)
+- **Plugin — Webiro Core** (`plugin/webiro-core`)
+
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and both packages use [Semantic Versioning](https://semver.org/). GitHub Releases created by the build workflow use build tags (`build-<run>-<sha>`) that are independent of package versions.
+
+## [Unreleased]
+
+_No unreleased changes._
+
+## Theme — Webiro Starter Kit
+
+### [1.0.0] — 2026-12-14
+
+#### Added
+- Classic hybrid theme foundation with PHP templates for index, archives, search, singular posts/pages, 404, comments and sidebars.
+- Full-width and canvas page templates, template parts, accessible menu fallback and mobile submenu toggles.
+- Tailwind CSS v4 build (precompiled `assets/css/app.css` and `assets/css/editor.css`) with `@tailwindcss/typography`.
+- Local variable fonts: Vazirmatn (Persian/Arabic/Latin) and Inter (Latin), with SIL OFL license texts.
+- Branding tokens as CSS custom properties (`--wb-*`) with defaults shared with Webiro Core.
+- RTL stylesheet and logical-property layout, plus WPML/Polylang-aware language switcher.
+- Optional Webiro Core integration with graceful degradation when the plugin is absent.
+- WooCommerce presentation hooks and CSS without template overrides.
+- SEO plugin compatibility (Rank Math, Yoast SEO, All in One SEO, SEOPress) to avoid duplicate metadata.
+- LiteSpeed Cache compatibility: non-cache for transactional WooCommerce views and exclusions for custom assets.
+- Reserved `assets/custom/app.css` and `assets/custom/app.js` files that tooling never overwrites.
+- Admin and login local font loading, including a plugin-independent fallback.
+- `theme.json` block editor tokens, `readme.txt`, `languages/webiro-starter-kit.pot`, and a 1200×900 `screenshot.png`.
+
+## Plugin — Webiro Core
+
+### [1.0.0] — 2026-12-14
+
+#### Added
+- Theme-independent plugin bootstrap with explicit includes, activation/deactivation lifecycle and public API.
+- Extensible Settings API registry (`webiro_core_settings`) with General, Branding, Typography, Customization and System tabs.
+- Settings field types: text, textarea, select, checkbox, number, color, image, URL, email, CSS, font stack and login slug, each with sanitization and validation.
+- Branding service: colors, logos, brand name, credit attribution, CSS variables, editor variables and frontend JS configuration.
+- Branded login route `/wb-admin` (configurable slug) rendered by a custom template; form posts to `wp-login.php` to preserve cookies, nonces, password resets, 2FA and security plugins.
+- Failed-login redirect back to the branded page, safe redirect validation, loop prevention, no-cache headers, login URL filter and `WEBIRO_DISABLE_CUSTOM_LOGIN` emergency bypass.
+- Webiro Site Manager role (`webiro_site_manager`) with content, WooCommerce and Webiro capabilities, but without plugin/theme/core installation or updates, file editing, administrator management, role promotion or self-role changes.
+- Capability enforcement via `map_meta_cap`, restricted `editable_roles`, new-user role sanitization and profile self-role guard.
+- Admin dashboard with quick actions, site snapshot, integration summary and environment details.
+- System status report with copy-to-clipboard and a filterable section list.
+- Scoped admin and login assets built from `admin/assets/src` to `admin/assets/{css,js}`.
+- LiteSpeed cache purge on settings changes and WooCommerce HPOS compatibility declaration.
+- Bundled Webiro icon/wordmark SVGs, `uninstall.php`, `readme.txt`, and `languages/webiro-core.pot`.
+
+## Repository / Tooling
+
+### Added
+- Node build scripts for theme and plugin assets, POT generation, validation, deterministic ZIP packaging and release notes.
+- GitHub Actions workflow `.github/workflows/release.yml` that builds and publishes both ZIPs on every push to `main` using `build-<run>-<shortsha>` release tags.
+- Documentation set (`README.md`, `AGENTS.md`, `docs/`) and GPL-2.0 license.

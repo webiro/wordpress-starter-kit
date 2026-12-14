@@ -1,0 +1,26 @@
+# Documentation
+
+Detailed guides for the Webiro WordPress Starter Kit. Start with the root [README](../README.md) for installation and feature overview.
+
+| Document | Audience | Contents |
+| --- | --- | --- |
+| [architecture.md](architecture.md) | Developers | Repository layers, package boundaries, request flow |
+| [installation.md](installation.md) | Site owners / developers | Theme and plugin installation, upgrades, rollback |
+| [development.md](development.md) | Developers | Local setup, commands, coding conventions |
+| [build-and-release.md](build-and-release.md) | Maintainers | Build pipeline, validation, ZIP packaging, GitHub Actions |
+| [theme.md](theme.md) | Theme developers | Templates, hooks, asset loading, child themes |
+| [plugin.md](plugin.md) | Plugin developers | Bootstrap, modules, public API, lifecycle |
+| [settings-api.md](settings-api.md) | Plugin developers | Field types, sanitization, extension hooks |
+| [branding.md](branding.md) | Developers / designers | Branding storage, CSS variables, JS config |
+| [typography.md](typography.md) | Developers / designers | Local fonts, font stacks, admin/login typography |
+| [login.md](login.md) | Developers / administrators | Branded login, auth compatibility, recovery |
+| [roles-and-capabilities.md](roles-and-capabilities.md) | Developers / administrators | Site Manager role, restrictions, guard rails |
+| [compatibility.md](compatibility.md) | Developers | WooCommerce, SEO plugins, WPML/Polylang, LiteSpeed |
+| [customization.md](customization.md) | Developers | Safe client customization workflow |
+| [troubleshooting.md](troubleshooting.md) | Support / developers | Symptom → cause → recovery table |
+
+Conventions used throughout:
+
+- `theme/` refers to `theme/webiro-starter-kit/`.
+- `plugin/` refers to `plugin/webiro-core/`.
+- Commands run from the repository root unless stated otherwise.

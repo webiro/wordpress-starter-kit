@@ -1,0 +1,78 @@
+# Architecture
+
+## Goals
+
+The repository separates **presentation** (theme) from **persistent site functionality** (plugin) so that:
+
+- a site keeps its branding, settings, login route and roles even if the theme is switched;
+- the theme remains usable as a standalone starter without the plugin;
+- each package can be versioned, tested and released independently;
+- production hosts need no build tooling.
+
+## Layers
+
+```text
+┌─────────────────────────────────────────────────────────┐
+│ WordPress core (auth, REST, Settings API, roles)        │
+├──────────────────────────┬──────────────────────────────┤
+│ Theme                    │ Plugin                       │
+│ templates, CSS, JS       │ settings, branding, login,   │
+│ menus, Woo presentation  │ roles, diagnostics, admin UI │
+├──────────────────────────┴──────────────────────────────┤
+│ Optional third-party plugins (Woo, SEO, WPML, LiteSpeed) │
+└─────────────────────────────────────────────────────────┘
+```
+
+The only allowed direction of dependency is **theme → plugin via guarded calls**. The plugin never calls theme functions.
+
+## Theme request flow
+
+1. `functions.php` defines `WEBIRO_THEME_DIR` / `WEBIRO_THEME_URI`, loads `inc/version.php`, then requires feature files if readable.
+2. `inc/setup.php` registers supports, menus, image sizes, sidebars and editor styles on `after_setup_theme`.
+3. `inc/enqueue.php` loads local fonts and built CSS/JS, preloads the primary font, localizes `window.webiroTheme`, and loads admin/login fonts.
+4. `inc/integrations/core.php` merges plugin branding into theme branding under the `webiro_theme_localized_data` filter when Webiro Core is active.
+5. `header.php` / templates / `footer.php` render semantic markup using shared container/helper functions.
+6. Compatibility files mark transactional views non-cacheable or suppress duplicate SEO metadata when a supported plugin is present.
+
+## Plugin request flow
+
+1. `webiro-core.php` defines constants and explicitly requires every module.
+2. On `plugins_loaded`, `webiro_core_bootstrap()` initializes modules and fires `webiro_core_loaded`.
+3. Settings boot on `init` (priority 5), registering schema and the `webiro_core_register_settings` extension hook.
+4. `admin_init` registers the Settings API option/sections/fields and applies role upgrades.
+5. `template_redirect` (priority 1) detects the `webiro_login` query var and renders the branded login template, then exits.
+6. Admin modules register the Webiro menu, scope assets to its screens and replace admin/login attribution.
+7. Activation installs the role, grants `manage_webiro` to administrators and flushes rewrite rules. Deactivation only flushes rules; uninstall performs opt-in cleanup.
+
+## Data ownership
+
+| Data | Storage | Owner |
+| --- | --- | --- |
+| Branding, typography, login, custom CSS | `webiro_core_settings` option | Plugin |
+| Role definition version | `webiro_core_role_version` option | Plugin |
+| Theme default tokens | `assets/css/branding.css` | Theme |
+| Project overrides | `assets/custom/app.{css,js}` | Project |
+| Frontend build output | `assets/css/app.css`, `editor.css`, `assets/js/app.js` | Theme tooling |
+| Plugin admin build output | `admin/assets/{css,js}/` | Plugin tooling |
+
+The option is a single array, so a settings save from one tab preserves keys belonging to other tabs. Schema defaults are merged at read time; saved values win.
+
+## Why the login is not a custom authenticator
+
+Custom login implementations frequently break password resets, two-factor plugins, cookies and rate limiting. This project renders a branded page but submits the form to `wp-login.php` through `wp_login_form()`. WordPress core and security plugins continue to own authentication. `wp-login.php` is never blocked, renamed or hidden by a redirect.
+
+## Extension seams
+
+- `webiro_core_register_settings` — add tabs/sections/fields.
+- `webiro_core_branding`, `webiro_core_branding_css`, `webiro_core_options` — adjust resolved values.
+- `webiro_core_login_url`, `webiro_core_login_slug`, `webiro_core_custom_login_enabled` — adjust login routing.
+- `webiro_core_site_manager_capabilities` — add capabilities (denied capabilities are still removed afterward).
+- `webiro_theme_localized_data`, `webiro_theme_branding`, `webiro_theme_has_sidebar` — adjust theme output.
+- `webiro_core_system_status` — add diagnostics rows.
+
+## Non-goals
+
+- No page cache, object cache or CDN implementation.
+- No payment processing or order storage.
+- No page-builder replacement or full-site-editing theme.
+- No automatic user creation, demo content import or license checks.
