@@ -15,7 +15,7 @@ Webiro Starter Kit gives agencies and developers a clean, maintainable foundatio
 ## Key Features
 
 - Classic PHP template hierarchy with Tailwind CSS v4, vanilla JavaScript and `theme.json` tokens — no headless setup, React or full-site editing requirement.
-- **Docker test environment** with WordPress 6.8, MariaDB and WP-CLI, mounting the theme and plugin live for safe local testing.
+- **Docker test environment** with WordPress 7.2 (PHP 8.5), MariaDB and WP-CLI, mounting the theme and plugin live for safe local testing.
 - **Reusable component library** (`components/`), **section parts** (`template-parts/sections/`) and **block patterns** (`patterns/`) for composing corporate, service, ecommerce and blog pages without starting from scratch.
 - Default **Home, Blog, About Us and Contact Us** page layouts, available by slug or as selectable page templates.
 - Complete **WooCommerce page structure** — shop, category/tag archives, single product, cart, checkout, order confirmation and My Account endpoints — styled without template overrides.
@@ -58,7 +58,7 @@ Build outputs (`dist/`) and dependencies (`node_modules/`) are ignored by git an
 
 **Production site**
 
-- WordPress 6.5 or newer (packages tested up to 6.8)
+- WordPress 6.5 or newer (packages tested up to 7.2)
 - PHP 8.1 or newer
 - MySQL/MariaDB as required by WordPress
 - No Node.js, Composer, WP-CLI, SSH or shell access needed

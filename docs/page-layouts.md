@@ -8,7 +8,7 @@ content, and avoid invented testimonials, statistics or client copy.
 
 | Page | Template | What it renders |
 | --- | --- | --- |
-| Home | `front-page.php` | Hero, static front page content if set, latest three posts, contact CTA |
+| Home | `front-page.php` | Kit split hero, static front page content if set, services, process, latest products (WooCommerce), latest articles, FAQ and contact CTA — all built from UI Kit components |
 | Blog | `home.php` | Editorial header, topic links, post card grid, sidebar, pagination |
 | About | `page-about.php`, `page-about-us.php`, `templates/about.php` | Hero with title/excerpt/featured image, page content, `webiro_about_after_content` |
 | Contact | `page-contact.php`, `page-contact-us.php`, `templates/contact.php` | Hero, page content, contact details panel, optional form shortcode |

@@ -8,13 +8,22 @@ blockers/assumptions explicitly. Resume from the first unchecked task.
 
 ## In Progress
 
-- None. T012–T019 complete and verified live; see Completed.
+- None. T020–T026 complete and verified live; commits pushed.
 
 ## Pending
 
 
 
+
 ## Completed
+
+- [x] T020 — Registered this request in `tasks.md` before implementation (T020–T026).
+- [x] T021 — Homepage redesign: new header.php/footer.php designs (kit corporate variants) + front-page sections (hero, services, process, latest articles/products, FAQ, CTA) built from UI Kit components, preserving static page content and `webiro_front_page_after_content`.
+- [x] T022 — Coming Soon: ensure no site header/footer (standalone landing, already), date field becomes a date picker (`datetime-local` field type), title default «بزودی...», message default empty.
+- [x] T023 — Defaults empty: favicon default stays empty (clear test value on live site); all font fields default empty (family selects get a Default option, custom stack default ''); no behaviour change (bundled Vazirmatn fallback still applies).
+- [x] T024 — Docker: WordPress 7.2 + PHP 8.5 images in compose.yaml (+ cli), rebuild/reset the local site and verify.
+- [x] T025 — wp-admin landing: redirect capable users from /wp-admin/index.php to the Webiro dashboard (others keep the default dashboard); ready for a later professional redesign.
+- [x] T026 — Verified live on a fresh WordPress 7.2 / PHP 8.5 Docker site: homepage renders new header/footer + kit sections in Persian; Coming Soon is header/footer-free with working date picker, default title «بزودی...» and empty message; favicon/font defaults empty; /wp-admin/ redirects capable users to the Webiro dashboard. Build/validate/package pass. Theme 1.6.0, plugin 1.3.0.
 
 - [x] T012 — Registered this request in `tasks.md` before implementation (T012–T019).
 

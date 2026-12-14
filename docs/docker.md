@@ -43,7 +43,7 @@ Footer and Legal menus. Set `WP_SEED_CONTENT=0` in `.env` to skip this.
 ### What gets created
 
 - `db` — MariaDB 11.4 with a persistent `db_data` volume.
-- `wordpress` — WordPress 6.8 on PHP 8.3/Apache. `wp_data` holds core and
+- `wordpress` — WordPress 7.2 on PHP 8.5/Apache (`wordpress:7.2-php8.5-apache`); the `wpcli` service uses `wordpress:cli-php8.5`. Bump both tags together when moving to a newer WordPress/PHP. `wp_data` holds core and
   uploads; the repository theme and plugin are bind-mounted at:
   - `/var/www/html/wp-content/themes/webiro-starter-kit`
   - `/var/www/html/wp-content/plugins/webiro-core`
