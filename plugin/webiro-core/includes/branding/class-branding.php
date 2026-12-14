@@ -48,6 +48,12 @@ final class Webiro_Core_Branding {
 	 * @return void
 	 */
 	public function init() {
+		if ( '' !== (string) webiro_core_get_option( 'favicon', '' ) ) {
+			remove_action( 'wp_head', 'wp_site_icon', 99 );
+		}
+		add_action( 'wp_head', array( $this, 'print_favicon' ), 1 );
+		add_action( 'admin_head', array( $this, 'print_favicon' ), 1 );
+		add_action( 'login_head', array( $this, 'print_favicon' ), 1 );
 		add_action( 'wp_head', array( $this, 'print_css_vars' ), 5 );
 		add_action( 'admin_head', array( $this, 'print_css_vars' ), 5 );
 		add_action( 'enqueue_block_editor_assets', array( $this, 'print_editor_css_vars' ), 20 );
@@ -94,12 +100,30 @@ final class Webiro_Core_Branding {
 			'font_size_base'         => max( 12, min( 24, $size ) ) . 'px',
 			'credit_text'            => (string) webiro_core_get_option( 'credit_text', __( 'Built with ❤️ by Webiro', 'webiro-core' ) ),
 			'credit_url'             => (string) webiro_core_get_option( 'credit_url', 'https://webiro.ir' ),
+			'favicon'                => (string) webiro_core_get_option( 'favicon', '' ),
+			'custom_font_light'      => (string) webiro_core_get_option( 'custom_font_light', '' ),
+			'custom_font_regular'    => (string) webiro_core_get_option( 'custom_font_regular', '' ),
+			'custom_font_bold'       => (string) webiro_core_get_option( 'custom_font_bold', '' ),
+			'custom_font_apply'      => (string) webiro_core_get_option( 'custom_font_apply', 'both' ),
 			'show_credit'            => (bool) webiro_core_get_option( 'show_credit', true ),
 		);
 
 		// Migrate the previous hardcoded credit wording to the current default.
 		if ( 'Designed & Developed by Webiro' === $branding['credit_text'] ) {
 			$branding['credit_text'] = __( 'Built with ❤️ by Webiro', 'webiro-core' );
+		}
+
+		// Uploaded custom font: when a regular file exists, the custom family
+		// leads the stacks for the targets selected in settings.
+		$custom_stack = $this->get_custom_font_stack( $branding );
+		if ( $custom_stack ) {
+			if ( in_array( $branding['custom_font_apply'], array( 'site', 'both' ), true ) ) {
+				$branding['font_body']    = $custom_stack;
+				$branding['font_heading'] = $custom_stack;
+			}
+			if ( in_array( $branding['custom_font_apply'], array( 'admin', 'both' ), true ) ) {
+				$branding['font_admin'] = $custom_stack;
+			}
 		}
 
 		/**
@@ -188,6 +212,81 @@ final class Webiro_Core_Branding {
 	}
 
 	/**
+	 * CSS stack leading with the uploaded custom font family.
+	 *
+	 * @param array<string, mixed> $branding Branding values.
+	 * @return string Empty when no regularfont file is uploaded.
+	 */
+	private function get_custom_font_stack( $branding ) {
+		if ( empty( $branding['custom_font_regular'] ) ) {
+			return '';
+		}
+		$fallback = $branding['font_body'] ? $branding['font_body'] : self::FONT_STACKS['vazirmatn'];
+		return '"Webiro Custom Font", ' . $fallback;
+	}
+
+	/**
+	 * @font-face rules for uploaded custom font weights.
+	 *
+	 * @param array<string, mixed> $branding Branding values.
+	 * @return string
+	 */
+	private function get_font_face_css( $branding ) {
+		$weights = array(
+			300 => $branding['custom_font_light'] ?? '',
+			400 => $branding['custom_font_regular'] ?? '',
+			700 => $branding['custom_font_bold'] ?? '',
+		);
+		$formats = array(
+			'woff2' => 'woff2',
+			'woff'  => 'woff',
+			'ttf'   => 'truetype',
+			'otf'   => 'opentype',
+			'eot'   => 'embedded-opentype',
+		);
+		$css = '';
+		foreach ( $weights as $weight => $url ) {
+			if ( '' === (string) $url ) {
+				continue;
+			}
+			$ext = strtolower( pathinfo( (string) wp_parse_url( $url, PHP_URL_PATH ), PATHINFO_EXTENSION ) );
+			if ( ! isset( $formats[ $ext ] ) ) {
+				continue;
+			}
+			$css .= '@font-face{font-family:"Webiro Custom Font";src:url("' . esc_url( $url ) . '") format("' . $formats[ $ext ] . '");font-weight:' . (int) $weight . ';font-style:normal;font-display:swap;}';
+		}
+		return $css;
+	}
+
+	/**
+	 * Favicon URL (uploaded PNG/ICO or WordPress site icon).
+	 *
+	 * @return string
+	 */
+	public function get_favicon_url() {
+		$branding = $this->get_all();
+		if ( ! empty( $branding['favicon'] ) ) {
+			return (string) $branding['favicon'];
+		}
+		return (string) get_site_icon_url();
+	}
+
+	/**
+	 * Print the favicon link tags (frontend, admin, login).
+	 *
+	 * @return void
+	 */
+	public function print_favicon() {
+		$url = $this->get_favicon_url();
+		if ( '' === $url ) {
+			return;
+		}
+		$ext  = strtolower( pathinfo( (string) wp_parse_url( $url, PHP_URL_PATH ), PATHINFO_EXTENSION ) );
+		$type = 'ico' === $ext ? 'image/x-icon' : 'image/png';
+		printf( '<link rel="icon" href="%s" type="%s" sizes="any">' . "\n", esc_url( $url ), esc_attr( $type ) );
+	}
+
+	/**
 	 * Build the CSS custom-property block.
 	 *
 	 * @param bool $include_admin_rules Whether to include admin-scoped rules.
@@ -196,7 +295,8 @@ final class Webiro_Core_Branding {
 	public function get_css_vars( $include_admin_rules = false ) {
 		$b = $this->get_all();
 
-		$css  = ':root{';
+		$css  = $this->get_font_face_css( $b );
+		$css .= ':root{';
 		$css .= '--wb-color-primary:' . $b['primary_color'] . ';';
 		$css .= '--wb-color-secondary:' . $b['secondary_color'] . ';';
 		$css .= '--wb-color-accent:' . $b['accent_color'] . ';';

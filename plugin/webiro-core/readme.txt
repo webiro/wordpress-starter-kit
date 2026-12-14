@@ -3,7 +3,7 @@ Contributors: webiro
 Requires at least: 6.5
 Tested up to: 6.8
 Requires PHP: 8.1
-Stable tag: 1.1.0
+Stable tag: 1.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -35,6 +35,12 @@ Use wp-login.php directly, or add `define( 'WEBIRO_DISABLE_CUSTOM_LOGIN', true )
 No. It intentionally does not include installer or update functionality.
 
 == Changelog ==
+
+= 1.2.0 =
+* Added favicon (PNG) upload and uploaded custom font files (light/regular/bold) with site/admin/both scoping.
+* Dashboard integrations now link to install/activate actions and the WordPress.org plugin pages for inactive integrations.
+* The permanent `webiro` agency administrator is guaranteed on every load (recreated if deleted).
+* Added Coming Soon mode settings (enable, title, message, optional launch-date countdown).
 
 = 1.1.0 =
 * Added full Persian (fa_IR) translations; the Webiro admin menu and settings panel follow the site language.

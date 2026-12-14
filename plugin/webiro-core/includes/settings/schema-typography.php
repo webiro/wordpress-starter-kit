@@ -55,6 +55,42 @@ return array(
 			),
 		),
 		array(
+			'id'          => 'custom-upload',
+			'title'       => __( 'Uploaded custom font', 'webiro-core' ),
+			'description' => __( 'Upload your own font files (WOFF2 preferred) from the Media Library. Three weights are used for light, regular and bold text. Uploaded files stay local — no external font service is contacted.', 'webiro-core' ),
+			'fields'      => array(
+				'custom_font_light' => array(
+					'label'       => __( 'Light weight (300)', 'webiro-core' ),
+					'type'        => 'font',
+					'default'     => '',
+					'description' => __( 'Font file for weight 300.', 'webiro-core' ),
+				),
+				'custom_font_regular' => array(
+					'label'       => __( 'Regular weight (400)', 'webiro-core' ),
+					'type'        => 'font',
+					'default'     => '',
+					'description' => __( 'Font file for weight 400.', 'webiro-core' ),
+				),
+				'custom_font_bold' => array(
+					'label'       => __( 'Bold weight (700)', 'webiro-core' ),
+					'type'        => 'font',
+					'default'     => '',
+					'description' => __( 'Font file for weight 700.', 'webiro-core' ),
+				),
+				'custom_font_apply' => array(
+					'label'       => __( 'Apply uploaded font to', 'webiro-core' ),
+					'type'        => 'select',
+					'default'     => 'both',
+					'options'     => array(
+						'site'  => __( 'Site frontend only', 'webiro-core' ),
+						'admin' => __( 'WordPress admin & login only', 'webiro-core' ),
+						'both'  => __( 'Site and admin (both)', 'webiro-core' ),
+					),
+					'description' => __( 'Where the uploaded font replaces the font choices above. Needs at least the regular weight.', 'webiro-core' ),
+				),
+			),
+		),
+		array(
 			'id'          => 'scale',
 			'title'       => __( 'Scale', 'webiro-core' ),
 			'description' => '',

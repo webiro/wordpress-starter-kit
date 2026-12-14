@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Webiro Core 1.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/webiro/wordpress-starter-kit/issues\n"
-"POT-Creation-Date: 2026-12-14 22:00+0000\n"
+"POT-Creation-Date: 2026-12-14 22:56+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -13,6 +13,14 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Domain: webiro-core\n"
+
+#: plugin/webiro-core/includes/settings/class-settings.php
+msgid "%s must be a font file (woff2, woff, ttf or otf)."
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/class-settings.php
+msgid "%s must be a PNG or ICO image."
+msgstr ""
 
 #: plugin/webiro-core/includes/settings/class-settings.php
 msgid "%s must be a valid email address."
@@ -32,6 +40,10 @@ msgstr ""
 
 #: plugin/webiro-core/includes/settings/schema-branding.php
 msgid "Accent color"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+msgid "Activate"
 msgstr ""
 
 #: plugin/webiro-core/includes/system/class-system-status.php
@@ -74,6 +86,10 @@ msgstr ""
 msgid "Applied to the WordPress admin (can be disabled with the webiro_core_apply_admin_typography filter) and the branded login page."
 msgstr ""
 
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "Apply uploaded font to"
+msgstr ""
+
 #: plugin/webiro-core/includes/settings/schema-branding.php
 msgid "Attribution"
 msgstr ""
@@ -96,6 +112,10 @@ msgstr ""
 
 #: plugin/webiro-core/includes/settings/schema-typography.php
 msgid "Body font"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "Bold weight (700)"
 msgstr ""
 
 #: plugin/webiro-core/includes/settings/schema-branding.php
@@ -147,6 +167,22 @@ msgstr ""
 
 #: plugin/webiro-core/admin/pages/dashboard.php
 msgid "Colors, logos and attribution"
+msgstr ""
+
+#: plugin/webiro-core/includes/comingsoon/class-coming-soon.php
+msgid "Coming Soon"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-general.php
+msgid "Coming Soon message"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-general.php
+msgid "Coming Soon mode"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-general.php
+msgid "Coming Soon title"
 msgstr ""
 
 #: plugin/webiro-core/includes/admin/class-admin-assets.php
@@ -214,6 +250,10 @@ msgstr ""
 msgid "Enable branded login page"
 msgstr ""
 
+#: plugin/webiro-core/includes/settings/schema-general.php
+msgid "Enable Coming Soon mode"
+msgstr ""
+
 #: plugin/webiro-core/admin/pages/dashboard.php
 #: plugin/webiro-core/includes/system/class-system-status.php
 msgid "Enabled"
@@ -236,12 +276,28 @@ msgstr ""
 msgid "Escape hatches for client-specific adjustments. Keep custom CSS small and documented in the project changelog."
 msgstr ""
 
+#: plugin/webiro-core/includes/settings/schema-branding.php
+msgid "Favicon (PNG)"
+msgstr ""
+
 #: plugin/webiro-core/includes/system/class-system-status.php
 msgid "File editor (DISALLOW_FILE_EDIT)"
 msgstr ""
 
 #: plugin/webiro-core/includes/settings/schema-typography.php
 msgid "Font families"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "Font file for weight 300."
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "Font file for weight 400."
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "Font file for weight 700."
 msgstr ""
 
 #: plugin/webiro-core/includes/settings/schema-typography.php
@@ -274,12 +330,24 @@ msgid "Identity"
 msgstr ""
 
 #: plugin/webiro-core/admin/pages/dashboard.php
+msgid "Install"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
 #: plugin/webiro-core/includes/system/class-system-status.php
 msgid "Integrations"
 msgstr ""
 
 #: plugin/webiro-core/includes/settings/schema-typography.php
 msgid "Inter (Latin)"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-general.php
+msgid "Launch date (optional)"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "Light weight (300)"
 msgstr ""
 
 #: plugin/webiro-core/admin/pages/dashboard.php
@@ -438,6 +506,10 @@ msgstr ""
 msgid "Read-only diagnostics for support and hosting checks."
 msgstr ""
 
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "Regular weight (400)"
+msgstr ""
+
 #: plugin/webiro-core/admin/pages/login.php
 msgid "Remember me"
 msgstr ""
@@ -464,6 +536,14 @@ msgstr ""
 
 #: plugin/webiro-core/includes/settings/schema-branding.php
 msgid "Secondary color"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/class-settings.php
+msgid "Select font"
+msgstr ""
+
+#: plugin/webiro-core/includes/admin/class-admin-assets.php
+msgid "Select font file"
 msgstr ""
 
 #: plugin/webiro-core/includes/settings/class-settings.php
@@ -512,12 +592,28 @@ msgstr ""
 msgid "Signed in as %s"
 msgstr ""
 
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "Site and admin (both)"
+msgstr ""
+
 #: plugin/webiro-core/admin/pages/dashboard.php
 msgid "Site at a glance"
 msgstr ""
 
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "Site frontend only"
+msgstr ""
+
 #: plugin/webiro-core/includes/system/class-system-status.php
 msgid "Site Manager users"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-branding.php
+msgid "Small PNG icon shown in the browser tab. Overrides the WordPress site icon when set."
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-general.php
+msgid "Something new is on its way"
 msgstr ""
 
 #: plugin/webiro-core/includes/system/class-system-status.php
@@ -569,8 +665,20 @@ msgstr ""
 msgid "Unknown"
 msgstr ""
 
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "Upload your own font files (WOFF2 preferred) from the Media Library. Three weights are used for light, regular and bold text. Uploaded files stay local — no external font service is contacted."
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "Uploaded custom font"
+msgstr ""
+
 #: plugin/webiro-core/includes/settings/schema-branding.php
 msgid "Use plain text only. The URL below is appended automatically."
+msgstr ""
+
+#: plugin/webiro-core/includes/admin/class-admin-assets.php
+msgid "Use this font"
 msgstr ""
 
 #: plugin/webiro-core/includes/admin/class-admin-assets.php
@@ -599,6 +707,10 @@ msgstr ""
 
 #: plugin/webiro-core/includes/settings/schema-typography.php
 msgid "Vazirmatn and Inter are included in the theme (SIL OFL). Choosing \"Custom stack\" keeps full control for projects with a different typeface."
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-general.php
+msgid "We are putting the final touches on this website. Please check back soon."
 msgstr ""
 
 #: plugin/webiro-core/includes/admin/class-admin-menu.php
@@ -638,6 +750,18 @@ msgstr ""
 msgid "Welcome to your Webiro-managed website. Use the shortcuts below to manage content, branding and system health."
 msgstr ""
 
+#: plugin/webiro-core/includes/settings/schema-general.php
+msgid "When enabled, logged-out visitors see the Coming Soon landing page (HTTP 503) instead of the site. Logged-in users and administrators always see the real site."
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-general.php
+msgid "When set, a countdown to this date-time is shown on the Coming Soon page. Leave empty to hide it."
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "Where the uploaded font replaces the font choices above. Needs at least the regular weight."
+msgstr ""
+
 #: plugin/webiro-core/admin/pages/dashboard.php
 #: plugin/webiro-core/includes/system/class-system-status.php
 msgid "WooCommerce"
@@ -650,6 +774,14 @@ msgstr ""
 
 #: plugin/webiro-core/includes/system/class-system-status.php
 msgid "WordPress & server"
+msgstr ""
+
+#: plugin/webiro-core/includes/settings/schema-typography.php
+msgid "WordPress admin & login only"
+msgstr ""
+
+#: plugin/webiro-core/admin/pages/dashboard.php
+msgid "WordPress.org"
 msgstr ""
 
 #: plugin/webiro-core/includes/system/class-system-status.php

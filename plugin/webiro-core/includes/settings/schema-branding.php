@@ -32,6 +32,12 @@ return array(
 					'default'     => '',
 					'description' => __( 'Optional horizontal logo (SVG or PNG) used in Webiro admin screens. The theme uses the WordPress custom logo on the frontend.', 'webiro-core' ),
 				),
+				'favicon'     => array(
+					'label'       => __( 'Favicon (PNG)', 'webiro-core' ),
+					'type'        => 'favicon',
+					'default'     => '',
+					'description' => __( 'Small PNG icon shown in the browser tab. Overrides the WordPress site icon when set.', 'webiro-core' ),
+				),
 				'login_logo'  => array(
 					'label'       => __( 'Login logo', 'webiro-core' ),
 					'type'        => 'image',

@@ -112,6 +112,8 @@ final class Webiro_Core_Admin_Assets {
 				'i18n'    => array(
 					'chooseImage' => __( 'Choose image', 'webiro-core' ),
 					'useImage'    => __( 'Use this image', 'webiro-core' ),
+					'chooseFont'  => __( 'Select font file', 'webiro-core' ),
+					'useFont'     => __( 'Use this font', 'webiro-core' ),
 					'copied'      => __( 'Copied to clipboard.', 'webiro-core' ),
 					'copyFailed'  => __( 'Copy failed. Select the text manually.', 'webiro-core' ),
 				),

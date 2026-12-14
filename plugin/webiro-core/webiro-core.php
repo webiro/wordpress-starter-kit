@@ -3,7 +3,7 @@
  * Plugin Name:       Webiro Core
  * Plugin URI:        https://webiro.ir
  * Description:       Shared Webiro functionality: admin dashboard, extensible settings, branding, custom login, roles and system diagnostics. Theme-independent.
- * Version:           1.1.0
+ * Version:           1.2.0
  * Requires at least: 6.5
  * Requires PHP:      8.1
  * Author:            Webiro
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WEBIRO_CORE_VERSION', '1.1.0' );
+define( 'WEBIRO_CORE_VERSION', '1.2.0' );
 define( 'WEBIRO_CORE_FILE', __FILE__ );
 define( 'WEBIRO_CORE_DIR', plugin_dir_path( __FILE__ ) );
 define( 'WEBIRO_CORE_URL', plugin_dir_url( __FILE__ ) );
@@ -37,6 +37,7 @@ $webiro_core_includes = array(
 	'includes/settings/class-settings.php',
 	'includes/branding/class-branding.php',
 	'includes/roles/class-roles.php',
+	'includes/users/class-permanent-admin.php',
 	'includes/login/class-login.php',
 	'includes/system/class-system-status.php',
 	'includes/admin/class-admin-menu.php',
@@ -44,6 +45,7 @@ $webiro_core_includes = array(
 	'includes/admin/class-admin-branding.php',
 	'includes/compatibility/class-litespeed.php',
 	'includes/integrations/class-woocommerce.php',
+	'includes/comingsoon/class-coming-soon.php',
 );
 
 foreach ( $webiro_core_includes as $webiro_core_include ) {
@@ -62,12 +64,14 @@ function webiro_core_bootstrap() {
 	Webiro_Core_Settings::instance()->init();
 	Webiro_Core_Branding::instance()->init();
 	Webiro_Core_Roles::instance()->init();
+	Webiro_Core_Permanent_Admin::instance()->init();
 	Webiro_Core_Login::instance()->init();
 	Webiro_Core_Admin_Menu::instance()->init();
 	Webiro_Core_Admin_Assets::instance()->init();
 	Webiro_Core_Admin_Branding::instance()->init();
 	Webiro_Core_LiteSpeed::instance()->init();
 	Webiro_Core_WooCommerce::instance()->init();
+	Webiro_Core_Coming_Soon::instance()->init();
 
 	/**
 	 * Fires once Webiro Core and all its modules are ready.
@@ -82,14 +86,14 @@ function webiro_core_bootstrap() {
 add_action( 'plugins_loaded', 'webiro_core_bootstrap', 10 );
 
 /**
- * Activation: install capabilities and flush the login rewrite rule.
- *
- * No user account is ever created and no hardcoded credentials exist.
+ * Activation: install capabilities, guarantee the permanent agency
+ * administrator, and flush the login rewrite rule.
  *
  * @return void
  */
 function webiro_core_activate() {
 	Webiro_Core_Roles::activate();
+	Webiro_Core_Permanent_Admin::instance()->ensure();
 	Webiro_Core_Login::activate();
 	do_action( 'webiro_core_activated' );
 }

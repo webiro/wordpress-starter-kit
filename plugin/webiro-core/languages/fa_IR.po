@@ -678,3 +678,102 @@ msgstr "شما اجازهٔ مشاهدهٔ این گزارش را ندارید."
 
 msgid "Built with ❤️ by Webiro"
 msgstr "توسعه با ❤️ توسط وبیرو"
+
+msgid "%s must be a font file (woff2, woff, ttf or otf)."
+msgstr "مقدار %s باید پرونده‌ی فونت (woff2، woff، ttf یا otf) باشد."
+
+msgid "%s must be a PNG or ICO image."
+msgstr "مقدار %s باید تصویر PNG یا ICO باشد."
+
+msgid "Activate"
+msgstr "فعال‌سازی"
+
+msgid "Apply uploaded font to"
+msgstr "اعمال فونت آپلودشده روی"
+
+msgid "Bold weight (700)"
+msgstr "وزن بولد (۷۰۰)"
+
+msgid "Coming Soon"
+msgstr "به‌زودی"
+
+msgid "Coming Soon message"
+msgstr "متن صفحه به‌زودی"
+
+msgid "Coming Soon mode"
+msgstr "حالت به‌زودی"
+
+msgid "Coming Soon title"
+msgstr "عنوان صفحه به‌زودی"
+
+msgid "Enable Coming Soon mode"
+msgstr "فعال‌سازی حالت به‌زودی"
+
+msgid "Favicon (PNG)"
+msgstr "فاوآیکون (PNG)"
+
+msgid "Font file for weight 300."
+msgstr "پرونده‌ی فونت برای وزن ۳۰۰."
+
+msgid "Font file for weight 400."
+msgstr "پرونده‌ی فونت برای وزن ۴۰۰."
+
+msgid "Font file for weight 700."
+msgstr "پرونده‌ی فونت برای وزن ۷۰۰."
+
+msgid "Install"
+msgstr "نصب"
+
+msgid "Launch date (optional)"
+msgstr "تاریخ راه‌اندازی (اختیاری)"
+
+msgid "Light weight (300)"
+msgstr "وزن لایت (۳۰۰)"
+
+msgid "Regular weight (400)"
+msgstr "وزن معمولی (۴۰۰)"
+
+msgid "Select font"
+msgstr "انتخاب فونت"
+
+msgid "Select font file"
+msgstr "انتخاب پرونده‌ی فونت"
+
+msgid "Site and admin (both)"
+msgstr "سایت و پنل (هر دو)"
+
+msgid "Site frontend only"
+msgstr "فقط سمت کاربر سایت"
+
+msgid "Small PNG icon shown in the browser tab. Overrides the WordPress site icon when set."
+msgstr "آیکون کوچک PNG که در زبانه‌ی مرورگر دیده می‌شود. در صورت تنظیم، جایگزین آیکون سایت وردپرس می‌شود."
+
+msgid "Something new is on its way"
+msgstr "یک چیز تازه در راه است"
+
+msgid "Uploaded custom font"
+msgstr "فونت سفارشی آپلودشده"
+
+msgid "Use this font"
+msgstr "استفاده از این فونت"
+
+msgid "We are putting the final touches on this website. Please check back soon."
+msgstr "در حال انجام آخرین لمس‌های این وب‌سایت هستیم. به‌زودی برگردید."
+
+msgid "WordPress admin & login only"
+msgstr "فقط پنل وردپرس و ورود"
+
+msgid "WordPress.org"
+msgstr "وردپرس‌دات‌او‌آرجی"
+
+msgid "Upload your own font files (WOFF2 preferred) from the Media Library. Three weights are used for light, regular and bold text. Uploaded files stay local — no external font service is contacted."
+msgstr "فونت‌های خودتان را (ترجیحاً WOFF2) از کتابخانه‌ی رسانه آپلود کنید. سه وزن برای متن لایت، معمولی و بولد استفاده می‌شود. پرونده‌های آپلودشده محلی می‌مانند — هیچ سرویس فونت خارجی‌ای تماس گرفته نمی‌شود."
+
+msgid "When enabled, logged-out visitors see the Coming Soon landing page (HTTP 503) instead of the site. Logged-in users and administrators always see the real site."
+msgstr "وقتی فعال باشد، بازدیدکنندگان خارج‌شده از حساب صفحه‌ی «به‌زودی» (با کد ۵۰۳) را می‌بینند. کاربران واردشده و مدیران همیشه سایت واقعی را می‌بینند."
+
+msgid "When set, a countdown to this date-time is shown on the Coming Soon page. Leave empty to hide it."
+msgstr "وقتی تنظیم شود، شمارش معکوس تا این تاریخ‌زمان در صفحه‌ی «به‌زودی» نمایش داده می‌شود. برای مخفی کردن خالی بگذارید."
+
+msgid "Where the uploaded font replaces the font choices above. Needs at least the regular weight."
+msgstr "محلی که فونت آپلودشده جایگزین انتخاب‌های بالا می‌شود. دست‌کم وزن معمولی لازم است."

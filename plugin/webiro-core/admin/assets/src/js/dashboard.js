@@ -10,13 +10,15 @@
   const i18n = config.i18n || {};
 
   /* ------------------------------------------------------------ media fields */
-  document.querySelectorAll('[data-webiro-image-field]').forEach((field) => {
+  document.querySelectorAll('[data-webiro-image-field],[data-webiro-font-field]').forEach((field) => {
+    const isFontField = field.hasAttribute('data-webiro-font-field');
     const input = field.querySelector('input[type="url"]');
     const selectButton = field.querySelector('[data-webiro-media-select]');
     const clearButton = field.querySelector('[data-webiro-media-clear]');
     if (!input || !selectButton) return;
 
     const renderPreview = (url) => {
+      if (isFontField) return;
       let img = field.querySelector('img');
       if (!url) {
         if (img) img.remove();
@@ -37,9 +39,9 @@
 
       if (!frame) {
         frame = window.wp.media({
-          title: i18n.chooseImage || 'Choose image',
-          button: { text: i18n.useImage || 'Use this image' },
-          library: { type: 'image' },
+          title: isFontField ? i18n.chooseFont || 'Select font file' : i18n.chooseImage || 'Choose image',
+          button: { text: isFontField ? i18n.useFont || 'Use this font' : i18n.useImage || 'Use this image' },
+          library: isFontField ? {} : { type: 'image' },
           multiple: false,
         });
         frame.on('select', () => {

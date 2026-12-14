@@ -36,6 +36,36 @@ return array(
 			),
 		),
 		array(
+			'id'          => 'coming-soon',
+			'title'       => __( 'Coming Soon mode', 'webiro-core' ),
+			'description' => __( 'When enabled, logged-out visitors see the Coming Soon landing page (HTTP 503) instead of the site. Logged-in users and administrators always see the real site.', 'webiro-core' ),
+			'fields'      => array(
+				'coming_soon_enabled' => array(
+					'label'   => __( 'Enable Coming Soon mode', 'webiro-core' ),
+					'type'    => 'checkbox',
+					'default' => 0,
+				),
+				'coming_soon_title' => array(
+					'label'   => __( 'Coming Soon title', 'webiro-core' ),
+					'type'    => 'text',
+					'default' => __( 'Something new is on its way', 'webiro-core' ),
+				),
+				'coming_soon_message' => array(
+					'label'   => __( 'Coming Soon message', 'webiro-core' ),
+					'type'    => 'textarea',
+					'default' => __( 'We are putting the final touches on this website. Please check back soon.', 'webiro-core' ),
+					'rows'    => 3,
+				),
+				'coming_soon_date' => array(
+					'label'       => __( 'Launch date (optional)', 'webiro-core' ),
+					'type'        => 'text',
+					'default'     => '',
+					'placeholder' => '2026-01-01 09:00:00',
+					'description' => __( 'When set, a countdown to this date-time is shown on the Coming Soon page. Leave empty to hide it.', 'webiro-core' ),
+				),
+			),
+		),
+		array(
 			'id'          => 'admin-experience',
 			'title'       => __( 'Admin experience', 'webiro-core' ),
 			'description' => __( 'These options affect authenticated administrators only.', 'webiro-core' ),

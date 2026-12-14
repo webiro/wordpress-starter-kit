@@ -577,6 +577,19 @@ final class Webiro_Core_Settings {
 				);
 				break;
 
+			case 'font':
+				printf(
+					'<div class="webiro-image-field" data-webiro-font-field>%1$s<input type="url" id="%2$s" name="%3$s" value="%4$s" class="regular-text" placeholder="https://"> <button type="button" class="button" data-webiro-media-select>%5$s</button> <button type="button" class="button-link" data-webiro-media-clear>%6$s</button></div>',
+					$value ? '<span class="webiro-font-field__name">' . esc_html( basename( (string) wp_parse_url( $value, PHP_URL_PATH ) ) ) . '</span>' : '',
+					esc_attr( $id ),
+					esc_attr( $name ),
+					esc_attr( (string) $value ),
+					esc_html__( 'Select font', 'webiro-core' ),
+					esc_html__( 'Remove', 'webiro-core' )
+				);
+				break;
+
+			case 'favicon':
 			case 'image':
 				$preview = $value ? '<img src="' . esc_url( $value ) . '" alt="" style="max-width:180px;height:auto;display:block;margin-bottom:8px">' : '';
 				printf(
@@ -731,6 +744,28 @@ final class Webiro_Core_Settings {
 					return new WP_Error( 'invalid_color', sprintf( __( '%s must be a valid hex color.', 'webiro-core' ), $field['label'] ) );
 				}
 				return $color;
+
+			case 'font':
+				$url = esc_url_raw( trim( (string) $value ) );
+				if ( '' !== trim( (string) $value ) ) {
+					$ext = strtolower( pathinfo( (string) wp_parse_url( $url, PHP_URL_PATH ), PATHINFO_EXTENSION ) );
+					if ( '' === $url || ! in_array( $ext, array( 'woff2', 'woff', 'ttf', 'otf', 'eot' ), true ) ) {
+						/* translators: %s: field label. */
+						return new WP_Error( 'invalid_font', sprintf( __( '%s must be a font file (woff2, woff, ttf or otf).', 'webiro-core' ), $field['label'] ) );
+					}
+				}
+				return $url;
+
+			case 'favicon':
+				$url = esc_url_raw( trim( (string) $value ) );
+				if ( '' !== trim( (string) $value ) ) {
+					$ext = strtolower( pathinfo( (string) wp_parse_url( $url, PHP_URL_PATH ), PATHINFO_EXTENSION ) );
+					if ( '' === $url || ! in_array( $ext, array( 'png', 'ico' ), true ) ) {
+						/* translators: %s: field label. */
+						return new WP_Error( 'invalid_favicon', sprintf( __( '%s must be a PNG or ICO image.', 'webiro-core' ), $field['label'] ) );
+					}
+				}
+				return $url;
 
 			case 'image':
 			case 'url':

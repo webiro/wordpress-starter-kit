@@ -97,11 +97,59 @@ $webiro_quick_links = array(
 
 		<section class="webiro-card">
 			<h2><?php esc_html_e( 'Integrations', 'webiro-core' ); ?></h2>
+			<?php
+			$webiro_integrations = array(
+				array(
+					'label'   => __( 'WooCommerce', 'webiro-core' ),
+					'value'   => defined( 'WC_VERSION' ) ? WC_VERSION : __( 'Not active', 'webiro-core' ),
+					'slug'    => 'woocommerce',
+					'file'    => 'woocommerce/woocommerce.php',
+					'active'  => defined( 'WC_VERSION' ),
+				),
+				array(
+					'label'   => __( 'SEO plugin', 'webiro-core' ),
+					'value'   => esc_html( $webiro_flat[ __( 'SEO plugin', 'webiro-core' ) ] ?? __( 'None detected', 'webiro-core' ) ),
+					'slug'    => 'wordpress-seo',
+					'file'    => 'wordpress-seo/wp-seo.php',
+					'active'  => ! empty( $webiro_flat[ __( 'SEO plugin', 'webiro-core' ) ] ) && __( 'None detected', 'webiro-core' ) !== $webiro_flat[ __( 'SEO plugin', 'webiro-core' ) ],
+				),
+				array(
+					'label'   => __( 'Multilingual', 'webiro-core' ),
+					'value'   => esc_html( $webiro_flat[ __( 'Multilingual', 'webiro-core' ) ] ?? __( 'None detected', 'webiro-core' ) ),
+					'slug'    => 'polylang',
+					'file'    => 'polylang/polylang.php',
+					'active'  => ! empty( $webiro_flat[ __( 'Multilingual', 'webiro-core' ) ] ) && __( 'None detected', 'webiro-core' ) !== $webiro_flat[ __( 'Multilingual', 'webiro-core' ) ],
+				),
+				array(
+					'label'   => __( 'LiteSpeed Cache', 'webiro-core' ),
+					'value'   => defined( 'LSCWP_V' ) ? 'Active (' . LSCWP_V . ')' : __( 'Not active', 'webiro-core' ),
+					'slug'    => 'litespeed-cache',
+					'file'    => 'litespeed-cache/litespeed-cache.php',
+					'active'  => defined( 'LSCWP_V' ),
+				),
+			);
+			$webiro_can_install = current_user_can( 'install_plugins' );
+			?>
 			<ul class="webiro-kv">
-				<li><span><?php esc_html_e( 'WooCommerce', 'webiro-core' ); ?></span><strong><?php echo defined( 'WC_VERSION' ) ? esc_html( WC_VERSION ) : esc_html__( 'Not active', 'webiro-core' ); ?></strong></li>
-				<li><span><?php esc_html_e( 'SEO plugin', 'webiro-core' ); ?></span><strong><?php echo esc_html( $webiro_flat[ __( 'SEO plugin', 'webiro-core' ) ] ?? __( 'None detected', 'webiro-core' ) ); ?></strong></li>
-				<li><span><?php esc_html_e( 'Multilingual', 'webiro-core' ); ?></span><strong><?php echo esc_html( $webiro_flat[ __( 'Multilingual', 'webiro-core' ) ] ?? __( 'None detected', 'webiro-core' ) ); ?></strong></li>
-				<li><span><?php esc_html_e( 'LiteSpeed Cache', 'webiro-core' ); ?></span><strong><?php echo esc_html( $webiro_flat[ __( 'LiteSpeed Cache', 'webiro-core' ) ] ?? __( 'Not active', 'webiro-core' ) ); ?></strong></li>
+				<?php foreach ( $webiro_integrations as $webiro_integration ) : ?>
+					<li>
+						<span><?php echo esc_html( $webiro_integration['label'] ); ?></span>
+						<strong><?php echo esc_html( $webiro_integration['value'] ); ?></strong>
+						<?php if ( ! $webiro_integration['active'] ) : ?>
+							<?php
+							$webiro_plugin_installed = defined( 'WP_PLUGIN_DIR' ) && file_exists( WP_PLUGIN_DIR . '/' . $webiro_integration['file'] );
+							?>
+							<span class="webiro-integration-actions">
+								<?php if ( $webiro_plugin_installed && current_user_can( 'activate_plugin', $webiro_integration['file'] ) ) : ?>
+									<a href="<?php echo esc_url( wp_nonce_url( admin_url( 'plugins.php?action=activate&plugin=' . $webiro_integration['file'] ), 'activate-plugin_' . $webiro_integration['file'] ) ); ?>"><?php esc_html_e( 'Activate', 'webiro-core' ); ?></a>
+								<?php elseif ( $webiro_can_install ) : ?>
+									<a class="thickbox open-plugin-details-modal" href="<?php echo esc_url( add_query_arg( array( 'tab' => 'plugin-information', 'plugin' => $webiro_integration['slug'], 'TB_iframe' => 'true', 'width' => 600, 'height' => 550 ), admin_url( 'plugin-install.php' ) ) ); ?>"><?php esc_html_e( 'Install', 'webiro-core' ); ?></a>
+								<?php endif; ?>
+								<a href="<?php echo esc_url( 'https://wordpress.org/plugins/' . $webiro_integration['slug'] . '/' ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'WordPress.org', 'webiro-core' ); ?></a>
+							</span>
+						<?php endif; ?>
+					</li>
+				<?php endforeach; ?>
 			</ul>
 		</section>
 
