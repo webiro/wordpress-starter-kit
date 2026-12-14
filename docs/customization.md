@@ -92,6 +92,10 @@ Override only the templates you must change; inherited templates continue to use
 | Add system diagnostics | `webiro_core_system_status` |
 | Adjust login URL/slug | `webiro_core_login_url`, `webiro_core_login_slug` |
 | Adjust admin typography application | `webiro_core_apply_admin_typography` |
+| Set contact email, phone, address and hours | `webiro_theme_contact_details` |
+| Add a contact form shortcode | `webiro_theme_contact_form` |
+| Add sections after the front page content | `webiro_front_page_after_content` |
+| Add sections after About/Contact content | `webiro_about_after_content`, `webiro_contact_after_content` |
 
 ## Adding custom CSS without code editing
 

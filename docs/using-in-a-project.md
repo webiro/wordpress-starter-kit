@@ -51,6 +51,11 @@ Rules:
 3. Copy `scaffolds/client-child-theme/` to `wp-content/themes/<client-slug>/`,
    rename it and activate the child theme.
 4. Build pages from patterns/components and configure branding in Webiro Core.
+   The theme already provides default Home, Blog, About Us and Contact Us
+   layouts once those pages exist — see [page-layouts.md](page-layouts.md).
+5. If WooCommerce is enabled, the shop, category/tag, product, cart, checkout
+   and My Account structure is styled automatically — see
+   [woocommerce.md](woocommerce.md).
 
 Production hosts need no Node, Composer or shell.
 
@@ -96,7 +101,9 @@ live from this repository. See [docker.md](docker.md).
 2. **Configure** — install packages, activate the child theme, set brand tokens
    and permalinks, assign menus and widgets.
 3. **Compose** — build page skeletons from block patterns or section parts;
-   do not start from a blank canvas unless the design demands it.
+   do not start from a blank canvas unless the design demands it. Use the
+   default Home, Blog, About Us and Contact Us layouts and the WooCommerce
+   store structure before creating new page types.
 4. **Customize** — add project CSS/JS, child templates or a companion plugin,
    keeping shared packages clean.
 5. **Test** — Docker smoke test: frontend, admin, branded login, password
@@ -125,6 +132,8 @@ live from this repository. See [docker.md](docker.md).
 - [ ] RTL and LTR checked on mobile and desktop
 - [ ] Login success, failure, logout and lost-password flows tested
 - [ ] Site Manager test account verified against direct URLs and REST
-- [ ] WooCommerce cart/checkout tested if enabled
+- [ ] Home, Blog, About Us and Contact Us pages present and assigned
+- [ ] WooCommerce shop, product, category/tag, cart, checkout and My Account tested if enabled
+- [ ] My Account orders, payment methods, addresses, downloads and account details tested
 - [ ] No remote CDN requests and no console errors
 - [ ] Backup and update policy agreed

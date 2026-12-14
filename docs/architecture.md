@@ -20,7 +20,8 @@ The repository separates **presentation** (theme) from **persistent site functio
 │ menus, Woo presentation  │ roles, diagnostics, admin UI │
 ├──────────────────────────┴──────────────────────────────┤
 │ Theme presentation library                              │
-│ components/ · template-parts/sections/ · patterns/      │
+│ components/ · template-parts/ · patterns/ · templates/  │
+│ inc/woocommerce/ · assets/css/woocommerce.css           │
 ├─────────────────────────────────────────────────────────┤
 │ Optional third-party plugins (Woo, SEO, WPML, LiteSpeed) │
 └─────────────────────────────────────────────────────────┘
@@ -78,11 +79,14 @@ Custom login implementations frequently break password resets, two-factor plugin
 - `webiro_theme_localized_data`, `webiro_theme_branding`, `webiro_theme_has_sidebar` — adjust theme output.
 - `webiro_core_system_status` — add diagnostics rows.
 - `webiro_landing_hero`, `webiro_landing_after_content`, `webiro_page_sections` — compose landing and sectioned pages.
-- `components/`, `template-parts/sections/`, `patterns/` — reusable presentation layers documented in [components-and-patterns.md](components-and-patterns.md).
+- `webiro_front_page_after_content`, `webiro_about_after_content`, `webiro_contact_after_content` — compose default pages.
+- `webiro_theme_contact_details`, `webiro_theme_contact_form` — Contact page details and form.
+- `components/`, `template-parts/`, `patterns/`, `templates/` — reusable presentation layers documented in [components-and-patterns.md](components-and-patterns.md) and [page-layouts.md](page-layouts.md).
+- `inc/woocommerce/` — WooCommerce presentation through hooks; see [woocommerce.md](woocommerce.md).
 
 ## Non-goals
 
 - No page cache, object cache or CDN implementation.
 - No payment processing or order storage.
 - No page-builder replacement or full-site-editing theme.
-- No automatic user creation, demo content import or license checks.
+- No automatic user creation, production demo content import or license checks. The Docker seeder is development-only tooling.

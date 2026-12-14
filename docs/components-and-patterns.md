@@ -108,6 +108,12 @@ separate pattern build step exists.
 | Canvas | No header/footer; use for standalone campaigns |
 | Landing Page | Hero from title/excerpt, content, `webiro_landing_after_content` hook |
 | Sectioned Page | Content plus `webiro_page_sections` |
+| About Page | Hero, featured image, content and `webiro_about_after_content` |
+| Contact Page | Hero, content, contact details and optional form shortcode |
+
+Default home, blog, about and contact layouts are documented in
+[page-layouts.md](page-layouts.md). WooCommerce page structure is documented in
+[woocommerce.md](woocommerce.md).
 
 ## Adding something new
 

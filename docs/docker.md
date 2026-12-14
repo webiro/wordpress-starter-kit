@@ -21,6 +21,10 @@ Open `http://localhost:8080`. The setup script prints the admin URL, branded
 login URL and username. Passwords are generated randomly and stored only in the
 gitignored `.env` file.
 
+On first setup it also creates the default Home, Blog, About Us, Contact Us and
+Privacy Policy pages, assigns the front/posts pages and builds the Primary,
+Footer and Legal menus. Set `WP_SEED_CONTENT=0` in `.env` to skip this.
+
 ### What gets created
 
 - `db` — MariaDB 11.4 with a persistent `db_data` volume.
@@ -28,7 +32,10 @@ gitignored `.env` file.
   uploads; the repository theme and plugin are bind-mounted at:
   - `/var/www/html/wp-content/themes/webiro-starter-kit`
   - `/var/www/html/wp-content/plugins/webiro-core`
-- `wpcli` — on-demand WP-CLI service sharing the WordPress volumes.
+- `wpcli` — on-demand WP-CLI service sharing the WordPress volumes. The
+  repository `tooling/` directory is mounted read-only at
+  `/var/www/html/wp-content/tooling`, so the page seeder can run with
+  `wp eval-file`.
 
 Because the theme and plugin are mounted directly from the checkout, editing
 PHP/CSS/JS in the repository is reflected immediately. Run `npm run build` after
@@ -44,6 +51,7 @@ changing Tailwind/JS sources so the compiled assets are refreshed.
 | `npm run docker:reset` | Remove containers and volumes (fresh install next time) |
 | `npm run docker:logs` | Follow WordPress container logs |
 | `npm run docker:wp -- <args>` | Run WP-CLI in the `wpcli` container |
+| `npm run docker:seed` | Create default pages and menus (idempotent) |
 | `npm run docker:init` | Create `.env` with random local passwords only |
 
 Examples:
@@ -65,6 +73,7 @@ change:
 - `WP_TITLE`, `WP_ADMIN_USER`, `WP_ADMIN_EMAIL`
 - generated `WP_ADMIN_PASSWORD`, `WP_DB_PASSWORD`, `WP_DB_ROOT_PASSWORD`
 - `WP_TABLE_PREFIX`, `WP_DEBUG`
+- `WP_SEED_CONTENT` (`1` to create the default pages and menus on setup)
 
 `.env` is gitignored. Never commit it or reuse its generated passwords on a
 real site.
@@ -80,7 +89,14 @@ Changing the database password after the `db_data` volume was created requires
   capability restrictions, admin menu visibility and REST requests.
 - WooCommerce/SEO/multilingual/LiteSpeed plugins are not bundled. Install them
   temporarily in the container (or add a local override) when testing those
-  compatibility layers; do not commit downloaded plugin ZIPs.
+  compatibility layers; do not commit downloaded plugin ZIPs. After activating
+  WooCommerce, run `npm run docker:seed` again to create the shop, cart,
+  checkout and My Account pages.
+
+  ```bash
+  npm run docker:wp -- plugin install woocommerce --activate
+  npm run docker:seed
+  ```
 - Uploads and database state live in Docker volumes. `npm run docker:reset`
   destroys them.
 

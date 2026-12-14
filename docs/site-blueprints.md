@@ -5,6 +5,10 @@ several common project types. Choose the closest archetype during intake, then
 compose pages from the bundled components, section parts and patterns. A project
 can be a deliberate hybrid (for example a service company with a small shop).
 
+The default Home, Blog, About Us and Contact Us layouts are described in
+[page-layouts.md](page-layouts.md). The complete shop, product, cart, checkout
+and My Account structure is described in [woocommerce.md](woocommerce.md).
+
 ## Corporate / company site
 
 **Primary goal:** credibility and qualified enquiries.

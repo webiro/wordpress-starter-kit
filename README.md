@@ -17,6 +17,8 @@ Webiro Starter Kit gives agencies and developers a clean, maintainable foundatio
 - Classic PHP template hierarchy with Tailwind CSS v4, vanilla JavaScript and `theme.json` tokens — no headless setup, React or full-site editing requirement.
 - **Docker test environment** with WordPress 6.8, MariaDB and WP-CLI, mounting the theme and plugin live for safe local testing.
 - **Reusable component library** (`components/`), **section parts** (`template-parts/sections/`) and **block patterns** (`patterns/`) for composing corporate, service, ecommerce and blog pages without starting from scratch.
+- Default **Home, Blog, About Us and Contact Us** page layouts, available by slug or as selectable page templates.
+- Complete **WooCommerce page structure** — shop, category/tag archives, single product, cart, checkout, order confirmation and My Account endpoints — styled without template overrides.
 - **Site blueprints** and a copy-paste agent prompt for adopting the kit in a new client project, plus a child-theme scaffold.
 - Local variable fonts: **Vazirmatn** (Persian, Arabic and Latin) and **Inter** (Latin), with OFL license texts included.
 - First-class RTL/LTR support using logical CSS properties, with WPML and Polylang compatibility.
@@ -168,20 +170,26 @@ theme/webiro-starter-kit/
 The theme implements the standard classic hierarchy:
 
 - `index.php` — blog index and fallback
+- `front-page.php` — default homepage (static content, latest posts, contact CTA)
+- `home.php` — blog posts index with editorial header and topic links
 - `archive.php` — category, tag, date, author and custom taxonomy archives
 - `search.php` — search results
 - `single.php` — single posts (with `template-parts/content.php` and `comments.php`)
 - `page.php` — pages (with `template-parts/content-page.php`)
+- `page-about.php`, `page-about-us.php` — automatic About layouts by slug
+- `page-contact.php`, `page-contact-us.php` — automatic Contact layouts by slug
 - `404.php` — not found
 - `sidebar.php` and `searchform.php` — reusable sidebar and search form
 - `templates/full-width.php` — page template without the content max-width constraint
 - `templates/canvas.php` — blank canvas page template for standalone campaigns
 - `templates/landing.php` — marketing landing page with hero from title/excerpt
 - `templates/sectioned.php` — content plus reusable section parts via `webiro_page_sections`
+- `templates/about.php`, `templates/contact.php` — selectable About and Contact layouts
+- `template-parts/pages/` — shared About and Contact markup with filters
 - `template-parts/sections/` — hero, features, stats, testimonials, FAQ, pricing, logos, contact, post grid and CTA
 - `template-parts/content-none.php` and `content-search.php` — empty and search result parts
 
-The reusable component library (`components/`) and block patterns (`patterns/`) are documented in [docs/components-and-patterns.md](docs/components-and-patterns.md).
+The reusable component library (`components/`) and block patterns (`patterns/`) are documented in [docs/components-and-patterns.md](docs/components-and-patterns.md). Default pages are documented in [docs/page-layouts.md](docs/page-layouts.md).
 
 The `webiro_theme_has_sidebar()` helper controls sidebar visibility for singular views and is filterable.
 
@@ -227,11 +235,16 @@ Values are emitted as CSS custom properties in `:root` on the frontend and admin
 
 ## WooCommerce
 
-- Presentation only: the theme does not override WooCommerce templates. Layout changes happen through hooks (`inc/woocommerce/template-hooks.php`) and CSS (`assets/css/woocommerce.css`).
+- Presentation only: the theme does not override WooCommerce templates. Layout changes happen through hooks (`inc/woocommerce/`) and CSS (`assets/css/woocommerce.css`).
 - The theme declares support for WooCommerce features and removes the default sidebar on store pages where appropriate.
+- The store structure covers shop, product category and tag archives, single product, cart, checkout, order confirmation and every My Account endpoint.
+- Catalog heroes, category shortcuts, product assurances, cart/checkout progress steps, account dashboard cards and support links are added through WooCommerce hooks.
+- Classic shortcode pages and the Cart/Checkout blocks are both supported.
 - Webiro Core declares compatibility with High-Performance Order Storage (HPOS) and grants store-related capabilities to the Site Manager role.
 - Neither package processes payments, stores payment data or replaces WooCommerce functionality.
 - Transactional pages (cart, checkout, account) are marked non-cacheable for LiteSpeed Cache when WooCommerce is active.
+
+See [docs/woocommerce.md](docs/woocommerce.md) for the page map, hooks and testing checklist.
 
 ## SEO Plugin Compatibility
 
@@ -409,6 +422,7 @@ npm run package   # build dist/*.zip
 ```bash
 npm run docker:setup   # create .env, start WordPress + MariaDB, install and activate
 npm run docker:wp -- plugin list
+npm run docker:seed    # create default pages and menus (idempotent)
 npm run docker:down
 npm run docker:reset   # destroy local database/uploads
 ```

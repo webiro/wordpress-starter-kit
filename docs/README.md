@@ -11,6 +11,8 @@ Detailed guides for the Webiro WordPress Starter Kit. Start with the root [READM
 | [using-in-a-project.md](using-in-a-project.md) | Agents / developers | Client project adoption, prompt template, workflow |
 | [site-blueprints.md](site-blueprints.md) | Agents / designers | Corporate, service, ecommerce and blog page maps |
 | [components-and-patterns.md](components-and-patterns.md) | Developers | PHP components, section parts, block patterns |
+| [page-layouts.md](page-layouts.md) | Agents / developers | Default home, blog, about and contact layouts |
+| [woocommerce.md](woocommerce.md) | Developers | Shop, product, cart, checkout and My Account structure |
 | [build-and-release.md](build-and-release.md) | Maintainers | Build pipeline, validation, ZIP packaging, GitHub Actions |
 | [theme.md](theme.md) | Theme developers | Templates, hooks, asset loading, child themes |
 | [plugin.md](plugin.md) | Plugin developers | Bootstrap, modules, public API, lifecycle |

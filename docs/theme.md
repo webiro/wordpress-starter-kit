@@ -1,6 +1,6 @@
 # Theme Reference
 
-Package: `theme/webiro-starter-kit` · Text domain: `webiro-starter-kit` · Version: `1.1.0`
+Package: `theme/webiro-starter-kit` · Text domain: `webiro-starter-kit` · Version: `1.2.0`
 
 ## Templates
 
@@ -8,11 +8,15 @@ Package: `theme/webiro-starter-kit` · Text domain: `webiro-starter-kit` · Vers
 | --- | --- |
 | `header.php` | Document head, skip link, site branding, primary navigation |
 | `footer.php` | Footer widget columns, legal/footer menus, attribution |
+| `front-page.php` | Default homepage: static content, latest posts, contact CTA |
+| `home.php` | Blog posts index with editorial header and topic links |
 | `index.php` | Blog index / fallback loop |
 | `archive.php` | Archive title and loop |
 | `search.php` | Search heading, form and results |
 | `single.php` | Single post with navigation and comments |
 | `page.php` | Page content |
+| `page-about.php`, `page-about-us.php` | Automatic About layouts for common slugs |
+| `page-contact.php`, `page-contact-us.php` | Automatic Contact layouts for common slugs |
 | `404.php` | Not-found message with search and home link |
 | `comments.php` | Comment list and form |
 | `sidebar.php` | Blog sidebar widget area |
@@ -21,13 +25,19 @@ Package: `theme/webiro-starter-kit` · Text domain: `webiro-starter-kit` · Vers
 | `templates/canvas.php` | Page template: blank canvas without header/footer |
 | `templates/landing.php` | Page template: hero + content + `webiro_landing_after_content` hook |
 | `templates/sectioned.php` | Page template: content + sections from `webiro_page_sections` |
+| `templates/about.php` | Selectable About layout |
+| `templates/contact.php` | Selectable Contact layout |
 | `template-parts/content*.php` | Post card, page, search result and empty state |
+| `template-parts/pages/about.php` | Shared About page markup |
+| `template-parts/pages/contact.php` | Shared Contact page markup and filters |
 | `template-parts/content-none.php` | No-results message |
 | `template-parts/sections/*.php` | Reusable section parts (hero, features, stats, testimonials, FAQ, pricing, logos, contact, post grid, CTA) |
 | `components/*.php` | PHP component library loaded by `inc/components.php` |
 | `patterns/*.php` | Auto-registered block patterns with Webiro categories |
 
-See [components-and-patterns.md](components-and-patterns.md) for component arguments, section-part examples and pattern descriptions.
+See [components-and-patterns.md](components-and-patterns.md) for component arguments, section-part examples and pattern descriptions. Default page layouts are documented in [page-layouts.md](page-layouts.md).
+
+WooCommerce presentation lives in `inc/woocommerce/` (setup, template hooks, archive, single product, cart/checkout, My Account) with compiled styles in `assets/css/woocommerce.css`. See [woocommerce.md](woocommerce.md). WooCommerce templates are not overridden.
 
 ## Helpers
 
@@ -37,6 +47,8 @@ See [components-and-patterns.md](components-and-patterns.md) for component argum
 - `webiro_theme_has_sidebar()` — sidebar visibility (singular views and 404 default to hidden).
 - `webiro_theme_content_classes()`, `webiro_theme_container_class()`, `webiro_theme_card_classes()`, `webiro_theme_grid_classes()` — shared utility class strings.
 - `webiro_theme_asset_version( $relative )` — `filemtime()` cache busting with version fallback.
+- `webiro_theme_find_page_url( $slugs, $fallback )` — first published page URL from candidate slugs.
+- `webiro_theme_blog_url()`, `webiro_theme_shop_url()`, `webiro_theme_account_url()` — safe default links.
 - `webiro_component_*()` — presentation components under `components/` (see [components-and-patterns.md](components-and-patterns.md)).
 
 Template tags in `inc/template-tags.php` cover posted-on metadata, pagination, breadcrumbs and a guarded multilingual language switcher.
@@ -72,6 +84,10 @@ Editor: `add_editor_style( 'assets/css/editor.css' )` plus `webiro_theme_editor_
   - `webiro_landing_hero` — hero arguments on the Landing Page template.
   - `webiro_page_sections` — section definitions on the Sectioned Page template.
   - `webiro_landing_after_content` — action after landing page content.
+  - `webiro_front_page_after_content` — action after static front page content.
+  - `webiro_about_after_content`, `webiro_contact_after_content` — page section hooks.
+  - `webiro_theme_contact_details` — email, phone, address and hours for the Contact page.
+  - `webiro_theme_contact_form` — shortcode rendered in the Contact page form area.
 
 ## Menus and widgets
 

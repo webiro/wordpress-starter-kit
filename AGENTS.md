@@ -96,12 +96,21 @@ Therefore:
 - `inc/integrations/core.php` — guarded bridge to Webiro Core.
 - `inc/components.php` — loads the reusable component library.
 - `inc/block-patterns.php` — registers pattern categories.
-- `inc/woocommerce/` — hooks and CSS only; no template overrides.
+- `inc/woocommerce/` — WooCommerce presentation through hooks only; no template overrides.
+  - `setup.php` — supports, image sizes, HPOS, body class.
+  - `template-hooks.php` — wrapper, columns, breadcrumbs.
+  - `archive.php` — shop/category/tag hero and catalog support.
+  - `single-product.php` — product assurances.
+  - `cart-checkout.php` — cart/checkout steps, block support, order confirmation.
+  - `my-account.php` — dashboard shortcut cards and support notes.
 - `components/` — reusable, parameterized PHP components (`webiro_component_*`).
 - `patterns/` — auto-registered block patterns for editor-composed pages.
-- `templates/` — page templates (full width, canvas, landing, sectioned).
+- `front-page.php`, `home.php` — default homepage and blog posts index.
+- `page-about*.php`, `page-contact*.php` — automatic About/Contact layouts by slug.
+- `templates/` — page templates (full width, canvas, landing, sectioned, about, contact).
 - `template-parts/sections/` — reusable section parts for PHP-rendered pages.
-- `assets/src/css/tailwind.css` and `editor.css` — Tailwind v4 sources.
+- `template-parts/pages/` — shared About and Contact page markup.
+- `assets/src/css/tailwind.css`, `editor.css` and `woocommerce.css` — source styles; `woocommerce.css` is bundled by esbuild.
 - `assets/src/js/app.js` — source for `assets/js/app.js`.
 - `assets/custom/` — **hand-maintained project overrides; never touched by tooling.**
 
@@ -146,6 +155,7 @@ npm run docker:setup   # start the local WordPress test site (Docker Compose)
 npm run docker:down    # stop the test site, keep volumes
 npm run docker:reset   # remove containers and volumes
 npm run docker:wp -- plugin list   # WP-CLI inside the test site
+npm run docker:seed               # create default pages and menus (idempotent)
 ```
 
 There is no PHP unit-test harness in the repository. Before pushing, at minimum run `php -l` on changed PHP files, `npm run build`, `npm run validate`, and `npm run package`. Inspect `unzip -Z1 dist/*.zip` to confirm package contents. For runtime changes, smoke-test in the Docker stack (`npm run docker:setup`) with the plugin active and inactive, an RTL locale, and a Site Manager account.
@@ -154,10 +164,13 @@ There is no PHP unit-test harness in the repository. Before pushing, at minimum 
 
 - **Settings:** `add_action( 'webiro_core_register_settings', function ( $settings ) { ... } )` — register tabs, sections and fields using the documented field types in `docs/settings-api.md`.
 - **Lifecycle:** `webiro_core_loaded`, `webiro_core_activated`, `webiro_core_deactivated`, `webiro_core_woocommerce_loaded`, `webiro_core_settings_saved`.
-- **Filters:** `webiro_core_branding`, `webiro_core_branding_css`, `webiro_core_options`, `webiro_core_login_url`, `webiro_core_login_slug`, `webiro_core_custom_login_enabled`, `webiro_core_site_manager_capabilities`, `webiro_core_system_status`, `webiro_theme_localized_data`, `webiro_theme_branding`, `webiro_theme_has_sidebar`, `webiro_landing_hero`, `webiro_landing_after_content`, `webiro_page_sections`.
+- **Filters:** `webiro_core_branding`, `webiro_core_branding_css`, `webiro_core_options`, `webiro_core_login_url`, `webiro_core_login_slug`, `webiro_core_custom_login_enabled`, `webiro_core_site_manager_capabilities`, `webiro_core_system_status`, `webiro_theme_localized_data`, `webiro_theme_branding`, `webiro_theme_has_sidebar`, `webiro_landing_hero`, `webiro_landing_after_content`, `webiro_page_sections`, `webiro_front_page_after_content`, `webiro_about_after_content`, `webiro_contact_after_content`, `webiro_theme_contact_details`, `webiro_theme_contact_form`.
 - **Components:** add `webiro_component_*()` files under `theme/webiro-starter-kit/components/` and load them from `inc/components.php`; document arguments in `components/README.md`.
 - **Patterns:** add PHP pattern files under `theme/webiro-starter-kit/patterns/` with a `Title`, `Slug` and `Categories` header; use the Webiro pattern categories.
 - **Section parts:** add files under `template-parts/sections/` and call with `get_template_part( ..., null, $args )`; list them in `docs/components-and-patterns.md`.
+- **Page layouts:** default home/blog/about/contact behaviour is documented in `docs/page-layouts.md`; do not hardcode client URLs, use `webiro_theme_find_page_url()`.
+- **WooCommerce:** add presentation through `inc/woocommerce/` hooks and `assets/src/css/woocommerce.css`; never copy WooCommerce templates into the shared theme. Store pages, orders, payments and customer data remain owned by WooCommerce. See `docs/woocommerce.md`.
+- **Demo content:** `tooling/docker/seed-content.php` is development-only and must never run automatically on a production site.
 - **Client projects:** copy `scaffolds/client-child-theme/`, do not fork shared packages unless the change is generally useful. See `docs/using-in-a-project.md`.
 
 ## Release checklist
