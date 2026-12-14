@@ -78,6 +78,8 @@ Tab, section and field ids are sanitized with `sanitize_key()`. Field id doubles
 | `css` | Textarea | `wp_strip_all_tags` (trusted `manage_webiro` users) |
 | `font_stack` | Text input | Strips characters outside letters, numbers, spaces, commas, hyphens, underscores, dots, quotes |
 | `login_slug` | Text input | `sanitize_title`; rejects empty and reserved paths (`wp-admin`, `wp-login`, `wp-content`, `wp-includes`, `admin`, `login`, `feed`, `xmlrpc`, `wp-json`) |
+| `font` | Media-library URL field | Font files only (woff2/woff/ttf/otf/eot); used for uploaded custom fonts |
+| `favicon` | Media-library URL field | PNG/ICO only; uploaded favicon overriding the site icon |
 | `readonly` | Code display | Not intended for editable fields |
 
 Checkbox fields render a hidden input with value `0` before the checkbox (`1`), so an unchecked box submits `0` rather than being absent.

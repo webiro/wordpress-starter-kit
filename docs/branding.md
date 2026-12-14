@@ -72,3 +72,15 @@ The admin footer is filtered via `admin_footer_text`. The branded login page and
 2. Or filter `webiro_core_branding` in a project plugin.
 3. Update fallback values in `assets/css/branding.css` only if the theme is also used without the plugin.
 4. After changing settings, LiteSpeed caches are purged automatically; clear any other page cache manually.
+
+## Favicon and uploaded fonts
+
+- **Favicon (PNG):** Settings → Branding → Identity accepts a PNG/ICO from the
+  Media Library. When set it replaces the WordPress site icon on the frontend,
+  admin and login (`<link rel="icon">`, printed by the branding module).
+- **Uploaded custom font:** Settings → Typography → "Uploaded custom font"
+  accepts WOFF2/WOFF/TTF/OTF files for weights 300/400/700 plus an
+  apply-to scope (site frontend, admin & login, or both). The plugin emits
+  `@font-face` rules for family `Webiro Custom Font` and leads the relevant
+  `--wb-font-*` stacks with it. Files stay in the Media Library; nothing is
+  loaded from external font services.

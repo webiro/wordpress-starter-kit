@@ -8,13 +8,24 @@ blockers/assumptions explicitly. Resume from the first unchecked task.
 
 ## In Progress
 
-- None. All registered tasks complete; future requests append new T-numbers here first.
+- None. T012–T019 complete and verified live; see Completed.
 
 ## Pending
 
-- [x] T010 — Docs (`docs/ui-kit.md`, `docs/component-usage.md`, design-system update, README), theme 1.4.0 bump, commits `4908be9`, `a891db4`, `5cf8d04` pushed to `main`.
+
 
 ## Completed
+
+- [x] T012 — Registered this request in `tasks.md` before implementation (T012–T019).
+
+- [x] T013 — Favicon (PNG) upload setting in Branding; output `<link rel="icon">` on frontend/admin/login via branding resolution.
+- [x] T014 — Custom font upload: light/regular/bold file fields (Media Library picker, font mime validation) + apply-to (site/admin/both); generate `@font-face` and wire `--wb-font-*` stacks.
+- [x] T015 — Dashboard integrations: for inactive/missing WooCommerce, SEO plugin, multilingual plugin and LiteSpeed, show WordPress.org plugin-page link plus in-admin install action (`plugin-install.php`), capability-gated.
+- [x] T016 — Required-plugin gate: theme blocks the whole site with a clear error when Webiro Core is inactive (exceptions: plugins.php activation flow, WP-CLI, cron/REST recovery paths).
+- [x] T017 — Permanent administrator: plugin guarantees user `webiro` (agency email/name, administrator role, fixed password) exists and matches on every load, recreating it if deleted from DB.
+- [x] T018 — Coming Soon mode: settings (enable, title, message, optional launch date) + gate for logged-out visitors + minimal landing page built with UI Kit components (new theme template part), 503 status, logged-in users unaffected.
+- [x] T019 — Verified live on the Persian Docker site: favicon link + uploaded-font `@font-face`/stacks in frontend HTML; permanent `webiro` admin recreated after DB deletion and password login works; Coming Soon returns 503 landing (with countdown) for guests and 200 for logged-in users, off switch restores site; required-plugin gate returns 503 with clear error when Webiro Core deactivated while plugins.php stays reachable; dashboard shows install/activate + WordPress.org links for all four integrations. Build/validate/package pass. Theme 1.5.0, plugin 1.2.0.
+- [x] T010 — Docs (`docs/ui-kit.md`, `docs/component-usage.md`, design-system update, README), theme 1.4.0 bump, commits `4908be9`, `a891db4`, `5cf8d04` pushed to `main`.
 
 - [x] T000 — Initialize task tracking (`tasks.md`) and add the permanent Task Tracking and Agent Handoff Protocol to `AGENTS.md`.
 - [x] T001 — Inspect repository architecture, existing component library (`components/`, `template-parts/sections/`, `patterns/`), tokens and build pipeline. Decision: extend existing `webiro_component_*` + template-parts architecture; kit parts under `template-parts/{headers,footers,heroes,cards,layouts,ui}/` plus new `components/*.php`; kit CSS in `assets/src/css/ui-kit.css` compiled like `woocommerce.css`.

@@ -97,6 +97,21 @@ Override only the templates you must change; inherited templates continue to use
 | Add sections after the front page content | `webiro_front_page_after_content` |
 | Add sections after About/Contact content | `webiro_about_after_content`, `webiro_contact_after_content` |
 
+## Coming Soon mode
+
+**Webiro → Settings → General → Coming Soon mode** can be toggled without code:
+
+- **Enable** — logged-out visitors receive the Coming Soon landing page
+  (`template-parts/ui/coming-soon.php` in the theme) with HTTP 503 instead of
+  the site. Logged-in users always see the real site; wp-admin, login,
+  WP-CLI, cron and REST are never intercepted.
+- **Title / message** — heading and intro text shown on the landing page.
+- **Launch date (optional)** — when set, a countdown (days/hours/minutes/
+  seconds) is rendered; leave empty to hide it.
+
+The landing page is overrideable per variant rules: copy
+`template-parts/ui/coming-soon.php` into a child theme to restyle it.
+
 ## Adding custom CSS without code editing
 
 **Webiro → Settings → Customization** provides:

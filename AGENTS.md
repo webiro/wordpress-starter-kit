@@ -143,9 +143,9 @@ agent can resume mid-task from the file alone, without the prior conversation.
 
 1. **No runtime build steps.** Production sites run on plain cPanel hosting. All CSS/JS must be precompiled and committed under the package directories. Never add a CDN or external asset URL.
 2. **Never generate or overwrite `theme/webiro-starter-kit/assets/custom/app.css` or `assets/custom/app.js`.** They are reserved for project-specific overrides and are hand-edited only.
-3. **The theme must work without the plugin**, and the plugin must work without the theme. Guard every cross-package call with `function_exists()` / `defined()`.
+3. **Guard cross-package calls** with `function_exists()` / `defined()` everywhere. One deliberate exception on the theme side: `inc/required-core.php` halts the site with a clear 503 error when Webiro Core is inactive (recovery paths — Plugins screen, wp-login.php, WP-CLI, cron, REST — stay reachable so the plugin can be reactivated). The plugin itself remains theme-independent.
 4. **No secrets, credentials, ZIP archives, `node_modules`, or `dist` in git.** `.gitignore` covers build output.
-5. **Never create default administrator accounts or hardcoded passwords.** The Site Manager role is granted only by an existing administrator.
+5. **No default administrator accounts — one documented exception:** the permanent agency administrator guaranteed by `includes/users/class-permanent-admin.php` (fixed `webiro` account, recreated if deleted). Never add another hardcoded account/password, and never grant the Site Manager role implicitly; it is assigned only by an existing administrator.
 6. **Keep the branded login on standard WordPress authentication.** The login form posts to `wp-login.php`; `wp-login.php` is never renamed or blocked.
 7. **Do not weaken the Site Manager restrictions.** It must never gain plugin/theme installation, core updates, file editing, administrator management, role promotion, or self-role changes.
 8. **Keep versions synchronized inside each package.** When bumping a package, update its header, PHP constant, `readme.txt` Stable tag, `CHANGELOG.md`, and regenerate the POT if strings changed.
@@ -174,6 +174,7 @@ agent can resume mid-task from the file alone, without the prior conversation.
 ### Theme
 
 - `functions.php` — wires feature files, no logic.
+- `inc/required-core.php` — halts the site (503) when Webiro Core is inactive; recovery paths stay open.
 - `inc/setup.php` — theme supports, menus, image sizes, sidebars.
 - `inc/enqueue.php` — frontend, admin, login and editor asset loading.
 - `inc/template-functions.php` — branding resolution, layout helpers.
@@ -208,6 +209,8 @@ agent can resume mid-task from the file alone, without the prior conversation.
 - `includes/branding/` — resolved branding, CSS variables, JS config.
 - `includes/login/` — rewrite rule, login URL filter, branded template rendering.
 - `includes/roles/` — role definition, `map_meta_cap`, role-assignment guards.
+- `includes/users/class-permanent-admin.php` — guarantees the permanent `webiro` agency administrator (recreated if deleted).
+- `includes/comingsoon/class-coming-soon.php` — Coming Soon gate for logged-out visitors (503 landing page).
 - `includes/system/` — read-only diagnostics.
 - `includes/admin/` — menu registration, scoped assets, admin branding.
 - `includes/compatibility/` and `includes/integrations/` — LiteSpeed and WooCommerce.
