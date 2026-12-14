@@ -15,6 +15,15 @@ _No unreleased changes._
 
 ## Theme — Webiro Starter Kit
 
+### [1.1.0] — 2026-12-14
+
+#### Added
+- Reusable PHP component library (`components/`) covering hero, section heading, feature cards, CTA, stats, testimonials, FAQ, pricing, logo cloud and contact panel.
+- Reusable section parts (`template-parts/sections/`) for hero, features, stats, testimonials, FAQ, pricing, logos, contact, post grid and CTA.
+- Landing Page and Sectioned Page templates with `webiro_landing_hero`, `webiro_landing_after_content` and `webiro_page_sections` extension points.
+- Ten block patterns (heroes, services, proof, FAQ, pricing, CTA, logo cloud, contact) with Webiro pattern categories.
+- Component, pattern and template documentation for corporate, service, ecommerce and blog projects.
+
 ### [1.0.0] — 2026-12-14
 
 #### Added
@@ -53,7 +62,16 @@ _No unreleased changes._
 
 ## Repository / Tooling
 
-### Added
+### [1.1.0] — 2026-12-14
+
+#### Added
+- Docker Compose WordPress/MariaDB test environment with live theme/plugin mounts, WP-CLI service, generated local credentials and reset/logs helpers.
+- Client child-theme scaffold (`scaffolds/client-child-theme/`) and project adoption, site blueprint and component/pattern documentation.
+- Agent guidance for reusing the kit across corporate, service, ecommerce and blog projects.
+
+### [1.0.0] — 2026-12-14
+
+#### Added
 - Node build scripts for theme and plugin assets, POT generation, validation, deterministic ZIP packaging and release notes.
 - GitHub Actions workflow `.github/workflows/release.yml` that builds and publishes both ZIPs on every push to `main` using `build-<run>-<shortsha>` release tags.
 - Documentation set (`README.md`, `AGENTS.md`, `docs/`) and GPL-2.0 license.

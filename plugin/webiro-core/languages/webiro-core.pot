@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Webiro Core 1.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/webiro/wordpress-starter-kit/issues\n"
-"POT-Creation-Date: 2026-12-14 19:41+0000\n"
+"POT-Creation-Date: 2026-12-14 20:21+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -665,6 +665,10 @@ msgstr ""
 
 #: plugin/webiro-core/includes/system/class-system-status.php
 msgid "Yes"
+msgstr ""
+
+#: plugin/webiro-core/includes/roles/class-roles.php
+msgid "You cannot change your own role."
 msgstr ""
 
 #: plugin/webiro-core/admin/pages/settings.php

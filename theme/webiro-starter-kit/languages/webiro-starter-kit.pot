@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Webiro Starter Kit 1.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/webiro/wordpress-starter-kit/issues\n"
-"POT-Creation-Date: 2026-12-14 19:41+0000\n"
+"POT-Creation-Date: 2026-12-14 20:21+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -24,12 +24,32 @@ msgstr[1] ""
 msgid "© %s. All rights reserved."
 msgstr ""
 
+#: theme/webiro-starter-kit/patterns/hero-centered.php
+msgid "A clear promise goes here"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/contact-split.php
+msgid "Add a short expectation for the reply, office hours and the best way to reach you."
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Analytics setup"
+msgstr ""
+
 #: theme/webiro-starter-kit/404.php
 msgid "Back to home"
 msgstr ""
 
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Basic SEO setup"
+msgstr ""
+
 #: theme/webiro-starter-kit/inc/setup.php
 msgid "Blog Sidebar"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/hero-split.php
+msgid "Book a call"
 msgstr ""
 
 #: theme/webiro-starter-kit/inc/template-tags.php
@@ -41,12 +61,40 @@ msgstr ""
 msgid "Browse products"
 msgstr ""
 
+#: theme/webiro-starter-kit/patterns/hero-split.php
+msgid "Built for the work you repeat"
+msgstr ""
+
 #: theme/webiro-starter-kit/inc/template-tags.php
 msgid "By %s"
 msgstr ""
 
+#: theme/webiro-starter-kit/patterns/faq.php
+msgid "Can we update the site ourselves?"
+msgstr ""
+
 #: theme/webiro-starter-kit/inc/template-tags.php
 msgid "Categories:"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Choose Growth"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Choose Starter"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/features-grid.php
+msgid "Clarify the audience, offer and next step before design starts."
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/testimonials.php
+msgid "Client name, Company"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/stats.php
+msgid "Client retention"
 msgstr ""
 
 #: theme/webiro-starter-kit/inc/enqueue.php
@@ -61,8 +109,44 @@ msgstr ""
 msgid "Comments are closed."
 msgstr ""
 
+#: theme/webiro-starter-kit/patterns/features-grid.php
+msgid "Compose from the starter components instead of reinventing every page."
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/cta-band.php
+msgid "Contact us"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Custom components"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/features-grid.php
+msgid "Delivery"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/faq.php
+msgid "Describe the support window, response expectations and how to request help."
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/features-grid.php
+msgid "Design"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/faq.php
+msgid "Do you offer support after launch?"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/hero-split.php
+msgid "Drop in a product shot, illustration or a short proof point."
+msgstr ""
+
 #: theme/webiro-starter-kit/template-parts/content-page.php
 msgid "Edit this page"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/contact-split.php
+msgid "Email:"
 msgstr ""
 
 #: theme/webiro-starter-kit/404.php
@@ -71,6 +155,14 @@ msgstr ""
 
 #: theme/webiro-starter-kit/inc/enqueue.php
 msgid "Expand submenu"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/hero-centered.php
+msgid "Explain who this is for, what changes for them and why it matters. Keep it short enough to scan in a few seconds."
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Five-page site"
 msgstr ""
 
 #: theme/webiro-starter-kit/footer.php
@@ -85,12 +177,64 @@ msgstr ""
 msgid "Footer Menu"
 msgstr ""
 
+#: theme/webiro-starter-kit/patterns/hero-split.php
+msgid "For growing teams"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/faq.php
+msgid "Frequently asked questions"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "from"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/cta-band.php
+msgid "Get started"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Growth"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/contact-split.php
+msgid "Hours:"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/faq.php
+msgid "How long does a project take?"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/contact-split.php
+msgid "Insert your form plugin shortcode or form block here. Keep the form short: name, email and message are usually enough."
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/testimonials.php
+msgid "Keep the quote focused on the problem, the change and the outcome. Remove anything that sounds like a brochure."
+msgstr ""
+
 #: theme/webiro-starter-kit/inc/template-tags.php
 msgid "Language"
 msgstr ""
 
 #: theme/webiro-starter-kit/inc/setup.php
 msgid "Legal Menu"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/contact-split.php
+msgid "Let’s talk about your project"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/faq.php
+msgid "List what is included and what is not. Clear boundaries prevent support requests later."
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/contact-split.php
+msgid "Monday–Friday, 9:00–17:00"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Most popular"
 msgstr ""
 
 #: theme/webiro-starter-kit/comments.php
@@ -113,12 +257,20 @@ msgstr ""
 msgid "No results matched your search. Try a different keyword."
 msgstr ""
 
+#: theme/webiro-starter-kit/patterns/logo-cloud.php
+msgid "Northwind · Acme Studio · Blue Harbor · Meridian"
+msgstr ""
+
 #: theme/webiro-starter-kit/template-parts/content-none.php
 msgid "Nothing found"
 msgstr ""
 
 #: theme/webiro-starter-kit/comments.php
 msgid "Older comments"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "one-time"
 msgstr ""
 
 #: theme/webiro-starter-kit/header.php
@@ -138,6 +290,14 @@ msgstr ""
 #: theme/webiro-starter-kit/single.php
 #: theme/webiro-starter-kit/template-parts/content-page.php
 msgid "Pages"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Partner"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/contact-split.php
+msgid "Phone:"
 msgstr ""
 
 #: theme/webiro-starter-kit/single.php
@@ -168,8 +328,48 @@ msgstr ""
 msgid "Primary Menu"
 msgstr ""
 
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Priority support"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/stats.php
+msgid "Projects delivered"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Quarterly reviews"
+msgstr ""
+
 #: theme/webiro-starter-kit/template-parts/content.php
 msgid "Read more"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/cta-band.php
+msgid "Ready for the next step?"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/testimonials.php
+msgid "Replace this with a specific result or a sentence the client actually said. Specific quotes are more credible than generic praise."
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/cta-band.php
+msgid "Replace this with the action you want a visitor to take. One primary action is usually enough."
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/hero-split.php
+msgid "Replace this with the outcome the visitor gets. One idea, one promise, one clear next step."
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/faq.php
+msgid "Replace with a realistic answer. If timelines depend on scope, say what the common ranges are."
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Responsive layout"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/block-patterns.php
+msgid "Reusable Webiro starter kit patterns."
 msgstr ""
 
 #: theme/webiro-starter-kit/searchform.php
@@ -189,6 +389,22 @@ msgstr ""
 msgid "Search…"
 msgstr ""
 
+#: theme/webiro-starter-kit/patterns/hero-centered.php
+msgid "See how it works"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/features-grid.php
+msgid "Services built around one clear outcome"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/features-grid.php
+msgid "Ship a tested package with local assets and a clear handover."
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Show three plans, the value metric and what happens after someone chooses one."
+msgstr ""
+
 #: theme/webiro-starter-kit/inc/setup.php
 msgid "Shown on the blog index and archives when widgets are present."
 msgstr ""
@@ -197,14 +413,106 @@ msgstr ""
 msgid "Sidebar"
 msgstr ""
 
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Simple, transparent pricing"
+msgstr ""
+
 #: theme/webiro-starter-kit/header.php
 msgid "Skip to content"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/hero-centered.php
+msgid "Start here"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Starter"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/features-grid.php
+msgid "Strategy"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/stats.php
+msgid "Support response"
 msgstr ""
 
 #: theme/webiro-starter-kit/inc/template-tags.php
 msgid "Tags:"
 msgstr ""
 
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Talk to us"
+msgstr ""
+
 #: theme/webiro-starter-kit/404.php
 msgid "The page you are looking for may have moved or no longer exists. Try searching below."
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/logo-cloud.php
+msgid "Trusted by teams at"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Unlimited pages"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "Up to ten pages"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/features-grid.php
+msgid "Use three cards for the main services, then link to a dedicated page for detail and pricing."
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/testimonials.php
+msgid "Use two or three short quotes. Pair each one with a name, role and company so visitors can judge relevance."
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/hero-split.php
+msgid "Visual panel"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/hero-centered.php
+msgid "Webiro starter kit"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/block-patterns.php
+msgid "Webiro: Calls to action"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/block-patterns.php
+msgid "Webiro: Commerce"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/block-patterns.php
+msgid "Webiro: Hero"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/block-patterns.php
+msgid "Webiro: Sections"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/testimonials.php
+msgid "What clients say"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/faq.php
+msgid "What is included in the price?"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/features-grid.php
+msgid "What we do"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/pricing.php
+msgid "WooCommerce ready"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/stats.php
+msgid "Years of experience"
+msgstr ""
+
+#: theme/webiro-starter-kit/patterns/faq.php
+msgid "Yes. Content, menus, products and Webiro settings are available to the Site Manager role without installation or core-update access."
 msgstr ""

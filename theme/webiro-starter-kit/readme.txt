@@ -3,7 +3,7 @@ Contributors: webiro
 Requires at least: 6.5
 Tested up to: 6.8
 Requires PHP: 8.1
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -25,6 +25,10 @@ Persistent functionality (roles, settings, login, branding) belongs to the compa
 No Node.js, Composer or shell access is needed on the production server. Assets are precompiled and included in the package.
 
 == Changelog ==
+
+= 1.1.0 =
+* Added reusable PHP component library, section parts, landing/sectioned page templates and block patterns for corporate, service, ecommerce and blog projects.
+* Added component and pattern documentation and a client child-theme workflow.
 
 = 1.0.0 =
 * Initial release: template hierarchy, Tailwind CSS v4 build, local fonts, RTL/LTR, WooCommerce presentation, SEO and LiteSpeed compatibility, Webiro Core integration hooks.
