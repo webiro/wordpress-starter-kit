@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Webiro Starter Kit 1.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/webiro/wordpress-starter-kit/issues\n"
-"POT-Creation-Date: 2026-12-14 22:38+0000\n"
+"POT-Creation-Date: 2026-12-14 22:56+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -50,6 +50,7 @@ msgstr ""
 #: theme/webiro-starter-kit/template-parts/footers/editorial.php
 #: theme/webiro-starter-kit/template-parts/footers/minimal.php
 #: theme/webiro-starter-kit/template-parts/footers/newsletter.php
+#: theme/webiro-starter-kit/template-parts/ui/coming-soon.php
 msgid "© %s. All rights reserved."
 msgstr ""
 
@@ -263,8 +264,16 @@ msgstr ""
 msgid "Contact us"
 msgstr ""
 
+#: theme/webiro-starter-kit/template-parts/ui/coming-soon.php
+msgid "Countdown to launch"
+msgstr ""
+
 #: theme/webiro-starter-kit/patterns/pricing.php
 msgid "Custom components"
+msgstr ""
+
+#: theme/webiro-starter-kit/template-parts/ui/coming-soon.php
+msgid "Days"
 msgstr ""
 
 #: theme/webiro-starter-kit/patterns/features-grid.php
@@ -356,6 +365,10 @@ msgstr ""
 msgid "Get started"
 msgstr ""
 
+#: theme/webiro-starter-kit/inc/required-core.php
+msgid "Go to Plugins"
+msgstr ""
+
 #: theme/webiro-starter-kit/inc/woocommerce/archive.php
 msgid "Go to your account"
 msgstr ""
@@ -371,6 +384,10 @@ msgstr ""
 
 #: theme/webiro-starter-kit/front-page.php
 msgid "Have a project in mind?"
+msgstr ""
+
+#: theme/webiro-starter-kit/template-parts/ui/coming-soon.php
+msgid "Hours"
 msgstr ""
 
 #: theme/webiro-starter-kit/patterns/contact-split.php
@@ -427,6 +444,10 @@ msgstr ""
 
 #: theme/webiro-starter-kit/patterns/faq.php
 msgid "List what is included and what is not. Clear boundaries prevent support requests later."
+msgstr ""
+
+#: theme/webiro-starter-kit/template-parts/ui/coming-soon.php
+msgid "Minutes"
 msgstr ""
 
 #: theme/webiro-starter-kit/patterns/contact-split.php
@@ -566,6 +587,10 @@ msgstr ""
 msgid "Phone:"
 msgstr ""
 
+#: theme/webiro-starter-kit/inc/required-core.php
+msgid "Please activate “Webiro Core” from the Plugins screen and reload."
+msgstr ""
+
 #: theme/webiro-starter-kit/single.php
 msgid "Post navigation"
 msgstr ""
@@ -700,6 +725,10 @@ msgstr ""
 msgid "Search…"
 msgstr ""
 
+#: theme/webiro-starter-kit/template-parts/ui/coming-soon.php
+msgid "Seconds"
+msgstr ""
+
 #: theme/webiro-starter-kit/patterns/hero-centered.php
 msgid "See how it works"
 msgstr ""
@@ -745,6 +774,10 @@ msgstr ""
 #: theme/webiro-starter-kit/template-parts/footers/minimal.php
 #: theme/webiro-starter-kit/template-parts/footers/newsletter.php
 msgid "Social links"
+msgstr ""
+
+#: theme/webiro-starter-kit/template-parts/ui/coming-soon.php
+msgid "Something new is on its way"
 msgstr ""
 
 #: theme/webiro-starter-kit/patterns/hero-centered.php
@@ -796,6 +829,10 @@ msgstr ""
 msgid "The page you are looking for may have moved or no longer exists. Try searching below."
 msgstr ""
 
+#: theme/webiro-starter-kit/inc/required-core.php
+msgid "This website requires the Webiro Core plugin to be active."
+msgstr ""
+
 #: theme/webiro-starter-kit/inc/woocommerce/archive.php
 msgid "Track an existing order from your account or contact us if you need help choosing a product."
 msgstr ""
@@ -842,6 +879,10 @@ msgstr ""
 
 #: theme/webiro-starter-kit/inc/woocommerce/cart-checkout.php
 msgid "We will let you know when the order is being prepared."
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/required-core.php
+msgid "Webiro Core required"
 msgstr ""
 
 #: theme/webiro-starter-kit/patterns/hero-centered.php

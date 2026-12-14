@@ -15,6 +15,12 @@ _No unreleased changes._
 
 ## Theme — Webiro Starter Kit
 
+### [1.5.0] — 2026-12-15
+
+#### Added
+- Required-plugin gate (`inc/required-core.php`): the site halts with a clear 503 error when Webiro Core is inactive; the Plugins screen, wp-login.php, WP-CLI, cron and REST stay reachable for recovery.
+- Coming Soon landing page at `template-parts/ui/coming-soon.php` (typography-led, optional countdown), served to logged-out visitors when the mode is enabled.
+
 ### [1.4.0] — 2026-12-15
 
 #### Added
@@ -76,6 +82,15 @@ _No unreleased changes._
 - `theme.json` block editor tokens, `readme.txt`, `languages/webiro-starter-kit.pot`, and a 1200×900 `screenshot.png`.
 
 ## Plugin — Webiro Core
+
+### [1.2.0] — 2026-12-15
+
+#### Added
+- Favicon (PNG/ICO) upload in Branding settings, printed on frontend, admin and login.
+- Uploaded custom fonts (light 300 / regular 400 / bold 700) with site/admin/both scoping in Typography settings; `@font-face` emitted locally, no external font service.
+- Dashboard integrations link to in-admin install (plugin-install modal), activation for installed plugins, and WordPress.org plugin pages when an integration is missing/inactive.
+- Permanent `webiro` agency administrator guaranteed on every load (recreated with the fixed password if deleted, including from the database).
+- Coming Soon mode settings (enable, title, message, optional launch date) under General settings.
 
 ### [1.1.0] — 2026-12-15
 

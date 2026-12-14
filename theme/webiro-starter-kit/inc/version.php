@@ -11,5 +11,5 @@
 defined( 'ABSPATH' ) || exit;
 
 if ( ! defined( 'WEBIRO_THEME_VERSION' ) ) {
-	define( 'WEBIRO_THEME_VERSION', '1.4.0' );
+	define( 'WEBIRO_THEME_VERSION', '1.5.0' );
 }

@@ -3,7 +3,7 @@ Contributors: webiro
 Requires at least: 6.5
 Tested up to: 6.8
 Requires PHP: 8.1
-Stable tag: 1.4.0
+Stable tag: 1.5.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -25,6 +25,10 @@ Persistent functionality (roles, settings, login, branding) belongs to the compa
 No Node.js, Composer or shell access is needed on the production server. Assets are precompiled and included in the package.
 
 == Changelog ==
+
+= 1.5.0 =
+* The site now halts with a clear 503 error when Webiro Core is inactive (recovery paths stay reachable).
+* Added the Coming Soon landing page (`template-parts/ui/coming-soon.php`) served to logged-out visitors when the mode is enabled in settings.
 
 = 1.4.0 =
 * Added the Persian-first UI Kit: header, footer, hero, product-card, article-card, FAQ, carousel, grid/masonry template-part variants plus button, badge, alert, tabs, forms, modal, dropdown and price components.
