@@ -3,7 +3,7 @@ Contributors: webiro
 Requires at least: 6.5
 Tested up to: 6.8
 Requires PHP: 8.1
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -35,6 +35,11 @@ Use wp-login.php directly, or add `define( 'WEBIRO_DISABLE_CUSTOM_LOGIN', true )
 No. It intentionally does not include installer or update functionality.
 
 == Changelog ==
+
+= 1.1.0 =
+* Added full Persian (fa_IR) translations; the Webiro admin menu and settings panel follow the site language.
+* Custom CSS settings fields now use the WordPress code editor (CodeMirror) on Webiro settings screens.
+* Branded login: removed the logo and heading blocks and the forgot-password link; credit now defaults to "Built with ❤️ by Webiro".
 
 = 1.0.0 =
 * Initial release: admin dashboard, settings API, branding, typography, custom login, site manager role, system status, LiteSpeed and WooCommerce integration hooks.

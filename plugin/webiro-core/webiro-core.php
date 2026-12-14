@@ -3,7 +3,7 @@
  * Plugin Name:       Webiro Core
  * Plugin URI:        https://webiro.ir
  * Description:       Shared Webiro functionality: admin dashboard, extensible settings, branding, custom login, roles and system diagnostics. Theme-independent.
- * Version:           1.0.0
+ * Version:           1.1.0
  * Requires at least: 6.5
  * Requires PHP:      8.1
  * Author:            Webiro
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WEBIRO_CORE_VERSION', '1.0.0' );
+define( 'WEBIRO_CORE_VERSION', '1.1.0' );
 define( 'WEBIRO_CORE_FILE', __FILE__ );
 define( 'WEBIRO_CORE_DIR', plugin_dir_path( __FILE__ ) );
 define( 'WEBIRO_CORE_URL', plugin_dir_url( __FILE__ ) );

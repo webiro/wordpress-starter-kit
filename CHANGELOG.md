@@ -15,6 +15,12 @@ _No unreleased changes._
 
 ## Theme — Webiro Starter Kit
 
+### [1.3.0] — 2026-12-15
+
+#### Added
+- Full Persian (`fa_IR`) translation files (`.po`/`.mo`) for the theme.
+- Default page seeding on theme activation (`inc/default-pages.php`): Home, Blog, About Us, Contact Us, Privacy Policy and WooCommerce store pages are created once per slug and existing content is never overwritten. The seeded language is Persian by default; when WPML or Polylang is active the site language is used instead.
+
 ### [1.2.0] — 2026-12-15
 
 #### Added
@@ -63,6 +69,15 @@ _No unreleased changes._
 - `theme.json` block editor tokens, `readme.txt`, `languages/webiro-starter-kit.pot`, and a 1200×900 `screenshot.png`.
 
 ## Plugin — Webiro Core
+
+### [1.1.0] — 2026-12-15
+
+#### Added
+- Full Persian (`fa_IR`) translation files (`.po`/`.mo`) for the plugin; the Webiro admin menu, dashboard and settings pages follow the site language (for example the top-level menu reads «وبیرو» on a Persian site).
+- Code editor (WordPress CodeMirror via `wp_enqueue_code_editor`) for the Custom CSS settings fields on the Customization tab.
+
+#### Changed
+- Branded login page: removed the `wb-login__logo` and `wb-login__heading` blocks and the forgot-password link. The default credit text is now “Built with ❤️ by Webiro” (translated per site language).
 
 ### [1.0.0] — 2026-12-14
 
