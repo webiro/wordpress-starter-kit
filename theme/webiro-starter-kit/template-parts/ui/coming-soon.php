@@ -12,7 +12,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-$webiro_cs_title   = function_exists( 'webiro_core_get_option' ) ? (string) webiro_core_get_option( 'coming_soon_title', __( 'Something new is on its way', 'webiro-starter-kit' ) ) : __( 'Something new is on its way', 'webiro-starter-kit' );
+$webiro_cs_title   = function_exists( 'webiro_core_get_option' ) ? (string) webiro_core_get_option( 'coming_soon_title', 'بزودی...' ) : 'بزودی...';
 $webiro_cs_message = function_exists( 'webiro_core_get_option' ) ? (string) webiro_core_get_option( 'coming_soon_message', '' ) : '';
 $webiro_cs_date    = function_exists( 'webiro_core_get_option' ) ? (string) webiro_core_get_option( 'coming_soon_date', '' ) : '';
 $webiro_cs_stamp   = '' !== $webiro_cs_date ? strtotime( $webiro_cs_date ) : false;

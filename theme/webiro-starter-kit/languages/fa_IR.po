@@ -877,3 +877,87 @@ msgstr "Webiro Core لازم است"
 
 msgid "Please activate “Webiro Core” from the Plugins screen and reload."
 msgstr "لطفاً افزونه‌ی «Webiro Core» را از صفحه‌ی افزونه‌ها فعال کنید و صفحه را تازه‌سازی کنید."
+
+msgid "A clear process, from brief to launch"
+msgstr "فرایندی شفاف، از ایده تا انتشار"
+
+msgid "Can the site be Persian and English?"
+msgstr "آیا سایت می‌تواند فارسی و انگلیسی باشد؟"
+
+msgid "Can we sell online?"
+msgstr "آیا می‌توانیم فروش آنلاین داشته باشیم؟"
+
+msgid "Content & SEO"
+msgstr "محتوا و سئو"
+
+msgid "Design & build"
+msgstr "طراحی و اجرا"
+
+msgid "Design & development"
+msgstr "طراحی و توسعه‌ی وب‌سایت"
+
+msgid "Design and development go hand in hand, tested on real content in both languages."
+msgstr "طراحی و توسعه دست‌در‌دست هم پیش می‌روند و با محتوای واقعی در هر دو زبان آزموده می‌شوند."
+
+msgid "Discovery"
+msgstr "شناخت و برنامه‌ریزی"
+
+msgid "Do you provide support after launch?"
+msgstr "آیا بعد از راه‌اندازی هم پشتیبانی می‌کنید؟"
+
+msgid "Fast, accessible websites designed for your audience — in Persian and English, RTL and LTR."
+msgstr "وب‌سایت‌های سریع و دسترس‌پذیر، طراحی‌شده برای مخاطب شما — به فارسی و انگلیسی، راست‌چین و چپ‌چین."
+
+msgid "Get a quote"
+msgstr "دریافت پیش‌فاکتور"
+
+msgid "How does a project usually start?"
+msgstr "یک پروژه معمولاً چطور شروع می‌شود؟"
+
+msgid "How we work"
+msgstr "چگونه کار می‌کنیم"
+
+msgid "Latest products"
+msgstr "تازه‌ترین محصولات"
+
+msgid "Launch & support"
+msgstr "انتشار و پشتیبانی"
+
+msgid "Online store"
+msgstr "فروشگاه اینترنتی"
+
+msgid "Replace these starter services with your own offering in a child theme or the front page content."
+msgstr "این خدمات نمونه را در قالب فرزند یا محتوای صفحه‌ی خانه با خدمات واقعی خودتان جایگزین کنید."
+
+msgid "Services built around your goals"
+msgstr "خدماتی بر اساس اهداف شما"
+
+msgid "Shop"
+msgstr "فروشگاه"
+
+msgid "Structured content and technical SEO foundations that keep working after launch."
+msgstr "محتوای ساخت‌یافته و پایه‌ی سئوی فنی که بعد از راه‌اندازی هم کار می‌کنند."
+
+msgid "View all products"
+msgstr "مشاهده‌ی همه‌ی محصولات"
+
+msgid "We agree on goals, audience and scope before anything is designed."
+msgstr "پیش از هر طراحی، روی هدف، مخاطب و محدوده‌ی کار توافق می‌کنیم."
+
+msgid "We ship, then stay available for updates, training and improvements."
+msgstr "سایت را منتشر می‌کنیم و برای به‌روزرسانی، آموزش و بهبود در دسترس می‌مانیم."
+
+msgid "With a short discovery conversation about your goals, audience and timeline — then a clear scope and estimate."
+msgstr "با یک گفت‌وگوی کوتاه درباره‌ی هدف، مخاطب و زمان‌بندی شما — و بعد محدوده و برآوردی شفاف."
+
+msgid "WooCommerce storefronts with clear product pages, simple checkout and honest pricing."
+msgstr "فروشگاه ووکامرس با صفحه‌ی محصول شفاف، تسویه‌ی ساده و قیمت‌گذاری صادقانه."
+
+msgid "Yes — updates, backups guidance and a handover session so your team can run the site confidently."
+msgstr "بله — به‌روزرسانی، راهنمای پشتیبان‌گیری و یک جلسه‌ی تحویل تا تیم شما با اطمینان سایت را اداره کند."
+
+msgid "Yes. The theme is Persian-first with full RTL support and works with WPML or Polylang for multilingual sites."
+msgstr "بله. قالب فارسی‌محور است، پشتیبانی کامل راست‌چین دارد و برای سایت‌های چندزبانه با WPML یا Polylang کار می‌کند."
+
+msgid "Yes. WooCommerce shops are supported with product, cart and checkout layouts ready to brand."
+msgstr "بله. فروشگاه‌های ووکامرس با قالب‌های آماده‌ی محصول، سبد خرید و تسویه پشتیبانی می‌شوند."
