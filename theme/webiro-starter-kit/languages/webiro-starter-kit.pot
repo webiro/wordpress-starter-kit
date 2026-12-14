@@ -1,0 +1,210 @@
+# Copyright (C) 2026 Webiro
+# This file is distributed under the GNU GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Webiro Starter Kit 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/webiro/wordpress-starter-kit/issues\n"
+"POT-Creation-Date: 2026-12-14 19:41+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: webiro-starter-kit\n"
+
+#: theme/webiro-starter-kit/comments.php
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: theme/webiro-starter-kit/footer.php
+msgid "© %s. All rights reserved."
+msgstr ""
+
+#: theme/webiro-starter-kit/404.php
+msgid "Back to home"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/setup.php
+msgid "Blog Sidebar"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/template-tags.php
+#: theme/webiro-starter-kit/inc/woocommerce/template-hooks.php
+msgid "Breadcrumb"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/woocommerce/template-hooks.php
+msgid "Browse products"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/template-tags.php
+msgid "By %s"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/template-tags.php
+msgid "Categories:"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/enqueue.php
+msgid "Close menu"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/enqueue.php
+msgid "Collapse submenu"
+msgstr ""
+
+#: theme/webiro-starter-kit/comments.php
+msgid "Comments are closed."
+msgstr ""
+
+#: theme/webiro-starter-kit/template-parts/content-page.php
+msgid "Edit this page"
+msgstr ""
+
+#: theme/webiro-starter-kit/404.php
+msgid "Error 404"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/enqueue.php
+msgid "Expand submenu"
+msgstr ""
+
+#: theme/webiro-starter-kit/footer.php
+msgid "Footer"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/setup.php
+msgid "Footer Column %d"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/setup.php
+msgid "Footer Menu"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/template-tags.php
+msgid "Language"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/setup.php
+msgid "Legal Menu"
+msgstr ""
+
+#: theme/webiro-starter-kit/comments.php
+msgid "Newer comments"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/template-tags.php
+msgid "Next"
+msgstr ""
+
+#: theme/webiro-starter-kit/single.php
+msgid "Next post"
+msgstr ""
+
+#: theme/webiro-starter-kit/template-parts/content-none.php
+msgid "No content has been published here yet."
+msgstr ""
+
+#: theme/webiro-starter-kit/template-parts/content-none.php
+msgid "No results matched your search. Try a different keyword."
+msgstr ""
+
+#: theme/webiro-starter-kit/template-parts/content-none.php
+msgid "Nothing found"
+msgstr ""
+
+#: theme/webiro-starter-kit/comments.php
+msgid "Older comments"
+msgstr ""
+
+#: theme/webiro-starter-kit/header.php
+#: theme/webiro-starter-kit/inc/enqueue.php
+msgid "Open menu"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/setup.php
+msgid "Optional footer widget column."
+msgstr ""
+
+#: theme/webiro-starter-kit/404.php
+#: theme/webiro-starter-kit/inc/template-tags.php
+msgid "Page not found"
+msgstr ""
+
+#: theme/webiro-starter-kit/single.php
+#: theme/webiro-starter-kit/template-parts/content-page.php
+msgid "Pages"
+msgstr ""
+
+#: theme/webiro-starter-kit/single.php
+msgid "Post navigation"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/template-tags.php
+msgid "Posts"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/template-tags.php
+msgid "Posts navigation"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/template-tags.php
+msgid "Previous"
+msgstr ""
+
+#: theme/webiro-starter-kit/single.php
+msgid "Previous post"
+msgstr ""
+
+#: theme/webiro-starter-kit/header.php
+msgid "Primary"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/setup.php
+msgid "Primary Menu"
+msgstr ""
+
+#: theme/webiro-starter-kit/template-parts/content.php
+msgid "Read more"
+msgstr ""
+
+#: theme/webiro-starter-kit/searchform.php
+msgid "Search"
+msgstr ""
+
+#: theme/webiro-starter-kit/searchform.php
+msgid "Search for:"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/template-tags.php
+#: theme/webiro-starter-kit/search.php
+msgid "Search results for “%s”"
+msgstr ""
+
+#: theme/webiro-starter-kit/searchform.php
+msgid "Search…"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/setup.php
+msgid "Shown on the blog index and archives when widgets are present."
+msgstr ""
+
+#: theme/webiro-starter-kit/sidebar.php
+msgid "Sidebar"
+msgstr ""
+
+#: theme/webiro-starter-kit/header.php
+msgid "Skip to content"
+msgstr ""
+
+#: theme/webiro-starter-kit/inc/template-tags.php
+msgid "Tags:"
+msgstr ""
+
+#: theme/webiro-starter-kit/404.php
+msgid "The page you are looking for may have moved or no longer exists. Try searching below."
+msgstr ""

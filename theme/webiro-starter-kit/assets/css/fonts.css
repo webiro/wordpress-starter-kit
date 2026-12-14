@@ -1,0 +1,21 @@
+/*
+ * Local font bundles. No external font CDN is used.
+ *
+ * Vazirmatn covers Persian/Arabic and Latin, Inter is the Latin companion.
+ * Replace these files (and update branding.css font variables) per project.
+ */
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("../fonts/Vazirmatn-Variable.woff2") format("woff2-variations");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/Inter-Variable.woff2") format("woff2-variations");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

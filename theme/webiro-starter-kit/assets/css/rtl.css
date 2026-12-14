@@ -1,0 +1,49 @@
+/*
+ * RTL refinements.
+ *
+ * Layout uses CSS logical properties wherever possible, so this file only
+ * contains direction-specific corrections for third-party markup (WooCommerce,
+ * galleries, embeds) and a few decorative flips.
+ */
+[dir="rtl"] .wb-menu .sub-menu {
+  text-align: right;
+}
+
+[dir="rtl"] .webiro-pagination .nav-links {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .woocommerce .woocommerce-message,
+[dir="rtl"] .woocommerce .woocommerce-info,
+[dir="rtl"] .woocommerce .woocommerce-error {
+  padding-right: 3.5em;
+  padding-left: 1em;
+}
+
+[dir="rtl"] .woocommerce .woocommerce-message::before,
+[dir="rtl"] .woocommerce .woocommerce-info::before,
+[dir="rtl"] .woocommerce .woocommerce-error::before {
+  left: auto;
+  right: 1.5em;
+}
+
+[dir="rtl"] .woocommerce ul.products li.product .onsale {
+  left: auto;
+  right: 0.5rem;
+}
+
+[dir="rtl"] .woocommerce span.onsale {
+  left: auto;
+  right: 0.5rem;
+}
+
+[dir="rtl"] .wb-flip-rtl {
+  transform: scaleX(-1);
+}
+
+[dir="rtl"] input[type="email"],
+[dir="rtl"] input[type="tel"],
+[dir="rtl"] input[type="url"] {
+  direction: ltr;
+  text-align: right;
+}

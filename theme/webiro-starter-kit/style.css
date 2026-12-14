@@ -1,0 +1,24 @@
+/*
+Theme Name: Webiro Starter Kit
+Theme URI: https://webiro.ir
+Author: Webiro
+Author URI: https://webiro.ir
+Description: A reusable, production-ready WordPress theme foundation by Webiro. Hybrid classic theme with Tailwind CSS v4, local fonts, RTL/LTR support, WooCommerce presentation and SEO-plugin compatibility. Intended as a development base, not a finished design.
+Version: 1.0.0
+Requires at least: 6.5
+Tested up to: 6.8
+Requires PHP: 8.1
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: webiro-starter-kit
+Domain Path: /languages
+Tags: custom-logo, custom-menu, featured-images, translation-ready, rtl-language-support, wide-blocks, block-styles, threaded-comments
+*/
+
+/*
+ * Compiled styles live in assets/css/app.css.
+ * This file intentionally contains theme metadata only so it is never
+ * overwritten by the Tailwind build.
+ *
+ * Project-specific CSS belongs in assets/custom/app.css.
+ */

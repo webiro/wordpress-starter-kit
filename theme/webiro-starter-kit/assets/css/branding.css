@@ -1,0 +1,25 @@
+/*
+ * Webiro design tokens.
+ *
+ * These are the theme's fallback values. When the Webiro Core plugin is active
+ * it prints the same variables from Settings → Webiro → Branding and Typography,
+ * which override these defaults. Never hardcode brand colors in templates:
+ * use var(--wb-color-…).
+ */
+:root {
+  --wb-color-primary: #0b1f3a;
+  --wb-color-secondary: #12365f;
+  --wb-color-accent: #16a3a3;
+  --wb-color-surface: #f8fafc;
+  --wb-color-text: #1e293b;
+  --wb-color-muted: #64748b;
+  --wb-color-border: #e2e8f0;
+
+  --wb-font-body: "Vazirmatn", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --wb-font-heading: "Vazirmatn", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --wb-font-admin: "Vazirmatn", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --wb-font-size-base: 16px;
+
+  --wb-radius: 0.75rem;
+  --wb-container: 80rem;
+}

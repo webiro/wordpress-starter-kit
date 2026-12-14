@@ -1,0 +1,114 @@
+/*
+ * Lightweight WooCommerce presentation layer.
+ *
+ * WooCommerce ships its own CSS. This file only aligns buttons, prices and
+ * notices with the theme's design tokens. It never touches checkout logic,
+ * payment fields or order processing.
+ */
+.webiro-woocommerce .woocommerce-message,
+.webiro-woocommerce .woocommerce-info,
+.webiro-woocommerce .woocommerce-error {
+  border-top-color: var(--wb-color-accent);
+  border-radius: var(--wb-radius);
+}
+
+.webiro-woocommerce .woocommerce-message::before,
+.webiro-woocommerce .woocommerce-info::before {
+  color: var(--wb-color-accent);
+}
+
+.webiro-woocommerce a.button,
+.webiro-woocommerce button.button,
+.webiro-woocommerce input.button,
+.webiro-woocommerce #respond input#submit,
+.webiro-woocommerce .woocommerce #place_order,
+.webiro-woocommerce .wc-block-components-button:not(.is-link) {
+  border-radius: 0.5rem;
+  background-color: var(--wb-color-primary);
+  color: #fff;
+  font-weight: 500;
+  transition: opacity 0.2s ease;
+}
+
+.webiro-woocommerce a.button:hover,
+.webiro-woocommerce button.button:hover,
+.webiro-woocommerce input.button:hover,
+.webiro-woocommerce #respond input#submit:hover,
+.webiro-woocommerce .woocommerce #place_order:hover {
+  background-color: var(--wb-color-secondary);
+  color: #fff;
+  opacity: 1;
+}
+
+.webiro-woocommerce a.button.alt,
+.webiro-woocommerce button.button.alt,
+.webiro-woocommerce input.button.alt {
+  background-color: var(--wb-color-primary);
+}
+
+.webiro-woocommerce a.button.alt:hover,
+.webiro-woocommerce button.button.alt:hover,
+.webiro-woocommerce input.button.alt:hover {
+  background-color: var(--wb-color-secondary);
+}
+
+.webiro-woocommerce .price,
+.webiro-woocommerce .woocommerce-Price-amount {
+  color: var(--wb-color-primary);
+  font-weight: 600;
+}
+
+.webiro-woocommerce ul.products li.product,
+.webiro-woocommerce .wc-block-grid__product {
+  overflow: hidden;
+  border: 1px solid var(--wb-color-border);
+  border-radius: var(--wb-radius);
+  background: #fff;
+  padding-bottom: 1rem;
+}
+
+.webiro-woocommerce ul.products li.product a img {
+  margin-bottom: 1rem;
+}
+
+.webiro-woocommerce .woocommerce-tabs ul.tabs li.active a {
+  color: var(--wb-color-primary);
+}
+
+.webiro-woocommerce .woocommerce-tabs .panel h2,
+.webiro-woocommerce .related.products > h2 {
+  font-family: var(--wb-font-heading);
+}
+
+.webiro-woocommerce .woocommerce-breadcrumb a {
+  color: inherit;
+}
+
+.webiro-woocommerce .woocommerce-breadcrumb a:hover {
+  color: var(--wb-color-primary);
+}
+
+.webiro-woocommerce .woocommerce-checkout #payment {
+  border-radius: var(--wb-radius);
+  background: var(--wb-color-surface);
+}
+
+.webiro-woocommerce form.checkout h3,
+.webiro-woocommerce .woocommerce-account h2,
+.webiro-woocommerce .woocommerce-account h3 {
+  font-family: var(--wb-font-heading);
+}
+
+.webiro-woocommerce .woocommerce-form-login,
+.webiro-woocommerce .woocommerce-form-register {
+  border: 1px solid var(--wb-color-border);
+  border-radius: var(--wb-radius);
+  padding: 1.5rem;
+}
+
+/* Never hide transactional content behind a page cache or animation. */
+.webiro-woocommerce .woocommerce-cart-form,
+.webiro-woocommerce .woocommerce-checkout-review-order {
+  opacity: 1 !important;
+  transform: none !important;
+}

@@ -1,0 +1,296 @@
+@import "tailwindcss";
+@import "../../css/branding.css";
+@plugin "@tailwindcss/typography";
+
+/* Scan every PHP template, plus optional project JavaScript for class names. */
+@source "../../../**/*.php";
+@source "../../../**/*.html";
+@source "../../custom/app.js";
+@source "../../custom/app.css";
+
+@theme inline {
+  --font-sans: var(--wb-font-body);
+  --font-heading: var(--wb-font-heading);
+  --color-primary: var(--wb-color-primary);
+  --color-secondary: var(--wb-color-secondary);
+  --color-accent: var(--wb-color-accent);
+  --color-surface: var(--wb-color-surface);
+  --color-muted: var(--wb-color-muted);
+  --color-border: var(--wb-color-border);
+  --radius-card: var(--wb-radius);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    font-family: var(--wb-font-body);
+    font-size: var(--wb-font-size-base);
+    color: var(--wb-color-text);
+    background-color: var(--wb-color-surface);
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--wb-font-heading);
+  }
+
+  ::selection {
+    background-color: var(--wb-color-accent);
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--wb-color-accent);
+    outline-offset: 2px;
+  }
+
+  img, svg, video, canvas {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+/* ------------------------------------------------------------------ menus */
+.wb-menu,
+.wb-menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.wb-menu li {
+  position: relative;
+}
+
+.wb-menu a {
+  display: block;
+  padding: 0.55rem 0.75rem;
+  border-radius: 0.5rem;
+  color: var(--wb-color-text);
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.wb-menu a:hover,
+.wb-menu a:focus-visible,
+.wb-menu .current-menu-item > a,
+.wb-menu .current_page_item > a,
+.wb-menu .current-menu-ancestor > a {
+  background-color: rgb(241 245 249);
+  color: var(--wb-color-primary);
+}
+
+.wb-menu .sub-menu {
+  padding: 0.25rem 0 0.25rem 1rem;
+}
+
+@media (max-width: 63.999rem) {
+  .wb-menu .menu-item-has-children {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .wb-menu .menu-item-has-children > a {
+    flex: 1 1 auto;
+  }
+
+  .wb-menu .menu-item-has-children > .sub-menu {
+    flex-basis: 100%;
+  }
+}
+
+.wb-submenu-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  margin-inline-start: 0.25rem;
+  border: 1px solid var(--wb-color-border);
+  border-radius: 0.5rem;
+  background: #fff;
+  color: var(--wb-color-text);
+  cursor: pointer;
+}
+
+.wb-submenu-toggle::before {
+  content: "";
+  width: 0.45rem;
+  height: 0.45rem;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+  margin-top: -0.2rem;
+  transition: transform 0.15s ease;
+}
+
+.wb-submenu-toggle[aria-expanded="true"]::before {
+  transform: rotate(-135deg);
+  margin-top: 0.15rem;
+}
+
+@media (min-width: 64rem) {
+  .wb-menu .sub-menu {
+    position: absolute;
+    inset-inline-start: 0;
+    top: calc(100% + 0.35rem);
+    z-index: 50;
+    min-width: 13rem;
+    padding: 0.4rem;
+    border: 1px solid var(--wb-color-border);
+    border-radius: 0.75rem;
+    background: #fff;
+    box-shadow: 0 12px 30px rgb(15 23 42 / 0.12);
+    display: none;
+  }
+
+  .wb-menu .sub-menu .sub-menu {
+    inset-inline-start: 100%;
+    top: 0;
+  }
+
+  .wb-menu li:hover > .sub-menu,
+  .wb-menu li:focus-within > .sub-menu {
+    display: block;
+  }
+
+  .wb-submenu-toggle {
+    display: none;
+  }
+
+  /* Restore hover/focus display when JS left [hidden] after a resize. */
+  .wb-menu .sub-menu[hidden] {
+    display: none;
+  }
+}
+
+/* -------------------------------------------------------------- pagination */
+.webiro-pagination .nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.webiro-pagination .page-numbers {
+  display: inline-flex;
+  min-width: 2.5rem;
+  height: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--wb-color-border);
+  border-radius: 0.5rem;
+  background: #fff;
+  color: var(--wb-color-text);
+  font-size: 0.875rem;
+  text-decoration: none;
+}
+
+.webiro-pagination .page-numbers:hover,
+.webiro-pagination .page-numbers.current {
+  border-color: var(--wb-color-primary);
+  background: var(--wb-color-primary);
+  color: #fff;
+}
+
+.webiro-pagination .page-numbers.dots {
+  border-color: transparent;
+  background: transparent;
+}
+
+/* -------------------------------------------------------- comments & forms */
+.comment-list .comment-body {
+  border: 1px solid var(--wb-color-border);
+  border-radius: 0.75rem;
+  background: #fff;
+  padding: 1.25rem;
+}
+
+.comment-list .children {
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding-inline-start: 1.5rem;
+}
+
+.comment-form input[type="text"],
+.comment-form input[type="email"],
+.comment-form input[type="url"],
+.comment-form textarea {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.5rem;
+  background: #fff;
+  padding: 0.65rem 0.85rem;
+  color: var(--wb-color-text);
+}
+
+.comment-form input[type="text"]:focus,
+.comment-form input[type="email"]:focus,
+.comment-form input[type="url"]:focus,
+.comment-form textarea:focus {
+  border-color: var(--wb-color-primary);
+  outline: 2px solid color-mix(in srgb, var(--wb-color-primary) 25%, transparent);
+  outline-offset: 1px;
+}
+
+/* WordPress core alignment classes used by the block editor. */
+.alignwide {
+  width: min(100%, 80rem);
+  margin-inline: auto;
+}
+
+.alignfull {
+  width: 100vw;
+  max-width: 100vw;
+  margin-inline: calc(50% - 50vw);
+}
+
+.wp-caption,
+.wp-caption-text,
+.gallery-caption {
+  font-size: 0.8125rem;
+  color: var(--wb-color-muted);
+}
+
+.sticky,
+.bypostauthor {
+  position: relative;
+}
+
+.screen-reader-text {
+  border: 0;
+  clip: rect(1px, 1px, 1px, 1px);
+  clip-path: inset(50%);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute !important;
+  width: 1px;
+  word-wrap: normal !important;
+}
+
+.screen-reader-text:focus {
+  clip: auto !important;
+  clip-path: none;
+  display: block;
+  width: auto;
+  height: auto;
+  padding: 0.75rem 1rem;
+  background: #fff;
+  color: var(--wb-color-primary);
+  z-index: 100000;
+}

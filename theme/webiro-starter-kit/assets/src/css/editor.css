@@ -1,0 +1,63 @@
+@import "tailwindcss";
+@import "../../css/fonts.css";
+@import "../../css/branding.css";
+@plugin "@tailwindcss/typography";
+
+@source "../../../**/*.php";
+
+@theme inline {
+  --font-sans: var(--wb-font-body);
+  --font-heading: var(--wb-font-heading);
+  --color-primary: var(--wb-color-primary);
+  --color-secondary: var(--wb-color-secondary);
+  --color-accent: var(--wb-color-accent);
+}
+
+@layer base {
+  body {
+    font-family: var(--wb-font-body);
+    font-size: var(--wb-font-size-base);
+    color: var(--wb-color-text);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--wb-font-heading);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--wb-color-accent);
+    outline-offset: 2px;
+  }
+}
+
+/* Gutenberg canvas mirrors frontend typography without affecting admin chrome. */
+.editor-styles-wrapper {
+  font-family: var(--wb-font-body);
+  color: var(--wb-color-text);
+  background: #fff;
+}
+
+.editor-styles-wrapper h1,
+.editor-styles-wrapper h2,
+.editor-styles-wrapper h3,
+.editor-styles-wrapper h4,
+.editor-styles-wrapper h5,
+.editor-styles-wrapper h6 {
+  font-family: var(--wb-font-heading);
+}
+
+.editor-styles-wrapper a {
+  color: var(--wb-color-primary);
+}
+
+.editor-styles-wrapper .wp-block {
+  max-width: 48rem;
+}
+
+.editor-styles-wrapper .wp-block[data-align="wide"] {
+  max-width: 80rem;
+}
+
+.editor-styles-wrapper .wp-block[data-align="full"] {
+  max-width: none;
+}

@@ -1,0 +1,35 @@
+=== Webiro Starter Kit ===
+Contributors: webiro
+Requires at least: 6.5
+Tested up to: 6.8
+Requires PHP: 8.1
+Stable tag: 1.0.0
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
+A reusable WordPress theme foundation with Tailwind CSS, local fonts, RTL/LTR support and optional Webiro Core integration.
+
+== Description ==
+
+Webiro Starter Kit is a hybrid classic theme intended as a development base, not a finished design. It provides the WordPress template hierarchy, Tailwind CSS v4 (precompiled), local variable fonts, accessible navigation, WooCommerce presentation, SEO-plugin compatibility and a clean hook architecture.
+
+Persistent functionality (roles, settings, login, branding) belongs to the companion Webiro Core plugin. The theme works without that plugin and uses conservative defaults when it is absent.
+
+== Installation ==
+
+1. Upload `webiro-starter-kit.zip` via Appearance → Themes → Add New → Upload Theme.
+2. Activate the theme.
+3. Optionally install and activate `webiro-core.zip` for branding, settings and role management.
+4. Assign menus under Appearance → Menus.
+
+No Node.js, Composer or shell access is needed on the production server. Assets are precompiled and included in the package.
+
+== Changelog ==
+
+= 1.0.0 =
+* Initial release: template hierarchy, Tailwind CSS v4 build, local fonts, RTL/LTR, WooCommerce presentation, SEO and LiteSpeed compatibility, Webiro Core integration hooks.
+
+== Copyright ==
+
+Webiro Starter Kit is distributed under the terms of the GNU GPL v2 or later.
+Bundled fonts: Vazirmatn (SIL OFL 1.1) and Inter (SIL OFL 1.1). License texts are included in assets/fonts/.

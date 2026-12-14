@@ -1,0 +1,10 @@
+/*
+ * WEBIRO CUSTOM CSS
+ * =================
+ * Project-specific styles live here.
+ *
+ * This file is NEVER generated or overwritten by the build. It is loaded after
+ * the compiled theme stylesheet, so rules here win when specificity is equal.
+ * Keep it small and project-scoped; move reusable design decisions into the
+ * theme source instead.
+ */
