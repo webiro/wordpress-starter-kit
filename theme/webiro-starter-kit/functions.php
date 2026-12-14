@@ -26,6 +26,8 @@ $webiro_theme_includes = array(
 	'inc/template-tags.php',
 	'inc/nav-fallback.php',
 	'inc/hooks.php',
+	'inc/components.php',
+	'inc/block-patterns.php',
 	'inc/compatibility/seo.php',
 	'inc/compatibility/litespeed.php',
 	'inc/compatibility/multilingual.php',
