@@ -67,6 +67,10 @@ final class Webiro_Core_Branding {
 	 * @return string
 	 */
 	public function resolve_font( $choice ) {
+		if ( '' === $choice ) {
+			// Empty setting = bundled theme fonts (Vazirmatn stack).
+			return self::FONT_STACKS['vazirmatn'];
+		}
 		if ( 'custom' === $choice ) {
 			$custom = trim( (string) webiro_core_get_option( 'custom_font_stack', '' ) );
 			if ( '' !== $custom ) {
@@ -94,9 +98,9 @@ final class Webiro_Core_Branding {
 			'secondary_color'        => (string) webiro_core_get_option( 'secondary_color', '#12365f' ),
 			'accent_color'           => (string) webiro_core_get_option( 'accent_color', '#16a3a3' ),
 			'login_background_color' => (string) webiro_core_get_option( 'login_background_color', '#0b1f3a' ),
-			'font_body'              => $this->resolve_font( (string) webiro_core_get_option( 'body_font', 'vazirmatn' ) ),
-			'font_heading'           => $this->resolve_font( (string) webiro_core_get_option( 'heading_font', 'vazirmatn' ) ),
-			'font_admin'             => $this->resolve_font( (string) webiro_core_get_option( 'admin_font', 'vazirmatn' ) ),
+			'font_body'              => $this->resolve_font( (string) webiro_core_get_option( 'body_font', '' ) ),
+			'font_heading'           => $this->resolve_font( (string) webiro_core_get_option( 'heading_font', '' ) ),
+			'font_admin'             => $this->resolve_font( (string) webiro_core_get_option( 'admin_font', '' ) ),
 			'font_size_base'         => max( 12, min( 24, $size ) ) . 'px',
 			'credit_text'            => (string) webiro_core_get_option( 'credit_text', __( 'Built with ❤️ by Webiro', 'webiro-core' ) ),
 			'credit_url'             => (string) webiro_core_get_option( 'credit_url', 'https://webiro.ir' ),

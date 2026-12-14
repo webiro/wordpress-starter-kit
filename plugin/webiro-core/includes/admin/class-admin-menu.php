@@ -48,6 +48,7 @@ final class Webiro_Core_Admin_Menu {
 	 */
 	public function init() {
 		add_action( 'admin_menu', array( $this, 'register_menu' ) );
+		add_action( 'admin_init', array( $this, 'redirect_dashboard' ) );
 		add_filter( 'admin_body_class', array( $this, 'admin_body_class' ) );
 	}
 
@@ -84,6 +85,29 @@ final class Webiro_Core_Admin_Menu {
 			self::SETTINGS_SLUG,
 			array( $this, 'render_settings' )
 		);
+	}
+
+	/**
+	 * Land Webiro-capable users on the Webiro dashboard instead of the
+	 * default WordPress dashboard. Users without the Webiro capability
+	 * (contributors, customers, …) keep the stock dashboard untouched.
+	 * The Webiro dashboard is the customization surface for a fuller
+	 * redesign later.
+	 *
+	 * @return void
+	 */
+	public function redirect_dashboard() {
+		global $pagenow;
+
+		if ( 'index.php' !== $pagenow || ! current_user_can( WEBIRO_CORE_CAPABILITY ) ) {
+			return;
+		}
+		if ( ( defined( 'WP_DOING_AJAX' ) && WP_DOING_AJAX ) || ( defined( 'DOING_CRON' ) && DOING_CRON ) ) {
+			return;
+		}
+
+		wp_safe_redirect( admin_url( 'admin.php?page=' . self::MENU_SLUG ) );
+		exit;
 	}
 
 	/**

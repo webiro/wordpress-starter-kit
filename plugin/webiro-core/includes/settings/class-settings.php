@@ -603,6 +603,19 @@ final class Webiro_Core_Settings {
 				);
 				break;
 
+			case 'datetime':
+				$datetime_value = (string) $value;
+				if ( '' !== $datetime_value && false !== strtotime( $datetime_value ) ) {
+					$datetime_value = wp_date( 'Y-m-d\\TH:i', strtotime( $datetime_value ) );
+				}
+				printf(
+					'<input type="datetime-local" id="%1$s" name="%2$s" value="%3$s" class="regular-text">',
+					esc_attr( $id ),
+					esc_attr( $name ),
+					esc_attr( $datetime_value )
+				);
+				break;
+
 			case 'email':
 				printf(
 					'<input type="email" id="%1$s" name="%2$s" value="%3$s" class="regular-text" placeholder="%4$s">',
@@ -794,6 +807,18 @@ final class Webiro_Core_Settings {
 			case 'css':
 				// Trusted administrators only; strip tags to prevent breaking out of <style>.
 				return wp_strip_all_tags( (string) $value );
+
+			case 'datetime':
+				$datetime_value = trim( (string) $value );
+				if ( '' === $datetime_value ) {
+					return '';
+				}
+				$timestamp = strtotime( $datetime_value );
+				if ( false === $timestamp ) {
+					/* translators: %s: field label. */
+					return new WP_Error( 'invalid_datetime', sprintf( __( '%s must be a valid date and time.', 'webiro-core' ), $field['label'] ) );
+				}
+				return wp_date( 'Y-m-d H:i:s', $timestamp );
 
 			case 'font_stack':
 				$stack = preg_replace( '/[^A-Za-z0-9\s,\-_\."\']/', '', (string) $value );

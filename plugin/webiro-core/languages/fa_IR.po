@@ -777,3 +777,9 @@ msgstr "وقتی تنظیم شود، شمارش معکوس تا این تاری�
 
 msgid "Where the uploaded font replaces the font choices above. Needs at least the regular weight."
 msgstr "محلی که فونت آپلودشده جایگزین انتخاب‌های بالا می‌شود. دست‌کم وزن معمولی لازم است."
+
+msgid "%s must be a valid date and time."
+msgstr "مقدار %s باید تاریخ و ساعت معتبر باشد."
+
+msgid "Default (bundled theme fonts)"
+msgstr "پیش‌فرض (فونت‌های همراه قالب)"

@@ -48,17 +48,17 @@ return array(
 				'coming_soon_title' => array(
 					'label'   => __( 'Coming Soon title', 'webiro-core' ),
 					'type'    => 'text',
-					'default' => __( 'Something new is on its way', 'webiro-core' ),
+					'default' => 'بزودی...',
 				),
 				'coming_soon_message' => array(
 					'label'   => __( 'Coming Soon message', 'webiro-core' ),
 					'type'    => 'textarea',
-					'default' => __( 'We are putting the final touches on this website. Please check back soon.', 'webiro-core' ),
+					'default' => '',
 					'rows'    => 3,
 				),
 				'coming_soon_date' => array(
 					'label'       => __( 'Launch date (optional)', 'webiro-core' ),
-					'type'        => 'text',
+					'type'        => 'datetime',
 					'default'     => '',
 					'placeholder' => '2026-01-01 09:00:00',
 					'description' => __( 'When set, a countdown to this date-time is shown on the Coming Soon page. Leave empty to hide it.', 'webiro-core' ),

@@ -85,7 +85,7 @@ final class Webiro_Core_Coming_Soon {
 			include $template;
 		} else {
 			// Minimal fallback if the active theme has no landing template.
-			$title = (string) webiro_core_get_option( 'coming_soon_title', __( 'Coming Soon', 'webiro-core' ) );
+			$title = (string) webiro_core_get_option( 'coming_soon_title', 'بزودی...' );
 			printf(
 				'<!doctype html><html %s><head><meta charset="%s"><meta name="viewport" content="width=device-width, initial-scale=1"><title>%s</title></head><body style="font-family:system-ui;text-align:center;padding:4rem 1rem"><h1>%s</h1><p>%s</p></body></html>',
 				get_language_attributes(),

@@ -8,6 +8,7 @@
 defined( 'ABSPATH' ) || exit;
 
 $webiro_font_choices = array(
+	''          => __( 'Default (bundled theme fonts)', 'webiro-core' ),
 	'vazirmatn' => __( 'Vazirmatn (Persian, Arabic and Latin)', 'webiro-core' ),
 	'inter'     => __( 'Inter (Latin)', 'webiro-core' ),
 	'system'    => __( 'System UI (no bundled font)', 'webiro-core' ),
@@ -30,13 +31,13 @@ return array(
 				'body_font'         => array(
 					'label'   => __( 'Body font', 'webiro-core' ),
 					'type'    => 'select',
-					'default' => 'vazirmatn',
+					'default' => '',
 					'options' => $webiro_font_choices,
 				),
 				'heading_font'      => array(
 					'label'   => __( 'Heading font', 'webiro-core' ),
 					'type'    => 'select',
-					'default' => 'vazirmatn',
+					'default' => '',
 					'options' => $webiro_font_choices,
 				),
 				'admin_font'        => array(
@@ -49,7 +50,7 @@ return array(
 				'custom_font_stack' => array(
 					'label'       => __( 'Custom font stack', 'webiro-core' ),
 					'type'        => 'font_stack',
-					'default'     => '"Vazirmatn", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif',
+					'default'     => '',
 					'description' => __( 'Used when any family above is set to "Custom stack". Provide a full CSS font-family stack. Only letters, numbers, quotes, commas, dots, underscores and hyphens are allowed.', 'webiro-core' ),
 				),
 			),
